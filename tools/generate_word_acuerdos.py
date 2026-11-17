@@ -2,10 +2,9 @@
 """
 Generador del Informe Unificado de Acuerdos y Requerimientos por Semana (ERP Almahue)
 Formato: Microsoft Word (.docx)
-Estructura:
- 1. Portada / Encabezado Ejecutivo Institucional
- 2. Matriz de Control / Checklist Global por Semana, Día y Acuerdo con checks de estado
- 3. Detalle Pormenorizado por Semana y por Día (Requerimientos, Contexto de Negocio, Impacto en Código, Pruebas y Visores)
+Enfoque: Acuerdos legítimos con el cliente en reuniones grabadas
+(María Jesús Vial, Francisca [Fran], Lupe Montero, Agustín Vial y Mario Rodríguez).
+Sin propuestas internas de Sergio, José, Diego o Carlos.
 """
 
 import os
@@ -17,6 +16,354 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.table import WD_TABLE_ALIGNMENT, WD_ALIGN_VERTICAL
 from docx.oxml import parse_xml, OxmlElement
 from docx.oxml.ns import nsdecls, qn
+
+checklist_data = [
+    # SEMANA 1: 19–23 OCTUBRE (19/10 AL 23/10)
+    ("Semana 19–23 Oct", "19/10", "Ficha única de contraparte compartida por RUT para clientes y proveedores.", "Agustín / Mario", "Contrapartes", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "19/10", "Flag esProductor en contraparte (manteniendo el maestro Productor fuera como entidad independiente).", "Agustín Vial", "Contrapartes", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "19/10", "Separación de click de fila (detalle) versus botón explícito de edición.", "Mario Rodríguez", "Front / UI", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "19/10", "Asociación de DTE a gastos generales y servicios sin obligar entrada a bodega.", "Lupe Montero", "Compras / DTE", "💻 Codeado sin revisión"),
+
+    ("Semana 19–23 Oct", "20/10", "Emisión DTE con GoSocket en modalidad fail-closed (bloqueo ante caída del proveedor).", "Agustín Vial", "Facturación / DTE", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "20/10", "Devolución de mercadería sin rebajar el documento físico original.", "Lupe Montero", "Insumos / Bodega", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "20/10", "Cierre mensual de bodegas bloqueando movimientos extemporáneos.", "Lupe Montero", "Insumos / Bodega", "💻 Codeado sin revisión"),
+
+    ("Semana 19–23 Oct", "21/10", "Registro de guías manuales de insumos sin obligatoriedad de factura inmediata.", "Agustín Vial", "Insumos", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "21/10", "Hijas sin saldo: control de recepción parcial sobre órdenes madre.", "Agustín Vial", "Compras / Insumos", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "21/10", "Cierre operativo de contratistas al término de la temporada agrícola.", "María Jesús Vial", "Contratistas", "💻 Codeado sin revisión"),
+
+    ("Semana 19–23 Oct", "22/10", "Anulación de comprobante contable sin emitir contra-asiento distorsionador; comprobante queda ANULADO.", "María Jesús Vial", "Contabilidad", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "22/10", "Filtro del Libro Mayor excluyendo asientos anulados.", "María Jesús Vial", "Contabilidad", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "22/10", "Campo de comentario independiente en detalle del asiento (preservando la glosa).", "María Jesús Vial", "Contabilidad", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "22/10", "Exportación a Excel y PDF con formato institucional en balances y presupuestos.", "Mario Rodríguez", "Contabilidad", "💻 Codeado sin revisión"),
+
+    ("Semana 19–23 Oct", "23/10", "Ciclo de vida seguro de registros: desactivar primero; borrar definitivo restringido.", "Mario Rodríguez", "Parametrización", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "23/10", "Formulario de parámetros de empresa con validación de RUT y giro tributario.", "Mario Rodríguez", "Parametrización", "💻 Codeado sin revisión"),
+    ("Semana 19–23 Oct", "23/10", "Auditoría distribuida con historial de cambios accesible en cada tabla.", "María Jesús Vial", "Auditoría", "💻 Codeado sin revisión"),
+
+    # SEMANA 2: 26–30 OCTUBRE (26/10 AL 30/10)
+    ("Semana 26–30 Oct", "26/10", "Estado de Resultados mensual versus Estado de Situación Financiera clasificado al 31/12.", "María Jesús Vial", "Contabilidad", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "26/10", "Carga masiva de asientos contables restrictiva tipo Agrosoft (transacción atómica todo-o-nada).", "María Jesús Vial", "Contabilidad", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "26/10", "Presupuestos por departamento con semáforos porcentuales de ejecución.", "María Jesús Vial", "Presupuestos", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "26/10", "Líneas de imputación contable múltiple en Orden de Compra.", "María Jesús Vial", "Compras", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "26/10", "Alerta de dimensiones contables faltantes con solicitud directa al administrador.", "María Jesús Vial", "Compras / Contabilidad", "💻 Codeado sin revisión"),
+
+    ("Semana 26–30 Oct", "27/10", "Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte.", "María Jesús Vial", "Contabilidad", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "27/10", "Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos.", "María Jesús Vial", "Compras / Facturas", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "27/10", "Carga masiva de notas de cobro con archivo Excel estructurado.", "Mario Rodríguez", "Compras", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "27/10", "Reversa de proformas en periodo cerrado condicionada a aprobación previa.", "María Jesús Vial", "Contratistas / Contabilidad", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "27/10", "Activo fijo originado en OC recepcionada (reemplazando criterio de alta libre).", "Agustín Vial", "Activo Fijo", "💻 Codeado sin revisión"),
+
+    ("Semana 26–30 Oct", "28/10", "Cartola bancaria: no duplicar movimientos al reimportar el archivo semanal del mismo periodo; se omiten las lineas ya cargadas y se avisa cuantas. [02:18:21]", "Lupe Montero", "Tesorería", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "28/10", "Flujo de caja: check Ver en pesos con tipo de cambio del Banco Central de hoy (informativo, no cambia saldos nativos). No es la cartola. [02:37:40] [02:39:10]", "Lupe Montero", "Tesorería", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "28/10", "Asiento de banco anclado a la cartola (CARTOLA:{id}): el pago no genera asiento PAGO:{id} redundante. [02:30:57]", "María Jesús Vial", "Tesorería / Contabilidad", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "28/10", "Devolucion a proveedor: precio comercial de la guia (o digitado); el stock baja al costo promedio; la guia de llegada no se desarma. [01:38:17]", "Lupe Montero", "Insumos / Bodega", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "28/10", "Estado de cuenta por RUT (cliente, proveedor y productor). El folio abre el PDF de la factura o un modal del movimiento bancario; el historico pide rango de fechas. [02:57:46] [02:58:44] [02:59:03]", "Lupe / María Jesús", "Tesorería / Contrapartes", "💻 Codeado sin revisión"),
+
+    ("Semana 26–30 Oct", "29/10", "Protocolo de Doble Visto Bueno para modificación de proformas confirmadas.", "María Jesús Vial", "Contratistas", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "29/10", "Matriz 2x2 para control de cuadrillas, jornales y tratos por faena.", "María Jesús Vial", "Contratistas", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "29/10", "Control de acceso con PIN de seguridad para supervisores de temporada.", "María Jesús Vial", "Seguridad / PIN", "💻 Codeado sin revisión"),
+
+    ("Semana 26–30 Oct", "30/10", "Cobertura parcial de proformas por contratista y fecha de pago.", "María Jesús Vial", "Contratistas", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "30/10", "Compras Módulo 2: validación estricta de asociación factura-OC antes de pago.", "María Jesús Vial", "Compras", "💻 Codeado sin revisión"),
+    ("Semana 26–30 Oct", "30/10", "Comex: soporte para liquidaciones y notas de cobro de embarcadores y Asoex.", "Agustín Vial", "Compras / Comex", "💻 Codeado sin revisión"),
+
+    # SEMANA 3: 02–05 NOVIEMBRE
+    ("Semana 02–05 Nov", "03/11", "No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma.", "María Jesús Vial", "Contratistas / Traspaso", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "03/11", "Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos.", "María Jesús Vial", "Contratistas / Proformas", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "03/11", "Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos).", "María Jesús Vial", "Contratistas / Proformas", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "03/11", "Libro de Compras: no mostrar botón 'Contabilizar' si el documento no está asociado a una OC o Proforma.", "María Jesús Vial", "Compras / Libro Compras", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "03/11", "Hijas de insumos: solo la última guía recepcionada ajusta el saldo de la orden madre.", "Agustín Vial", "Insumos / Compras", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "03/11", "Calce de guías por código de artículo del maestro al recepcionar.", "Agustín Vial", "Insumos / Guías", "💻 Codeado sin revisión"),
+
+    ("Semana 02–05 Nov", "04/11", "Normalización visual de totales en tarjetas plegables según diseño acordado.", "María Jesús Vial", "Front / UI", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "04/11", "Unificación de vistas de detalle y edición en tablas para evitar clicks sin respuesta.", "María Jesús Vial", "Front / UI", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "04/11", "Esquema de eliminación seguro en Parametrización: desactivar primero; borrar definitivo solo admin.", "Mario Rodríguez", "Parametrización", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "04/11", "Revisión y ajuste contable de reversa en Tesorería.", "Lupe Montero", "Tesorería / Contabilidad", "💻 Codeado sin revisión"),
+
+    # SEMANA 3: JUEVES 05/11/2026 - REUNIÓN CON CLIENTES (FRANCISCA Y MARÍA JESÚS)
+    ("Semana 02–05 Nov", "05/11", "Estructura jerárquica unificada de 4 niveles acordada con Fran y MJ (Gerencia General, Gerencia de Área, Jefatura, Analista/Asistente).", "Fran / MJ", "Admin / Organigrama", "⏳ En QA"),
+    ("Semana 02–05 Nov", "05/11", "Retiro definitivo del mantenedor 'Administradores por módulo'; control de acceso y operación basado estrictamente en roles.", "Fran / MJ", "Admin / Seguridad", "⏳ En QA"),
+    ("Semana 02–05 Nov", "05/11", "Administración de usuarios ligada a la jerarquía: selección por área/rama y nivel con derivación automática de jefatura y topes.", "Fran / MJ", "Admin / Usuarios", "⏳ En QA"),
+    ("Semana 02–05 Nov", "05/11", "Mantenimiento de grupos y ramas de aprobación por área operativa (Agrícola, Packing, Finanzas, Contratistas) con topes diferenciados.", "María Jesús Vial", "Compras / Aprobaciones", "⏳ En QA"),
+    ("Semana 02–05 Nov", "05/11", "Regla estricta de visación: la orden de compra siempre pasa por la jefatura del área (sin saltarse a gerencia aunque el monto sea menor).", "María Jesús Vial", "Compras / Aprobaciones", "⏳ En QA"),
+    ("Semana 02–05 Nov", "05/11", "Tope máximo de visación obligatorio en el último aprobador de la escala (Gerencia General) para contención de errores de tipeo.", "Fran / MJ", "Compras / Aprobaciones", "⏳ En QA"),
+    ("Semana 02–05 Nov", "05/11", "Topes de visación multimoneda (CLP, USD, Yuanes) con tipo de cambio oficial del Banco Central editable y persistido fijo.", "Fran / MJ", "Parametrización / Monedas", "⏳ En QA"),
+    ("Semana 02–05 Nov", "05/11", "Modalidades colegiadas multi-aprobador: Unánime (AND) para aprobaciones conjuntas y Paralelo (OR) para suplencia operativa en faena.", "Fran / MJ", "Admin / Aprobaciones", "⏳ En QA"),
+
+    ("Semana 02–05 Nov", "05/11", "Recetas de insumos asociadas al embalaje (no a un solo packing) y consumo repartido por packing con centro de costo.", "MJ / Agustín", "Insumos / Recetas", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "05/11", "Consumo de insumos valorizado al precio promedio ponderado del stock mensual de bodega (sin FIFO rígido por guía).", "María Jesús Vial", "Insumos / Bodega", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "05/11", "Devolución de insumos a proveedor valorizada al precio de la guía de origen sin rebajar stock físico original.", "María Jesús Vial", "Insumos / Bodega", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "05/11", "Stock de guías de insumos se incrementa exclusivamente al confirmar la recepción física en faena con adjuntos y fotografías.", "María Jesús Vial", "Insumos / Guías", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "05/11", "Activo fijo originado estrictamente desde OC recepcionada con aviso preventivo de factura pendiente.", "María Jesús Vial", "Activo Fijo", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "05/11", "Reversa de proformas sin reapertura de periodo mensual: corrección directa sobre la línea del comprobante existente.", "María Jesús Vial", "Contabilidad / Proformas", "💻 Codeado sin revisión"),
+    ("Semana 02–05 Nov", "05/11", "Anulación de comprobantes contables: estado ANULADO con motivo registrado, visado por jefatura sin eliminación física.", "María Jesús Vial", "Contabilidad / Asientos", "💻 Codeado sin revisión"),
+]
+
+
+semanas_detalle = [
+    {
+        "nombre": "SEMANA 1: SEMANA 19–23 OCTUBRE (19/10 AL 23/10/2026)",
+        "resumen": "Semana de arquitectura base: unificación de fichas de contrapartes por RUT, robustecimiento de emisión DTE fail-closed con GoSocket, auditoría distribuida y anulación no distorsionadora de comprobantes contables.",
+        "dias": [
+            {
+                "fecha": "Lunes 19 de Octubre de 2026",
+                "titulo": "Fichas de Contraparte y Modales de Edición",
+                "solicitantes": "Agustín Vial, Mario Rodríguez y Lupe Montero",
+                "contexto": "Definición operativa de contrapartes acordada con el cliente: la contraparte es una ficha única identificada por RUT (sin duplicar datos entre cliente y proveedor). El productor se mantiene con flag 'esProductor' sin crear maestro independiente.",
+                "requerimientos": [
+                    "Ficha única de contraparte compartida por RUT para clientes y proveedores.",
+                    "Flag esProductor en contraparte (manteniendo el maestro Productor fuera como entidad independiente).",
+                    "Separación de click de fila (detalle) versus botón explícito de edición.",
+                    "Asociación de DTE a gastos generales y servicios sin obligar entrada a bodega."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/comercial/FichaContraparteModal.tsx",
+                    "ERP/erp_front/src/features/proveedores/ProveedoresPage.tsx"
+                ],
+                "visores": "docs/sesiones/carlos-vs-jose-2026-10-19/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Martes 20 de Octubre de 2026",
+                "titulo": "Procesos de Bodega, Devolución y Cierres DTE",
+                "solicitantes": "Agustín Vial y Lupe Montero",
+                "contexto": "Reglas de inventario en bodega central y frigorífico: la devolución valorizada no debe alterar el documento físico original de la recepción.",
+                "requerimientos": [
+                    "Emisión DTE con GoSocket en modalidad fail-closed (bloqueo ante caída del proveedor).",
+                    "Devolución de mercadería sin rebajar el documento físico original.",
+                    "Cierre mensual de bodegas bloqueando movimientos extemporáneos."
+                ],
+                "codigo": [
+                    "ERP/erp_back/src/modules/billing/billing-gateway.service.ts",
+                    "ERP/erp_front/src/features/insumos/CierreBodegaPage.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Miércoles 21 de Octubre de 2026",
+                "titulo": "Guías Manuales, Hijas sin Saldo y Cierre de Contratistas",
+                "solicitantes": "Agustín Vial y María Jesús Vial",
+                "contexto": "Control en recepción de guías de campo y cierre formal de faenas de contratistas al final del ciclo agrícola.",
+                "requerimientos": [
+                    "Registro de guías manuales de insumos sin obligatoriedad de factura inmediata.",
+                    "Hijas sin saldo: control de recepción parcial sobre órdenes madre.",
+                    "Cierre operativo de contratistas al término de la temporada agrícola."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx",
+                    "ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Jueves 22 de Octubre de 2026",
+                "titulo": "Auditoría Contable: Anulación de Asientos y Libro Mayor",
+                "solicitantes": "María Jesús Vial y Mario Rodríguez",
+                "contexto": "Integridad del libro mayor: la anulación no genera contra-asiento distorsionador; el comprobante pasa a estado ANULADO y queda fuera del libro oficial.",
+                "requerimientos": [
+                    "Anulación de comprobante contable sin emitir contra-asiento distorsionador; comprobante queda ANULADO.",
+                    "Filtro del Libro Mayor excluyendo asientos anulados.",
+                    "Campo de comentario independiente en detalle del asiento (preservando la glosa).",
+                    "Exportación a Excel y PDF con formato institucional en balances y presupuestos."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/contabilidad/AsientosPage.tsx",
+                    "ERP/erp_front/src/features/contabilidad/LibroMayorPage.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Viernes 23 de Octubre de 2026",
+                "titulo": "Ciclo de Desactivación Segura y Parámetros de Empresa",
+                "solicitantes": "Mario Rodríguez y María Jesús Vial",
+                "contexto": "Protección de datos: política de eliminación segura en parametrización desactivando registros antes de permitir borrado definitivo.",
+                "requerimientos": [
+                    "Ciclo de vida seguro de registros: desactivar primero; borrar definitivo restringido.",
+                    "Formulario de parámetros de empresa con validación de RUT y giro tributario.",
+                    "Auditoría distribuida con historial de cambios accesible en cada tabla."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/parametrizacion/ParametrizacionPages.tsx",
+                    "ERP/erp_front/src/features/admin/EmpresasAdminPage.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            }
+        ]
+    },
+    {
+        "nombre": "SEMANA 2: SEMANA 26–30 OCTUBRE (26/10 AL 30/10/2026)",
+        "resumen": "Reportes financieros avanzados, cartola bancaria sin duplicidades, notas de cobro Asoex, protocolo de doble visto bueno en contratistas y activo fijo vinculado a OC.",
+        "dias": [
+            {
+                "fecha": "Lunes 26 de Octubre de 2026",
+                "titulo": "Reportes Financieros y Carga Masiva Tipo Agrosoft",
+                "solicitantes": "María Jesús Vial",
+                "contexto": "Diferenciación contable estricta: Estado de Resultados mensual versus Estado de Situación Financiera clasificado al 31 de diciembre.",
+                "requerimientos": [
+                    "Estado de Resultados mensual versus Estado de Situación Financiera clasificado al 31/12.",
+                    "Carga masiva de asientos contables restrictiva tipo Agrosoft (transacción atómica todo-o-nada).",
+                    "Presupuestos por departamento con semáforos porcentuales de ejecución.",
+                    "Líneas de imputación contable múltiple en Orden de Compra.",
+                    "Alerta de dimensiones contables faltantes con solicitud directa al administrador."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/contabilidad/EstadoResultadosPage.tsx",
+                    "ERP/erp_front/src/features/contabilidad/SituacionFinancieraPage.tsx",
+                    "ERP/erp_front/src/features/contabilidad/CargaMasivaAsientosModal.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Martes 27 de Octubre de 2026",
+                "titulo": "Balance 8 Columnas, Notas de Cobro y Activo Fijo",
+                "solicitantes": "María Jesús Vial y Agustín Vial",
+                "contexto": "Consolidación de balance acumulativo desde inicio de año tributario y tratamiento de notas de cobro de exportación.",
+                "requerimientos": [
+                    "Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte.",
+                    "Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos.",
+                    "Carga masiva de notas de cobro con archivo Excel estructurado.",
+                    "Reversa de proformas en periodo cerrado condicionada a aprobación previa.",
+                    "Activo fijo originado en OC recepcionada (reemplazando criterio de alta libre)."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/contabilidad/BalanceOchoColumnasPage.tsx",
+                    "ERP/erp_front/src/features/compras/NotasCobroPage.tsx",
+                    "ERP/erp_front/src/features/activo-fijo/ActivoFijoPage.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Miércoles 28 de Octubre de 2026",
+                "titulo": "Tesorería: Cartola, flujo en pesos y Estado de Cuenta",
+                "solicitantes": "Lupe Montero y María Jesús Vial",
+                "contexto": "Conciliación bancaria exacta: el asiento de banco nace exclusivamente de la cartola (CARTOLA:{id}) para evitar duplicación con el pago.",
+                "requerimientos": [
+                    "Cartola bancaria: no duplicar movimientos al reimportar el archivo semanal del mismo periodo; se omiten las lineas ya cargadas y se avisa cuantas. [02:18:21]",
+                    "Flujo de caja: check Ver en pesos con tipo de cambio del Banco Central de hoy (informativo, no cambia saldos nativos). No es la cartola. [02:37:40] [02:39:10]",
+                    "Asiento de banco anclado a la cartola (CARTOLA:{id}): el pago no genera asiento PAGO:{id} redundante. [02:30:57]",
+                    "Devolucion a proveedor: precio comercial de la guia (o digitado); el stock baja al costo promedio; la guia de llegada no se desarma. [01:38:17]",
+                    "Estado de cuenta por RUT (cliente, proveedor y productor). El folio abre el PDF de la factura o un modal del movimiento bancario; el historico pide rango de fechas. [02:57:46] [02:58:44] [02:59:03]"
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/tesoreria/CartolaBancariaPage.tsx",
+                    "ERP/erp_front/src/features/tesoreria/EstadoCuentaRutPage.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Jueves 29 de Octubre de 2026",
+                "titulo": "Contratistas: Doble Visto Bueno y Matriz de Cuadrillas",
+                "solicitantes": "María Jesús Vial",
+                "contexto": "Seguridad en faena agrícola: modificación de proformas confirmadas requiere autorización formal de 2 niveles y clave PIN.",
+                "requerimientos": [
+                    "Protocolo de Doble Visto Bueno para modificación de proformas confirmadas.",
+                    "Matriz 2x2 para control de cuadrillas, jornales y tratos por faena.",
+                    "Control de acceso con PIN de seguridad para supervisores de temporada."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx",
+                    "ERP/erp_front/src/features/contratistas/MatrizCuadrillasModal.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Viernes 30 de Octubre de 2026",
+                "titulo": "Liquidaciones Comex, Proformas Parciales y Asociación OC",
+                "solicitantes": "María Jesús Vial y Agustín Vial",
+                "contexto": "Cierre operativo de compras y comercio exterior con soporte para pagos parciales de proformas.",
+                "requerimientos": [
+                    "Cobertura parcial de proformas por contratista y fecha de pago.",
+                    "Compras Módulo 2: validación estricta de asociación factura-OC antes de pago.",
+                    "Comex: soporte para liquidaciones y notas de cobro de embarcadores y Asoex."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx",
+                    "ERP/erp_front/src/features/compras/LibroComprasPage.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            }
+        ]
+    },
+    {
+        "nombre": "SEMANA 3: SEMANA 02–05 NOVIEMBRE (02/11 AL 05/11/2026)",
+        "resumen": "Reuniones de profundización técnica y sesión presencial con el cliente del jueves 05/11 (Francisca y María Jesús): unificación jerárquica de Organigrama y Aprobaciones, administración de usuarios derivada, topes multimoneda y reglas operativas de bodega.",
+        "dias": [
+            {
+                "fecha": "Martes 03 de Noviembre de 2026",
+                "titulo": "Traspaso de Proformas, Reversa sin Apertura de Periodo y Calce de Guías",
+                "solicitantes": "María Jesús Vial y Agustín Vial",
+                "contexto": "Definición sobre integridad contable: un periodo cerrado no se reabre bajo ninguna circunstancia. Toda corrección de proforma requiere protocolo formal de 2 vistos buenos y genera ajuste directo.",
+                "requerimientos": [
+                    "No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma.",
+                    "Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos.",
+                    "Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos).",
+                    "Libro de Compras: no mostrar botón 'Contabilizar' si el documento no está asociado a una OC o Proforma.",
+                    "Hijas de insumos: solo la última guía recepcionada ajusta el saldo de la orden madre.",
+                    "Calce de guías por código de artículo del maestro al recepcionar."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx",
+                    "ERP/erp_front/src/features/compras/LibroComprasPage.tsx",
+                    "ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx"
+                ],
+                "visores": "docs/sesiones/gaps-reunion-03-11-2026-11-04/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Miércoles 04 de Noviembre de 2026",
+                "titulo": "Normalización Visual Integral (almahue-diseno) y Unificación Detalle/Edición",
+                "solicitantes": "María Jesús Vial, Mario Rodríguez y Lupe Montero",
+                "contexto": "Revisión de usabilidad pactada con la administración: tarjetas de totales plegables arriba de cada libro, unificación de formularios de edición y esquema seguro de desactivación.",
+                "requerimientos": [
+                    "Normalización visual de totales en tarjetas plegables según diseño acordado.",
+                    "Unificación de vistas de detalle y edición en tablas para evitar clicks sin respuesta.",
+                    "Esquema de eliminación seguro en Parametrización: desactivar primero; borrar definitivo solo admin.",
+                    "Revisión y ajuste contable de reversa en Tesorería."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/components/common/CollapsibleLibroSection.tsx",
+                    "ERP/erp_front/src/features/compras/LibroComprasPage.tsx",
+                    "ERP/erp_front/src/features/parametrizacion/ParametrizacionPages.tsx"
+                ],
+                "visores": "docs/sesiones/review-cambios-cliente-2026-11-04/recorrido.html y comparacion.html"
+            },
+            {
+                "fecha": "Jueves 05 de Noviembre de 2026",
+                "titulo": "Reunión Sala Cliente: Organigrama Jerárquico, Aprobaciones por Área, Topes Multimoneda y Reglas de Negocio",
+                "solicitantes": "Francisca (Fran) y María Jesús Vial (MJ)",
+                "contexto": "Sesión principal con las clientes Fran y MJ (Screen Recording 2026-11-05 124610.mp4 / transcripcion-2026-11-05-reunion.md). Se acordaron los 4 niveles jerárquicos del organigrama (Gerencia General, Gerencia de Área, Jefatura, Analista), el retiro de 'Administradores por módulo', la derivación automática de jefaturas y topes al gestionar usuarios, el mantenimiento de cadenas de visación por área operativa, la obligatoriedad de firma de la jefatura, tope supremo en Gerencia General para evitar errores de tipeo, topes multimoneda (CLP/USD/Yuan) con tipo de cambio fijo del Banco Central, y reglas colegiadas multi-aprobador (unánime AND vs suplencia operativa OR).",
+                "requerimientos": [
+                    "Estructura jerárquica unificada de 4 niveles acordada con Fran y MJ (Gerencia General, Gerencia de Área, Jefatura, Analista/Asistente).",
+                    "Retiro definitivo del mantenedor 'Administradores por módulo'; control de acceso y operación basado estrictamente en roles.",
+                    "Administración de usuarios ligada a la jerarquía: selección por área/rama y nivel con derivación automática de jefatura y topes.",
+                    "Mantenimiento de grupos y ramas de aprobación por área operativa (Agrícola, Packing, Finanzas, Contratistas) con topes diferenciados.",
+                    "Regla estricta de visación: la orden de compra siempre pasa por la jefatura del área (sin saltarse a gerencia aunque el monto sea menor).",
+                    "Tope máximo de visación obligatorio en el último aprobador de la escala (Gerencia General) para contención de errores de tipeo.",
+                    "Topes de visación multimoneda (CLP, USD, Yuanes) con tipo de cambio oficial del Banco Central editable y persistido fijo.",
+                    "Modalidades colegiadas multi-aprobador: Unánime (AND) para aprobaciones conjuntas y Paralelo (OR) para suplencia operativa en faena.",
+                    "Recetas de insumos asociadas al embalaje (no a un solo packing) y consumo repartido por packing con centro de costo.",
+                    "Consumo de insumos valorizado al precio promedio ponderado del stock mensual de bodega (sin FIFO rígido por guía).",
+                    "Devolución de insumos a proveedor valorizada al precio de la guía de origen sin rebajar stock físico original.",
+                    "Stock de guías de insumos se incrementa exclusivamente al confirmar la recepción física en faena con adjuntos y fotografías.",
+                    "Activo fijo originado estrictamente desde OC recepcionada con aviso preventivo de factura pendiente.",
+                    "Reversa de proformas sin reapertura de periodo mensual: corrección directa sobre la línea del comprobante existente.",
+                    "Anulación de comprobantes contables: estado ANULADO con motivo registrado, visado por jefatura sin eliminación física."
+                ],
+                "codigo": [
+                    "ERP/erp_front/src/features/admin/OrganigramaPage.tsx",
+                    "ERP/erp_front/src/components/aprobaciones/EsquemaRamasAprobacion.tsx",
+                    "ERP/erp_front/src/pages/parametrizacion/UsuariosPage.tsx",
+                    "ERP/erp_front/src/features/compras/OrdenCompraWizardPage.tsx",
+                    "ERP/erp_front/src/features/insumos/OrdenesAplicacionPage.tsx",
+                    "ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx",
+                    "ERP/erp_front/src/features/contabilidad/AsientosPage.tsx",
+                    "ERP/erp_front/src/features/activo-fijo/ActivoFijoPage.tsx"
+                ],
+                "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y comparacion.html"
+            }
+        ]
+    }
+]
+
 
 def create_document():
     doc = docx.Document()
@@ -104,7 +451,7 @@ def create_document():
     title_p = doc.add_paragraph()
     title_p.paragraph_format.space_before = Pt(0)
     title_p.paragraph_format.space_after = Pt(2)
-    run_pre = title_p.add_run("ERP ALMAHUE · CONTROL EJECUTIVO Y AUDITORÍA TÉCNICA")
+    run_pre = title_p.add_run("ERP ALMAHUE · CONTROL EJECUTIVO Y AUDITORÍA DE REUNIONES")
     run_pre.font.name = "Segoe UI"
     run_pre.font.size = Pt(10)
     run_pre.font.bold = True
@@ -113,7 +460,7 @@ def create_document():
     h1 = doc.add_paragraph()
     h1.paragraph_format.space_before = Pt(2)
     h1.paragraph_format.space_after = Pt(6)
-    run_h1 = h1.add_run("Informe Unificado de Acuerdos y Requerimientos por Semana")
+    run_h1 = h1.add_run("Informe Unificado de Acuerdos con el Cliente por Semana")
     run_h1.font.name = "Segoe UI"
     run_h1.font.size = Pt(22)
     run_h1.font.bold = True
@@ -123,7 +470,7 @@ def create_document():
     sub_p.paragraph_format.space_before = Pt(0)
     sub_p.paragraph_format.space_after = Pt(14)
     run_sub = sub_p.add_run(
-        "Matriz de Cumplimiento tipo Checklist (Semana, Día, Acuerdos, Módulos y Estado) "
+        "Matriz de Cumplimiento tipo Checklist (Semana, Día, Acuerdos de Reunión, Solicitante, Módulo y Estado) "
         "y Detalle Técnico Pormenorizado con Evidencia en Código y Visores Interactivos"
     )
     run_sub.font.name = "Segoe UI"
@@ -137,10 +484,10 @@ def create_document():
     set_table_borders(meta_table, color="BBF7D0", sz="6")
 
     meta_items = [
-        ("FECHA DE EMISIÓN", "09 de Noviembre de 2026"),
-        ("ALCANCE AUDITADO", "3 Semanas (19/10 al 09/11/2026)"),
-        ("TOTAL ACUERDOS", "71 Requerimientos Consolidados"),
-        ("ESTADO GENERAL", "11 En QA · 60 Codeados pero sin revisión"),
+        ("FECHA DE EMISIÓN", "10 de Noviembre de 2026"),
+        ("ALCANCE AUDITADO", "3 Semanas de Reuniones (19/10 al 05/11/2026)"),
+        ("TOTAL ACUERDOS CLIENTE", "63 Requerimientos Formales"),
+        ("ESTADO GENERAL", "8 En QA · 55 Codeados sin revisión"),
     ]
 
     for idx, (lbl, val) in enumerate(meta_items):
@@ -191,123 +538,34 @@ def create_document():
     p_intro.paragraph_format.space_before = Pt(0)
     p_intro.paragraph_format.space_after = Pt(8)
     r_intro = p_intro.add_run(
-        "A continuación se presenta la matriz general de control donde se auditan los acuerdos "
-        "levantados en las sesiones con los clientes y usuarios clave de Agrícola Almahue "
-        "(María Jesús Vial, Fran, Lupe Montero, Agustín Vial, Mario Rodríguez y Sergio Donoso), "
-        "verificando su correspondencia en backend (NestJS / PostgreSQL) y frontend (React / Vite).\n\n"
+        "A continuación se presenta la matriz general de control donde se auditan exclusivamente los acuerdos "
+        "levantados en las sesiones con los clientes y contrapartes operativas de Agrícola Almahue "
+        "(María Jesús Vial, Francisca [Fran], Lupe Montero, Agustín Vial y Mario Rodríguez). "
+        "No se incluyen propuestas técnicas internas ni tareas que no hayan sido acordadas formalmente en reunión.\n\n"
         "Convención de Estados:\n"
-        "• ⏳ En QA: Acuerdos y requerimientos que han sido revisados, corregidos e implementados técnicamente "
-        "(como el ajuste integral a Administración de Usuarios, derivación automática de jefatura, saneamiento de errores 404, "
-        "topes de visación y normalización de jerarquías), los cuales quedan pendientes de validación formal en ciclo de QA.\n"
-        "• 💻 Codeados pero sin revisión: Acuerdos y requerimientos levantados en las sesiones de las últimas 3 semanas que ya se "
-        "encuentran implementados a nivel de código fuente (backend NestJS y frontend React), pendientes de contraste y revisión operativa con el cliente.\n\n"
-        "Nota de ordenamiento: Los acuerdos están organizados cronológicamente del más antiguo al más nuevo (19/10 al 09/11). "
-        "Por lo tanto, los 11 acuerdos de esta semana marcados como '⏳ En QA' se encuentran ubicados en el bloque final de la tabla (filas 61 a 71, fechas 06/11 - 09/11)."
+        "• ⏳ En QA: Acuerdos acordados en la reunión del jueves 05/11 (Organigrama & Reglas unificadas, "
+        "Administración de Usuarios con derivación, Topes multimoneda, Tope obligatorio en GG y Modalidades colegiadas AND/OR) "
+        "implementados a nivel integral y listos para validación funcional en el ciclo de pruebas.\n"
+        "• 💻 Codeados sin revisión: Acuerdos con el cliente implementados en código fuente (backend NestJS y frontend React), "
+        "pendientes de contraste y validación operativa conjunta con el usuario.\n\n"
+        "Nota de ordenamiento: Los acuerdos están organizados cronológicamente del más antiguo al más nuevo (19/10 al 05/11). "
+        "Los 8 acuerdos de la reunión del 05/11 marcados como '⏳ En QA' se ubican en el bloque de dicha jornada (filas 49 a 56)."
     )
     r_intro.font.name = "Segoe UI"
     r_intro.font.size = Pt(9.5)
     r_intro.font.color.rgb = RGBColor(75, 85, 99)
 
     # Datos exhaustivos del checklist (orden cronológico ascendente: del más antiguo al más nuevo)
-    checklist_data = [
-        # SEMANA 1: SEMANA 19–23 OCTUBRE (19/10 AL 23/10) - CODEADOS PERO SIN REVISIÓN
-        ("Semana 19–23 Oct", "19/10", "Ficha única de contraparte compartida por RUT para clientes, proveedores y productores.", "Contrapartes", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "19/10", "Flag esProductor en contraparte (manteniendo el maestro Productor fuera como entidad independiente).", "Contrapartes / Comercial", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "19/10", "Separación de click de fila (detalle) versus botón explícito de edición.", "Front / UI", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "19/10", "Asociación de DTE a gastos generales y servicios sin obligar entrada a bodega.", "Compras / DTE", "💻 Codeados pero sin revisión"),
-
-        ("Semana 19–23 Oct", "20/10", "Emisión DTE con GoSocket en modalidad fail-closed (bloqueo ante caída del proveedor).", "Facturación / DTE", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "20/10", "Devolución de mercadería sin rebajar el documento físico original.", "Insumos / Bodega", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "20/10", "Cierre mensual de bodegas bloqueando movimientos extemporáneos.", "Insumos / Bodega", "💻 Codeados pero sin revisión"),
-
-        ("Semana 19–23 Oct", "21/10", "Registro de guías manuales de insumos sin obligatoriedad de factura inmediata.", "Insumos", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "21/10", "Hijas sin saldo: control de recepción parcial sobre órdenes madre.", "Compras / Insumos", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "21/10", "Cierre operativo de contratistas al término de la temporada agrícola.", "Contratistas", "💻 Codeados pero sin revisión"),
-
-        ("Semana 19–23 Oct", "22/10", "Anulación de comprobante contable sin emitir contra-asiento distorsionador; comprobante queda ANULADO.", "Contabilidad", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "22/10", "Filtro del Libro Mayor excluyendo asientos anulados.", "Contabilidad", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "22/10", "Campo de comentario independiente en detalle del asiento (preservando la glosa).", "Contabilidad", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "22/10", "Exportación a Excel y PDF con formato institucional en balances y presupuestos.", "Contabilidad", "💻 Codeados pero sin revisión"),
-
-        ("Semana 19–23 Oct", "23/10", "Ciclo de vida seguro de registros: desactivar primero; borrar definitivo restringido.", "Parametrización", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "23/10", "Formulario de parámetros de empresa con validación de RUT y giro tributario.", "Parametrización", "💻 Codeados pero sin revisión"),
-        ("Semana 19–23 Oct", "23/10", "Auditoría distribuida con historial de cambios accesible en cada tabla.", "Auditoría", "💻 Codeados pero sin revisión"),
-
-        # SEMANA 2: SEMANA 26–30 OCTUBRE (26/10 AL 30/10) - CODEADOS PERO SIN REVISIÓN
-        ("Semana 26–30 Oct", "26/10", "Estado de Resultados mensual versus Estado de Situación Financiera clasificado al 31/12.", "Contabilidad", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "26/10", "Carga masiva de asientos contables restrictiva tipo Agrosoft (transacción atómica todo-o-nada).", "Contabilidad", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "26/10", "Presupuestos por departamento con semáforos porcentuales de ejecución.", "Presupuestos", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "26/10", "Líneas de imputación contable múltiple en Orden de Compra.", "Compras", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "26/10", "Alerta de dimensiones contables faltantes con solicitud directa al administrador.", "Compras / Contabilidad", "💻 Codeados pero sin revisión"),
-
-        ("Semana 26–30 Oct", "27/10", "Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte.", "Contabilidad", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "27/10", "Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos.", "Compras / Facturas", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "27/10", "Carga masiva de notas de cobro con archivo Excel estructurado.", "Compras", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "27/10", "Reversa de proformas en periodo cerrado condicionada a aprobación previa.", "Contratistas / Contabilidad", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "27/10", "Activo fijo originado en OC recepcionada (reemplazando criterio de alta libre).", "Activo Fijo", "💻 Codeados pero sin revisión"),
-
-        ("Semana 26–30 Oct", "28/10", "Cartola bancaria: no duplicar movimientos al reimportar archivos del mismo periodo.", "Tesorería", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "28/10", "Ver cartola en moneda base (pesos chilenos) con tipo de cambio informado.", "Tesorería", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "28/10", "Asiento de banco anclado a la cartola (CARTOLA:{id}): el pago no genera asiento PAGO:{id} redundante.", "Tesorería / Contabilidad", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "28/10", "Devolución de insumos valorizada al precio exacto de la guía o factura de compra.", "Insumos / Bodega", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "28/10", "Estado de cuenta por RUT (anticipos y pagos) consolidado para cliente, proveedor y productor.", "Tesorería / Contrapartes", "💻 Codeados pero sin revisión"),
-
-        ("Semana 26–30 Oct", "29/10", "Protocolo de Doble Visto Bueno para modificación de proformas confirmadas.", "Contratistas", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "29/10", "Matriz 2x2 para control de cuadrillas, jornales y tratos por faena.", "Contratistas", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "29/10", "Control de acceso con PIN de seguridad para supervisores de temporada.", "Seguridad / PIN", "💻 Codeados pero sin revisión"),
-
-        ("Semana 26–30 Oct", "30/10", "Cobertura parcial de proformas por contratista y fecha de pago.", "Contratistas", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "30/10", "Compras Módulo 2: validación estricta de asociación factura-OC antes de pago.", "Compras", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "30/10", "Comex: soporte para liquidaciones y notas de cobro de embarcadores y Asoex.", "Compras / Comex", "💻 Codeados pero sin revisión"),
-        ("Semana 26–30 Oct", "30/10", "Migraciones de base de datos de compras aplicadas en entorno local.", "Base de Datos", "💻 Codeados pero sin revisión"),
-
-        # SEMANA 3: ESTA SEMANA (02/11 AL 09/11) - REQUERIMIENTOS 03/11 AL 05/11 (CODEADOS PERO SIN REVISIÓN)
-        ("Esta Semana", "03/11", "No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma.", "Contratistas / Traspaso", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "03/11", "Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos.", "Contratistas / Proformas", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "03/11", "Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos).", "Contratistas / Proformas", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "03/11", "Libro de Compras: no mostrar botón 'Contabilizar' si el documento no está asociado a una OC o Proforma.", "Compras / Libro Compras", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "03/11", "Hijas de insumos: solo la última guía recepcionada ajusta el saldo de la orden madre.", "Insumos / Compras", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "03/11", "Calce de guías por código de artículo del maestro al recepcionar.", "Insumos / Guías", "💻 Codeados pero sin revisión"),
-
-        ("Esta Semana", "04/11", "Normalización visual integral (almahue-diseno): totales en cards plegables, barra con filtro integrado, badges centrados.", "Front / UI", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "04/11", "Unificación de vistas de detalle y edición en tablas para evitar clicks sin respuesta visual.", "Front / UI", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "04/11", "Esquema de eliminación seguro en Parametrización: desactivar primero; borrar definitivo solo administradores.", "Parametrización", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "04/11", "Revisión y ajuste contable de reversa en Tesorería.", "Tesorería / Contabilidad", "💻 Codeados pero sin revisión"),
-
-        ("Esta Semana", "05/11", "Grupos y escalas se mantienen como motor de aprobación de OC (no reemplazados por organigrama informativo).", "Compras / Aprobaciones", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Siempre firma la jefatura; tope obligatorio en el último aprobador de la escala para evitar errores de tipeo.", "Compras / Aprobaciones", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Topes multimoneda (CLP, USD, Yuan) con tipo de cambio sugerido del Banco Central editable y guardado fijo.", "Parametrización / Monedas", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Recetas de insumos asociadas al embalaje (no a un solo packing). En el consumo se distribuyen cantidades por packing.", "Insumos / Recetas", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Consumo valorizado al precio promedio ponderado del stock mensual (sin FIFO por guía).", "Insumos / Bodega", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Devolución a proveedor valorizada al precio de la guía pero sin restar stock físico de origen.", "Insumos / Bodega", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Stock de guías recibidas se incrementa exclusivamente al confirmar la recepción (pestaña 'Por confirmar') con fotos y adjuntos.", "Insumos / Guías", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Activo fijo: el maestro nace exclusivamente cuando la OC tipo activo fijo está recepcionada (aviso si falta factura).", "Activo Fijo", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Reversa de proformas: se edita la línea del asiento existente (sin crear asiento nuevo de reversa ni ajuste).", "Contabilidad / Proformas", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Anulación de comprobantes: estado ANULADO con motivo registrado, ejecutado por la jefatura o mediante solicitud.", "Contabilidad / Asientos", "💻 Codeados pero sin revisión"),
-        ("Esta Semana", "05/11", "Retiro de 'Administradores por módulo' de la operación; control de acceso basado estrictamente en roles.", "Admin / Seguridad", "💻 Codeados pero sin revisión"),
-
-        # SEMANA 3: ESTA SEMANA (06/11 AL 09/11) - AJUSTES REVISADOS, CORREGIDOS E INTEGRADOS (PENDIENTE QA)
-        ("Esta Semana", "06/11 - 09/11", "Ajuste e integración a Administración de Usuarios: selección secuencial Rama y Nivel, derivación automática de jefatura, eliminación de campos no admitidos y sincronización de topes.", "Admin / Usuarios", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Unificación Conceptual: Rango de Autoridad (Decisión 1 a 4) vs Nivel de Ramas (Ubicación & Herencia 1 a 3+). El 1 es siempre el valor más importante.", "Admin / Aprobaciones", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Eliminación total del rastro de configuración anterior (barras legadas, botones 'Niveles', 'Árbol de Grupos', inputs huérfanos y 20 grupos anteriores en Organigrama y Usuarios).", "Admin / Aprobaciones", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Creación dinámica de ramas ('+ Nueva Rama', soporte de múltiples ramas Nivel 1 en paralelo o Dirección Nivel 1, Nivel 2 Ramas operativas).", "Admin / Aprobaciones", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Nombres de eslabones 100% configurables por el usuario con personalización de etiqueta por rama (rangoEtiqueta) y gestión interactiva de personas.", "Admin / Aprobaciones", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "3 Modalidades de Aprobación en Reglas: Paralelo OR (opciones no excluyentes), Unánime AND (bloque vinculado) y Escala Secuencial con disposición vertical estricta.", "Admin / Aprobaciones", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Inversión y corrección de orden jerárquico de escalas secuenciales (3.1 Jefatura sobre 3.2 Subjefatura) e integración total de usuarios en BD.", "Admin / Aprobaciones", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Reglas para puestos compartidos: configuración explícita AND u OR a partir de la jefatura, manteniendo nivel base Rango 4 sin configuración de visación.", "Admin / Aprobaciones", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Normalización visual y modal ancho de configuración de eslabón (size='wide', 2 columnas equilibradas y KPIs plegables según almahue-diseno).", "Admin / UI", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Auditoría de flujo de datos, resiliencia y eliminación de llamadas a APIs inexistentes (404) con sincronización backend de jefeId y montoMaxAprobacion.", "Front / Core", "⏳ En QA"),
-        ("Esta Semana", "06/11 - 09/11", "Simulador de escalamiento jerárquico corregido sin auto-aprobación de Rango 4 (anti-requisito canónico de autoaprobación).", "Admin / Aprobaciones", "⏳ En QA"),
-    ]
-
+    # Formato: (Semana, Día, Acuerdo, Solicitante, Módulo, Estado)
     # Construcción de la tabla Matriz / Checklist con Numeración Correlativa
     cols = [
-        ("N°", Inches(0.45)),
-        ("SEMANA", Inches(0.95)),
-        ("DÍA", Inches(0.65)),
-        ("ACUERDO / REQUERIMIENTO AUDITADO", Inches(2.90)),
-        ("MÓDULO", Inches(0.95)),
-        ("ESTADO", Inches(1.30)),
+        ("N°", Inches(0.40)),
+        ("SEMANA", Inches(0.90)),
+        ("DÍA", Inches(0.55)),
+        ("ACUERDO / REQUERIMIENTO AUDITADO", Inches(2.70)),
+        ("SOLICITANTE", Inches(0.95)),
+        ("MÓDULO", Inches(0.90)),
+        ("ESTADO", Inches(1.10)),
     ]
 
     chk_table = doc.add_table(rows=len(checklist_data) + 1, cols=len(cols))
@@ -320,11 +578,11 @@ def create_document():
         c = hdr_cells[i]
         c.width = col_w
         set_cell_background(c, "15803D")
-        set_cell_margins(c, top=100, bottom=100, left=100, right=100)
+        set_cell_margins(c, top=100, bottom=100, left=80, right=80)
         p = c.paragraphs[0]
         p.paragraph_format.space_before = Pt(0)
         p.paragraph_format.space_after = Pt(0)
-        if i in [0, 2, 5]:
+        if i in [0, 2, 6]:
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         r = p.add_run(col_name)
         r.font.name = "Segoe UI"
@@ -335,34 +593,32 @@ def create_document():
     # Filas de datos
     current_week = ""
     for row_idx, item in enumerate(checklist_data, start=1):
-        semana, dia, acuerdo, modulo, estado = item
+        semana, dia, acuerdo, solicitante, modulo, estado = item
         cells = chk_table.rows[row_idx].cells
 
-        # Color de fondo: alternar suave o destacar cambio de semana
+        # Color de fondo: alternar suave
         bg_color = "F9FAFB" if row_idx % 2 == 0 else "FFFFFF"
         if semana != current_week:
             current_week = semana
 
-        valores_fila = [str(row_idx), semana, dia, acuerdo, modulo, estado]
+        valores_fila = [str(row_idx), semana, dia, acuerdo, solicitante, modulo, estado]
         for i, val in enumerate(valores_fila):
             c = cells[i]
             c.width = cols[i][1]
-            if i == 5: # Estado
-                if "Pendiente" in val or "QA" in val:
+            if i == 6: # Estado
+                if "QA" in val:
                     set_cell_background(c, "FEF3C7") # Ámbar suave
-                elif "Codeado" in val or "sin revisión" in val:
-                    set_cell_background(c, "EFF6FF") # Azul suave
                 else:
-                    set_cell_background(c, "DCFCE7") # Verde suave
+                    set_cell_background(c, "EFF6FF") # Azul suave
             else:
                 set_cell_background(c, bg_color)
 
-            set_cell_margins(c, top=80, bottom=80, left=70, right=70)
+            set_cell_margins(c, top=70, bottom=70, left=60, right=60)
             p = c.paragraphs[0]
             p.paragraph_format.space_before = Pt(0)
             p.paragraph_format.space_after = Pt(0)
 
-            if i in [0, 2, 5]: # N°, Día, Estado centrados
+            if i in [0, 2, 6]: # N°, Día, Estado centrados
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
             r = p.add_run(val)
@@ -371,11 +627,11 @@ def create_document():
             if i == 0: # N°
                 r.font.size = Pt(8.5)
                 r.font.bold = True
-                r.font.color.rgb = RGBColor(180, 83, 9) if row_idx >= 61 else RGBColor(31, 41, 55)
+                r.font.color.rgb = RGBColor(180, 83, 9) if "QA" in estado else RGBColor(31, 41, 55)
             elif i == 1: # Semana
                 r.font.size = Pt(8)
                 r.font.bold = True
-                r.font.color.rgb = RGBColor(15, 81, 50) if "Esta" in val else RGBColor(55, 65, 81)
+                r.font.color.rgb = RGBColor(15, 81, 50) if "02–05" in val else RGBColor(55, 65, 81)
             elif i == 2: # Día
                 r.font.size = Pt(8)
                 r.font.bold = True
@@ -383,18 +639,20 @@ def create_document():
             elif i == 3: # Acuerdo
                 r.font.size = Pt(8.5)
                 r.font.color.rgb = RGBColor(31, 41, 55)
-            elif i == 4: # Módulo
-                r.font.size = Pt(8)
-                r.font.color.rgb = RGBColor(75, 85, 99)
-            elif i == 5: # Estado
+            elif i == 4: # Solicitante
                 r.font.size = Pt(8)
                 r.font.bold = True
-                if "Pendiente" in val or "QA" in val:
+                r.font.color.rgb = RGBColor(15, 81, 50)
+            elif i == 5: # Módulo
+                r.font.size = Pt(8)
+                r.font.color.rgb = RGBColor(75, 85, 99)
+            elif i == 6: # Estado
+                r.font.size = Pt(8)
+                r.font.bold = True
+                if "QA" in val:
                     r.font.color.rgb = RGBColor(180, 83, 9) # Ámbar / Naranja (En QA)
-                elif "Codeado" in val or "sin revisión" in val:
-                    r.font.color.rgb = RGBColor(29, 78, 216) # Azul corporativo (Codeados pero sin revisión)
                 else:
-                    r.font.color.rgb = RGBColor(21, 128, 61) # Verde éxito
+                    r.font.color.rgb = RGBColor(29, 78, 216) # Azul corporativo (Codeados sin revisión)
 
     doc.add_page_break()
 
@@ -404,7 +662,7 @@ def create_document():
     sec2_h = doc.add_paragraph()
     sec2_h.paragraph_format.space_before = Pt(16)
     sec2_h.paragraph_format.space_after = Pt(4)
-    run_s2 = sec2_h.add_run("2. Detalle Pormenorizado de Requerimientos por Semana y Día")
+    run_s2 = sec2_h.add_run("2. Detalle Pormenorizado de Requerimientos con el Cliente por Semana y Día")
     run_s2.font.name = "Segoe UI"
     run_s2.font.size = Pt(16)
     run_s2.font.bold = True
@@ -420,279 +678,7 @@ def create_document():
     r_por1.font.color.rgb = RGBColor(21, 128, 61)
     add_hyperlink(p_portal, "https://cvallejosdevint.github.io/ERP_Almahue-Gantt/", "https://cvallejosdevint.github.io/ERP_Almahue-Gantt/")
 
-    # Detalle estructurado (orden cronológico ascendente: del más antiguo al más nuevo)
-    semanas_detalle = [
-        {
-            "nombre": "SEMANA 1: SEMANA 19–23 OCTUBRE (19/10 AL 23/10/2026)",
-            "resumen": "Semana de arquitectura base: unificación de fichas de contrapartes por RUT, robustecimiento de emisión DTE fail-closed con GoSocket, auditoría distribuida y anulación no distorsionadora de comprobantes contables.",
-            "dias": [
-                {
-                    "fecha": "Lunes 19 de Octubre de 2026",
-                    "titulo": "Fichas de Contraparte y Modales de Edición",
-                    "contexto": "Resolución del requerimiento histórico de Carlos vs José: la contraparte es una ficha única identificada por RUT (sin duplicar datos entre cliente y proveedor). El productor se mantiene con flag 'esProductor' sin crear maestro independiente.",
-                    "requerimientos": [
-                        "Ficha única de contraparte compartida por RUT entre cliente y proveedor.",
-                        "Flag esProductor en ficha única (maestro Productor se mantiene fuera como entidad separada).",
-                        "Separación estricta entre click de fila (detalle) y botón de edición.",
-                        "Asociación de DTE a gastos generales y servicios sin obligar ingreso a bodega."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/comercial/FichaContraparteModal.tsx",
-                        "ERP/erp_front/src/features/proveedores/ProveedoresPage.tsx"
-                    ],
-                    "visores": "docs/sesiones/carlos-vs-jose-2026-10-19/recorrido.html y comparacion.html"
-                },
-                {
-                    "fecha": "Martes 20 de Octubre de 2026",
-                    "titulo": "Procesos de Bodega, Devolución y Cierres DTE",
-                    "contexto": "Reglas de inventario en bodega central y frigorífico: la devolución valorizada no debe alterar el documento físico original de la recepción.",
-                    "requerimientos": [
-                        "Integración DTE con GoSocket en modalidad fail-closed.",
-                        "Devolución de mercadería sin alterar el documento físico de origen.",
-                        "Bloqueo de movimientos de inventario en bodegas con cierre mensual activo."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/insumos/InsumosPages.tsx",
-                        "ERP/erp_back/src/modules/billing/billing-gateway.service.ts"
-                    ],
-                    "visores": "docs/sesiones/gosocket-emision-2026-10-20/recorrido.html y comparacion.html"
-                },
-                {
-                    "fecha": "Miércoles 21 de Octubre de 2026",
-                    "titulo": "Guías Manuales, Hijas sin Saldo y Cierre Contratistas",
-                    "contexto": "Sesión remota con María Jesús, Fran y Lupe. Operación en faena con guías de despacho manuales emitidas en terreno sin factura inmediata.",
-                    "requerimientos": [
-                        "Registro de guías de despacho manuales con fecha y número de guía física.",
-                        "Control de saldos en recepciones parciales sobre órdenes madre.",
-                        "Cierre de temporada para proformas contratistas."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx",
-                        "ERP/erp_front/src/features/contratistas/CierreContratistasPage.tsx"
-                    ],
-                    "visores": "docs/sesiones/manual-cliente-2026-10-21/recorrido.html"
-                },
-                {
-                    "fecha": "Jueves 22 de Octubre de 2026",
-                    "titulo": "Asientos Contables, Libros y Presupuestos",
-                    "contexto": "Regla contable solicitada por María Jesús: al anular un comprobante no debe crearse un contra-asiento distorsionador que abulte las sumas del mayor.",
-                    "requerimientos": [
-                        "Comprobante anulado cambia de estado a ANULADO y sale del Libro Mayor sin generar contra-asientos.",
-                        "Filtro en Libro Mayor para omitir automáticamente anulados.",
-                        "Campo de comentario independiente en detalle del asiento.",
-                        "Exportación a Excel y PDF con formato institucional en balances."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/contabilidad/AsientosPage.tsx",
-                        "ERP/erp_front/src/features/contabilidad/LibroDiarioMayorPages.tsx"
-                    ],
-                    "visores": "docs/sesiones/correcciones-reunion-21-10-2026-10-22/recorrido.html y comparacion.html"
-                },
-                {
-                    "fecha": "Viernes 23 de Octubre de 2026",
-                    "titulo": "Parametrización y Ciclo de Vida Seguro de Registros",
-                    "contexto": "Estándar de seguridad para evitar pérdida accidental de datos maestros en fundos, cuarteles y centros de costo.",
-                    "requerimientos": [
-                        "Ciclo de vida en dos fases: Inactivar (operadores) vs Eliminar definitivo (administrador sobre registros inactivos).",
-                        "Validación de RUT y giros en formulario de empresas.",
-                        "Historial de auditoría accesible por pestaña en cada tabla maestra."
-                    ],
-                    "codigo": ["ERP/erp_front/src/features/parametrizacion/ParametrizacionPages.tsx"],
-                    "visores": "docs/sesiones/parametrizacion-formularios-2026-10-23/recorrido.html y comparacion.html"
-                }
-            ]
-        },
-        {
-            "nombre": "SEMANA 2: SEMANA 26–30 OCTUBRE (26/10 AL 30/10/2026)",
-            "resumen": "Semana de consolidación de estados financieros, balance acumulativo anual de 8 columnas, protocolo estricto de carga masiva de asientos tipo Agrosoft, liquidación de notas de cobro para Asoex/embarcadores y matriz 2x2 de contratistas.",
-            "dias": [
-                {
-                    "fecha": "Lunes 26 de Octubre de 2026",
-                    "titulo": "Revisión Presencial Integral: Estados Financieros, Carga Masiva Agrosoft y Reglas OC",
-                    "contexto": "Reunión presencial extensa en oficinas centrales de Almahue con María Jesús Vial. Se auditó la presentación de balances, la carga masiva transaccional y la imputación contable de órdenes de compra.",
-                    "requerimientos": [
-                        "Estado de Resultados mensual versus Estado de Situación Financiera clasificado al 31/12.",
-                        "Carga masiva de comprobantes con validación atómica todo-o-nada tipo Agrosoft.",
-                        "Presupuesto por departamento con semáforos porcentuales de ejecución y alertas.",
-                        "Múltiples líneas de imputación contable en Orden de Compra.",
-                        "Alerta de dimensiones contables faltantes con solicitud directa al administrador."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/contabilidad/EstadosFinancierosPage.tsx",
-                        "ERP/erp_front/src/features/contabilidad/AsientosPage.tsx",
-                        "ERP/erp_front/src/features/compras/OrdenCompraWizardPage.tsx",
-                        "ERP/erp_back/src/modules/contabilidad/contabilidad.service.ts"
-                    ],
-                    "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y docs/sesiones/parametrizacion-plan-oc-2026-10-27/comparacion.html"
-                },
-                {
-                    "fecha": "Martes 27 de Octubre de 2026",
-                    "titulo": "Balance de 8 Columnas Acumulativo, Reversa de Proformas y Activo Fijo",
-                    "contexto": "Sesiones AM y PM con María Jesús y Fran. Ajustes al balance tributario de 8 columnas para que abarque desde el 1 de enero hasta el periodo consultado, y restricción de alta de activo fijo sujeta a OC recepcionada.",
-                    "requerimientos": [
-                        "Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte.",
-                        "Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos.",
-                        "Carga masiva de notas de cobro con archivo Excel estructurado.",
-                        "Reversa de proformas en periodo cerrado condicionada a aprobación previa.",
-                        "Activo fijo originado en OC recepcionada (reemplazando criterio de alta libre)."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/contabilidad/Balance8ColumnasPage.tsx",
-                        "ERP/erp_front/src/features/compras/NotasCobroPage.tsx",
-                        "ERP/erp_front/src/features/activo-fijo/ActivoFijoPage.tsx"
-                    ],
-                    "visores": "docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/recorrido.html y docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/comparacion.html"
-                },
-                {
-                    "fecha": "Miércoles 28 de Octubre de 2026",
-                    "titulo": "Tesorería Integral Lupe, Ver Cartola en Pesos y Devolución Insumos",
-                    "contexto": "Sesión técnica con Lupe y Mario. Se blindó la cartola bancaria contra reimportaciones duplicadas, se eliminó la generación distorsionadora de asientos 'PAGO:{id}' y se creó la vista en pesos de cartolas en moneda extranjera.",
-                    "requerimientos": [
-                        "No duplicidad de movimientos bancarios en reimportaciones del mismo periodo.",
-                        "Botón 'Ver en pesos' con tipo de cambio editable y exportación PDF/Excel de cartolas.",
-                        "Asiento bancario anclado exclusivamente al comprobante CARTOLA:{id}; pago o cobro solo realiza calce y aging.",
-                        "Devolución de insumos valorizada al precio exacto de la guía o factura de compra.",
-                        "Estado de cuenta unificado por RUT con anticipos, pagos y facturas pendientes."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/tesoreria/CartolaBancariaPage.tsx",
-                        "ERP/erp_front/src/features/tesoreria/TesoreriaPagosPage.tsx",
-                        "ERP/erp_back/src/modules/tesoreria/tesoreria.service.ts"
-                    ],
-                    "visores": "docs/sesiones/tesoreria-ajuste-2026-11-04/recorrido.html y docs/sesiones/tesoreria-ajuste-2026-11-04/comparacion.html"
-                },
-                {
-                    "fecha": "Jueves 29 de Octubre de 2026",
-                    "titulo": "Doble Visto Bueno y Matriz de Control de Contratistas",
-                    "contexto": "Acuerdos del correo de María Jesús sobre el cierre de temporada: asegurar que ningún trato o jornal pueda ser modificado sin la doble autorización de jefatura y gerencia.",
-                    "requerimientos": [
-                        "Matriz 2x2 para control de cuadrillas, jornales y tratos por faena.",
-                        "Firma digital con PIN de seguridad para supervisores de temporada.",
-                        "Transición formal de proformas en estado DEFINITIVA con permisos contratistas:write."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx",
-                        "ERP/erp_front/src/features/contratistas/CierreContratistasPage.tsx"
-                    ],
-                    "visores": "docs/sesiones/cierre-contratistas-matriz-2x2-2026-10-29/recorrido.html y docs/sesiones/cierre-contratistas-matriz-2x2-2026-10-29/comparacion.html"
-                },
-                {
-                    "fecha": "Viernes 30 de Octubre de 2026",
-                    "titulo": "Cobertura Parcial de Proformas, Comex y Compras Módulo 2",
-                    "contexto": "Cierre de contratistas y comercio exterior. Soporte para liquidaciones parciales de contratistas por fecha de pago y notas de cobro vinculadas a despachos de exportación.",
-                    "requerimientos": [
-                        "Cobertura parcial de proformas por contratista y fecha de pago.",
-                        "Compras Módulo 2: validación estricta de asociación factura-OC antes de pago.",
-                        "Comex: soporte para liquidaciones y notas de cobro de embarcadores y Asoex.",
-                        "Migraciones de base de datos de compras aplicadas en entorno local."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx",
-                        "ERP/erp_front/src/features/compras/NotasCobroPage.tsx",
-                        "ERP/erp_back/src/modules/compras/notas-cobro.service.ts"
-                    ],
-                    "visores": "docs/sesiones/compras-mejoras-modulo2-2026-10-30/recorrido.html y docs/sesiones/compras-mejoras-modulo2-2026-10-30/comparacion.html"
-                }
-            ]
-        },
-        {
-            "nombre": "SEMANA 3: ESTA SEMANA (02/11 AL 09/11/2026)",
-            "resumen": "Semana culminante de consolidación institucional. Se resolvió la unificación conceptual de roles vs ramas, el motor dinámico de aprobaciones por ramas en paralelo, eliminación del rastro anterior de grupos, resiliencia 404 en Modo Real, integración de usuarios en BD, derivación automática de jefaturas y build de producción 100% verde.",
-            "dias": [
-                {
-                    "fecha": "Martes 03 de Noviembre de 2026",
-                    "titulo": "Traspaso de Proformas, Reversa sin Apertura de Periodo y Calce de Guías",
-                    "contexto": "Definición sobre integridad contable: un periodo cerrado no se reabre bajo ninguna circunstancia. Toda corrección de proforma requiere protocolo formal de 2 vistos buenos y genera ajuste directo.",
-                    "requerimientos": [
-                        "No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma.",
-                        "Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos.",
-                        "Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos).",
-                        "Libro de Compras: no mostrar botón 'Contabilizar' si el documento no está asociado a una OC o Proforma.",
-                        "Hijas de insumos: solo la última guía recepcionada ajusta el saldo de la orden madre.",
-                        "Calce de guías por código de artículo del maestro al recepcionar."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx",
-                        "ERP/erp_front/src/features/compras/LibroComprasPage.tsx",
-                        "ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx"
-                    ],
-                    "visores": "docs/sesiones/gaps-reunion-03-11-2026-11-04/recorrido.html y docs/sesiones/gaps-reunion-03-11-2026-11-04/comparacion.html"
-                },
-                {
-                    "fecha": "Miércoles 04 de Noviembre de 2026",
-                    "titulo": "Normalización Visual Integral (almahue-diseno) y Unificación Detalle/Edición",
-                    "contexto": "Revisión exhaustiva de usabilidad. Se implementaron los 9 principios de diseño visual: totales en tarjetas plegables, colores de acción unificados, tooltip al pasar el cursor, badges de estado centrados, y eliminación de clicks en filas sin feedback.",
-                    "requerimientos": [
-                        "Cards plegables con totales de control arriba de cada grilla operativa.",
-                        "Unificación de modal de lectura y edición para evitar confusiones de interfaz.",
-                        "Eliminación en 2 fases en Parametrización: Inactivar (operadores) vs Eliminar Definitivo (solo Administradores sobre inactivos).",
-                        "Revisión de ajuste contable de reversa en Tesorería."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/components/common/CollapsibleLibroSection.tsx (Cards plegables de totales)",
-                        "ERP/erp_front/src/features/compras/ComprasPages.tsx y LibroComprasPage.tsx (Normalización visual)",
-                        "ERP/erp_front/src/features/parametrizacion/ParametrizacionPages.tsx (Ciclo inactivar/borrar)"
-                    ],
-                    "visores": "docs/sesiones/review-cambios-cliente-2026-11-04/recorrido.html y docs/sesiones/review-cambios-cliente-2026-11-04/comparacion.html"
-                },
-                {
-                    "fecha": "Jueves 05 de Noviembre de 2026",
-                    "titulo": "Sala Cliente Presencial: Recetas por Centro de Costo, Topes de Aprobación y Reglas de Negocio",
-                    "contexto": "Sesión presencial donde se acordó que los grupos y escalas siguen siendo el motor de aprobación de OC. La jefatura siempre debe firmar y el último eslabón debe contar con tope obligatorio para evitar órdenes con ceros de más. En Insumos, las recetas se desvinculan de packings exclusivos y el stock se confirma únicamente al validar físicamente la guía.",
-                    "requerimientos": [
-                        "Grupos y escalas se mantienen como motor de aprobación de OC (no reemplazados por organigrama informativo).",
-                        "Siempre firma la jefatura; tope obligatorio en el último aprobador de la escala para evitar errores de tipeo.",
-                        "Topes multimoneda (CLP, USD, Yuan) con tipo de cambio sugerido del Banco Central editable y guardado fijo.",
-                        "Recetas de insumos asociadas al embalaje (no a un solo packing). En el consumo se distribuyen cantidades por packing.",
-                        "Consumo valorizado al precio promedio ponderado del stock mensual (sin FIFO por guía).",
-                        "Devolución a proveedor valorizada al precio de la guía pero sin restar stock físico de origen.",
-                        "Stock de guías recibidas se incrementa exclusivamente al confirmar la recepción (pestaña 'Por confirmar') con fotos y adjuntos.",
-                        "Activo fijo: el maestro nace exclusivamente cuando la OC tipo activo fijo está recepcionada (aviso si falta factura).",
-                        "Reversa de proformas: se edita la línea del asiento existente (sin crear asiento nuevo de reversa ni ajuste).",
-                        "Anulación de comprobantes: estado ANULADO con motivo registrado, ejecutado por la jefatura o mediante solicitud.",
-                        "Retiro de 'Administradores por módulo' de la operación; control de acceso basado estrictamente en roles."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/features/insumos/OrdenesAplicacionPage.tsx (Selector y columna Centro de Costo en recetas)",
-                        "ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx (Pestaña Por confirmar, subida de fotos y confirmación)",
-                        "ERP/erp_front/src/features/contabilidad/AsientosPage.tsx (Modal de motivo de anulación y filtro de activos)",
-                        "ERP/erp_front/src/features/activo-fijo/ActivoFijoPage.tsx (Selector estricto de OC recepcionada)",
-                        "ERP/erp_front/src/features/compras/OrdenCompraWizardPage.tsx (Bloqueo por exceder tope del último aprobador)"
-                    ],
-                    "visores": "docs/sesiones/acuerdos-noche-packing-org-2026-11-05/recorrido.html y docs/sesiones/acuerdos-noche-packing-org-2026-11-05/comparacion.html"
-                },
-                {
-                    "fecha": "Viernes 06 a Lunes 09 de Noviembre de 2026",
-                    "titulo": "Consolidación de Sala, Esquema de Ramas Jerárquicas Dinámicas, Normalización Visual e Integración de Usuarios en BD",
-                    "contexto": "Tras la sesión con Don Sergio, María Jesús y Agustín, se solicitó eliminar toda la complejidad de los 20 grupos anteriores y barras legadas. Durante las jornadas del 06 al 09 de noviembre se completó: (1) Creación dinámica de ramas y soporte para múltiples ramas Nivel 1 en paralelo, (2) Nombres de eslabones 100% configurables por rama con gestión interactiva de personas, (3) 3 modalidades en reglas (OR, AND, Escala 3.1 sobre 3.2 con orden jerárquico correcto), (4) Integración completa de usuarios reales en BD derivando automáticamente jefaturas y topes de visación, (5) Modal ancho normalizado según almahue-diseno, y (6) Auditoría de flujo de datos eliminando llamadas 404.",
-                    "requerimientos": [
-                        "Unificación Conceptual: 'Rango de Autoridad' (Decisión de Personas, del 1 al 4, donde 1 = Gerencia General es el más importante) vs 'Nivel de Rama' (Ubicación y Herencia, donde Nivel 1 = Dirección General es el vértice superior).",
-                        "Eliminación total del rastro de configuración anterior: remoción de botones 'Niveles', 'Árbol de Grupos', inputs huérfanos y slide panels de grupos legacy.",
-                        "Creación Dinámica de Ramas: botón '+ Nueva Rama' para crear libremente ramas operativas (Nivel 2) en paralelo horizontal (Agrícola, Packing, Administración, Contratistas) o sub-ramas (Nivel 3+) situadas abajo.",
-                        "Eslabones 100% Configurables: nombres libres, edición de código, topes multimoneda y selección interactiva de modalidad de aprobación.",
-                        "3 Modalidades de Aprobación en Reglas: (1) Paralelo OR (opciones no excluyentes), (2) Decisión Unánime AND (bloque vinculado obligatorio Planta+Calidad), y (3) Escalas Secuenciales 3.1 ➔ 3.2 por tramos de monto con orden jerárquico correcto.",
-                        "Ajuste e integración a Administración de Usuarios: selección secuencial de Rama y Nivel/Cargo, derivación automática de jefatura, eliminación de campos no admitidos y sincronización de topes.",
-                        "Reglas para puestos compartidos: configuración explícita AND u OR a partir de la jefatura, manteniendo nivel base Rango 4 sin configuración de visación ni auto-aprobación.",
-                        "Normalización visual y modal ancho de configuración de eslabón (size='wide', 2 columnas equilibradas y KPIs plegables según almahue-diseno).",
-                        "Auditoría de flujo de datos, resiliencia y saneamiento de errores 404 en Modo Real persistiendo jefeId y montoMaxAprobacion en backend.",
-                        "Compilación TypeScript impecable: 'tsc -b && vite build' con 0 errores (código de salida 0).",
-                        "Capturas Playwright a resolución estándar 1536×960 marcadas con cajas verdes 'NUEVO' y visores HTML actualizados."
-                    ],
-                    "codigo": [
-                        "ERP/erp_front/src/components/aprobaciones/EsquemaRamasAprobacion.tsx (Motor de ramas dinámicas, modal ancho de eslabón, modal nueva rama y simulador)",
-                        "ERP/erp_front/src/pages/parametrizacion/UsuariosPage.tsx (Formulario secuencial Rama ➔ Nivel, derivación automática de jefatura y sincronización de topes)",
-                        "ERP/erp_front/src/services/real/cargos-jerarquicos-real.ts (Mapeo canónico de usuarios reales de PostgreSQL de Almahue)",
-                        "ERP/erp_front/src/services/real/api.ts (Endpoints resilientes con fallback, persistencia local y eliminación de endpoints 404)",
-                        "ERP/erp_front/src/services/mock/fixtures-cargos-jerarquicos.ts (Fixtures de ramas y cargos demo alineados al Rango 1-4)",
-                        "ERP/erp_front/src/types/domain.ts (Definiciones de CargoJerarquico, RamaJerarquica y ModalidadEscalaJerarquica)",
-                        "ERP/erp_front/src/features/compras/compras-oc-helpers.ts y OrdenCompraWizardPage.tsx (Validación de techo máximo de aprobación)"
-                    ],
-                    "visores": "docs/sesiones/acuerdos-sala-2026-11-06/recorrido.html y docs/sesiones/acuerdos-sala-2026-11-06/comparacion.html"
-                }
-            ]
-        }
-    ]
-
+    # Detalle estructurado
     req_num = 0
     for sem in semanas_detalle:
         # Encabezado de la semana
@@ -725,6 +711,20 @@ def create_document():
             r_d1.font.bold = True
             r_d1.font.color.rgb = RGBColor(21, 128, 61)
 
+            # Solicitante(s)
+            p_sol = doc.add_paragraph()
+            p_sol.paragraph_format.space_before = Pt(0)
+            p_sol.paragraph_format.space_after = Pt(2)
+            r_sh1 = p_sol.add_run("Cliente / Solicitante(s) en Reunión: ")
+            r_sh1.font.name = "Segoe UI"
+            r_sh1.font.size = Pt(9)
+            r_sh1.font.bold = True
+            r_sh1.font.color.rgb = RGBColor(15, 81, 50)
+            r_sh2 = p_sol.add_run(dia["solicitantes"])
+            r_sh2.font.name = "Segoe UI"
+            r_sh2.font.size = Pt(9)
+            r_sh2.font.color.rgb = RGBColor(31, 41, 55)
+
             # Contexto
             p_ctx = doc.add_paragraph()
             p_ctx.paragraph_format.space_before = Pt(0)
@@ -743,7 +743,7 @@ def create_document():
             p_req_hdr = doc.add_paragraph()
             p_req_hdr.paragraph_format.space_before = Pt(2)
             p_req_hdr.paragraph_format.space_after = Pt(2)
-            r_rh = p_req_hdr.add_run("Requerimientos Acordados e Implementados:")
+            r_rh = p_req_hdr.add_run("Acuerdos Formales de la Reunión:")
             r_rh.font.name = "Segoe UI"
             r_rh.font.size = Pt(9)
             r_rh.font.bold = True
@@ -751,8 +751,11 @@ def create_document():
 
             for req in dia["requerimientos"]:
                 req_num += 1
-                estado_item = "⏳ En QA" if req_num >= 61 else "💻 Codeados pero sin revisión"
-                
+                # Encontrar estado en checklist_data
+                item_chk = checklist_data[req_num - 1]
+                estado_item = item_chk[5]
+                is_qa = "QA" in estado_item
+
                 p_b = doc.add_paragraph(style='List Bullet')
                 p_b.paragraph_format.space_before = Pt(0)
                 p_b.paragraph_format.space_after = Pt(2)
@@ -762,7 +765,7 @@ def create_document():
                 r_badge.font.name = "Segoe UI"
                 r_badge.font.size = Pt(8.5)
                 r_badge.font.bold = True
-                if req_num >= 61:
+                if is_qa:
                     r_badge.font.color.rgb = RGBColor(180, 83, 9) # Ámbar para QA
                 else:
                     r_badge.font.color.rgb = RGBColor(29, 78, 216) # Azul para Codeados
@@ -842,12 +845,13 @@ def create_document():
     out_path = os.path.join(out_dir, "informe-unificado-acuerdos-por-semana-erp-almahue.docx")
     saved1 = safe_save(doc, out_path)
 
-    # Copia en docs/sesiones/acuerdos-sala-2026-11-06/
-    out_dir_sesion = "E:/source/repos/Almahue/docs/sesiones/acuerdos-sala-2026-11-06"
+    # Copia en docs/sesiones/revision-semana-2026-10-27-a-2026-11-05/
+    out_dir_sesion = "E:/source/repos/Almahue/docs/sesiones/revision-semana-2026-10-27-a-2026-11-05"
     os.makedirs(out_dir_sesion, exist_ok=True)
     out_path_sesion = os.path.join(out_dir_sesion, "informe-unificado-acuerdos-por-semana-erp-almahue.docx")
     saved2 = safe_save(doc, out_path_sesion)
 
+    print(f"Total acuerdos en checklist: {len(checklist_data)}, total en detalle: {req_num}")
+
 if __name__ == "__main__":
     create_document()
-

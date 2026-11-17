@@ -20,6 +20,9 @@ Capturas en `capturas/`.
 | E4 | `[01:39:05]` | Ejecutar reversa: "Debes registrar tu clave de reversa en Mi Perfil" | [`E4-antes-error-clave-reversa.png`](capturas/E4-antes-error-clave-reversa.png) | Backend usa `assertPinAprobacion`; Mi Perfil solo PIN [`04-mi-perfil-pin.png`](capturas/04-mi-perfil-pin.png); modal pide PIN (codigo). En local no habia proforma "autorizada" para abrir Ejecutar | **Resuelto** (codigo + deploy; retest de Ejecutar en prod con MJ pendiente) |
 | E5 | `[55:42]` | Crear ingreso diario fallaba | Relato sala | Era rama Contratistas sin modulo Compras; al corregir permisos/rama dejo crear | **No es bug** (config) |
 | E6 | `[01:01:00]` | Proforma "borrador" vs "pendiente" | Relato sala | En sala luego aparecio en bandeja pendiente; sin reproduccion fallida nueva | **Aclarado** / vigilar |
+| E7 | `[17:06]` (re `[37:18]` 13/11) | Confirmacion/aviso del sistema **detras** del modal de edicion (organigrama; habia que Cancelar el padre) | Transcripcion sala | Portal `document.body` + pila z-index (`modal.tsx`, `modal-stack.ts`). Confirmacion Eliminar eslabon visible sin cerrar edicion | **Resuelto** (16/11/2026) |
+
+Ver [`docs/requerimientos/cierre-2026-11-16-organigrama-modales-escala.md`](../../requerimientos/cierre-2026-11-16-organigrama-modales-escala.md).
 
 ### Capturas retest
 
@@ -70,4 +73,5 @@ Capturas en `capturas/`.
 - [x] Codigo reversa > `assertPinAprobacion`
 - [ ] E4 / P5 smoke prod: 2º VºBº Contabilidad auto-ejecuta reversa (sin PIN solicitante)
 - [x] P5 + P7 implementados en codigo 11/11 (auto-ejecutar + servicio fuera de centralizacion)
+- [x] E7 modales apilados (portal + z-index, 16/11)
 - [ ] Pasada humana con capturas de P5/P7 en prod tras deploy

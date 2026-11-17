@@ -1,0 +1,749 @@
+# Reunion Almahue 2026-11-13 (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-11-13 105912.mp4 (01:35:02)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:00] No separes modismos.
+- [00:11] No separes la boundra.
+- [00:16] No separes modismos.
+- [00:32] No separes modismos.
+- [00:43] No sé si hay una búsqueda de domicilio.
+- [00:50] No sé si hay una búsqueda de domicilio.
+- [00:55] Sí, te voy a pedir si es que puedes compartir pantalleta y veamos si es que podemos realizar los ajustes que mandaste por WhatsApp ayer que tenía problemitas que ya se corrigieron para ver si es que quedó todo funcionando correctamente.
+- [01:47] Está con todo por la educación de la…
+- [01:49] …y…
+- [01:55] …y…
+- [01:59] …y…
+- [02:01] …y…
+- [02:03] …y…
+- [02:06] …y…
+- [02:19] Ya, ahí no sé qué pantalla están viendo.
+- [02:21] ¿Mi usuario o el de la Fren?
+- [02:23] El usuario tuyo.
+- [02:25] Ya.
+- [02:27] Perfecto.
+- [02:29] Entonces yo al lado tengo el de la Fren.
+- [02:31] Y ahí intentamos el…
+- [02:33] Los ingresos diarios. Me dejó hacer los ingresos diarios, pero no me deja en el usuario de la AFRAN crear la proforma. Enviarla. Si solicito enviar, ahí me sale enviada.
+- [02:48] Si yo voy a AFRAN, pendiente de aprobación.
+- [03:03] Perfecto.
+- [03:05] Acá lo que sí, no me sale el detalle como para revisarla.
+- [03:09] Como el detalle de los ingresos diarios, ¿cierto?
+- [03:15] Sí, porque al final si yo estoy aquí para aprobar la proforma, la idea es que si yo aprieto me aparezca el detalle.
+- [03:21] Perfecto, debería aparecer como lista, me imagino, con cada uno de los ingresos diarios que van en esa proforma, ¿verdad?
+- [03:32] Claro, todos los movimientos que están asociados a la proforma.
+- [03:52] Te permitió aprobarla, ¿verdad?
+- [03:54] Sí, o sea, me deja probarla. Ahora la voy a probar. Ahí está. Ahí o no. Me pierdo. Y ahí me dejó probarla.
+- [04:15] Perfecto, ahí te la aviso que se notificó. Y desde el usuario de la FRAN te llega como que está probado y te llega la notificación también, ¿no?
+- [04:23] Sí, sí. Llega la notificación al usuario de la FRAN. Y ahí le llega la... si lo pincha la notificación, la manda a Proforma y Registro.
+- [04:44] Genial, perfecto.
+- [04:45] Perfecto.
+- [04:45] Sí.
+- [04:46] ¿Están viendo acá? Ahí están viendo el de la Fran, ¿cierto?
+- [04:52] Sí, ahí se ve el de la Fran.
+- [04:53] Ya, entonces si yo me voy acá, por ejemplo, y pongo acá las notificaciones que me habían llegado, me manda.
+- [05:00] Perfecto, genial.
+- [05:01] Y ya está el siguiente día.
+- [05:04] ¿Esas son, de casualidad, son por formas que tienen solamente un ingreso diario o tienen más de uno?
+- [05:09] Tienen más de uno.
+- [05:10] Ah, genial.
+- [05:11] Sí, si lo hicimos, mezclé dos cosas.
+- [05:15] Mezclé las jornadas con los tratos.
+- [05:18] Hice varias diarias y proveedores.
+- [05:22] Perfecto.
+- [05:23] Así que con esto ya tenemos...
+- [05:28] Acá nos dice pendiente de aprobación.
+- [05:32] ¿Por qué me dice pendiente de aprobación, Francisco? ¿Por qué?
+- [05:35] Porque esa auditoría es como solamente un historial de todo lo que se hizo.
+- [05:40] Entonces van quedando los estados y van quedando como desplazados a medida que vayan generándose unos nuevos.
+- [05:48] De hecho, si tú le das click, te debería mostrar como el detalle de cada uno de esos guía que proforma van.
+- [06:03] Lo que hicimos fue que apareció el número de la proforma en el detalle, que debería aparecer ahí como referencia.
+- [06:10] Entonces voy a anotar acá.
+- [06:23] Perfecto.
+- [06:24] Mira, lo que nos quedaría hacer sería, bueno, no tenemos la posibilidad todavía de poder generar facturas con GoSocket, todavía no han dado más cupos,
+- [06:35] pero lo que podemos hacer, como las proformas no necesitan que tengan facturación, podríamos de todas formas simular hacer el cierre del módulo.
+- [06:47] Vamos a ver si es que tu usuario te permite realizar el cierre.
+- [06:54] ¡Gracias por ver el video!
+- [07:31] Y abajito, como por proforma, corresponde a la información que hiciste, ¿verdad?
+- [07:39] Sí.
+- [07:42] Y los montos también, ¿verdad?
+- [07:44] Sí.
+- [07:48] Perfecto.
+- [08:01] ¿Por qué me dice histórico de cierre 56.000? Si el cierre lo estoy haciendo por su entonces.
+- [08:14] Y el estado que aparece, periodo de 2026-11, dos proformas y aparece como ejecutado.
+- [08:23] Y ese total son... ¿No es el total de los ingresos diarios?
+- [08:30] Quizá hay alguna duda porque dice, acá está lo de octubre.
+- [08:38] Tengo una duda, porque abajo dice 11, y yo la hice en octubre.
+- [08:41] ¿Esas son otras?
+- [08:44] Ah, ok, ya me imagino ya.
+- [08:46] Lo que pasa es que ahí te va a mostrar los periodos que existen y su estado.
+- [08:51] Ya.
+- [08:52] Entonces, por ejemplo, ahí se ejecutó un cierre en noviembre, por lo que veo.
+- [08:58] Ya.
+- [08:59] Debe haber quedado como un rastro de alguna acción que se intentó hacer en la reunión pasada.
+- [09:05] Y entonces acá, ¿puedo centralizar contadita?
+- [09:09] Exacto, son 111.000, perfecto.
+- [09:22] Entonces acá, ahí están los dos, está bien.
+- [09:25] Exacto, sí, ahí se actualizó con 111.000, quedó abajo porque el otro es de noviembre.
+- [09:30] Y de hecho ahí al ladito en el periodo te dice que el periodo actual es la primera columna el 2 de octubre, así que genial.
+- [09:40] Ahora aprovechando, como ya sabemos que es de 110.000, revisemos cómo se generó en contabilidad este asiento.
+- [09:55] Perfecto.
+- [10:02] Por lo que veo se ve bien, ¿verdad?
+- [10:13] Sí.
+- [10:17] Sí, aquí lo único que faltaría es que aparezcan dólares y millones.
+- [10:20] El tipo de cambio, sí.
+- [10:22] Bueno, vamos a darlo de inmediato.
+- [10:23] Esto es la tesorería.
+- [11:00] Mira, acá por ejemplo sale la opción de editar el gloss y en general no se puede.
+- [11:03] En ese caso, ¿no sería igual bueno de que puedan guardar como comentarios aparte de la glosa?
+- [11:15] Sí, sí, pero por ejemplo acá abajo dice editar glosa y no se puede editar la glosa.
+- [11:22] Perfecto.
+- [11:22] Probemos también lo que vendría a ser la impresión, a ver si es que te saca el PDF.
+- [11:51] Y aparece con los datos, 111.000, también le faltan los tipos de cambio, eso lo vamos a revisar, y aparecen bien las descripciones.
+- [12:05] Faltarían también las referencias que nos están cargando.
+- [12:09] Es que las referencias no van porque no hay ningún documento ingresado, solamente las propuestas.
+- [12:12] Ah, verdad, verdad que esto está siendo un documento.
+- [12:15] Sí.
+- [12:19] Ahora intentemos hacer, por ejemplo, una modificación de una proforma de este mismo periodo como está cerrado.
+- [12:26] Donde debería tener el perfil de la Fran solicitarla y tú aprobarla.
+- [12:34] Ya, entonces acá me voy a la propuesta.
+- [12:37] Exacto.
+- [12:38] Y acá, PDF, guía, notificación.
+- [12:42] ¿Solicitan modificación?
+- [12:43] Ese mismo.
+- [12:46] Ya, canté a la verdad.
+- [12:57] Está cerrado.
+- [12:58] Bueno, ese error debe ser por la nueva implementación de que agregamos la posibilidad de editar al momento de enviar.
+- [13:20] ¿Qué está tirando este error?
+- [13:35] ¿Podrías validar si es que desde tu perfil te permite?
+- [13:45] No.
+- [13:45] No.
+- [14:05] Me dice que el periodo contratista está cerrado.
+- [14:07] ¿Cuál es?
+- [14:15] ¿Es Sango también?
+- [14:17] ¿Pero cómo va a hablar?
+- [14:19] Sí, eh...
+- [14:21] ¿Pasó de su hijo?
+- [14:22] ¿Sí, por favor?
+- [14:23] ¿Por qué no lo hace yo?
+- [14:24] ¿Por qué no lo hace yo?
+- [14:26] Sí.
+- [14:31] ¿Por qué no lo hace yo?
+- [14:31] ¿Por qué no lo hace yo?
+- [14:44] ¿Por qué no lo hace yo?
+- [14:46] ¿Por qué no lo hace yo?
+- [14:49] Y nota esos pequeños problemas para darle una revisión tranquila.
+- [15:01] Lo que también te iba a pedir que revisáramos.
+- [15:04] Aprovechando esta reunión, es que le diéramos una vista al módulo de insumos. Dentro de las modificaciones que nos solicitaste, por lo que vi la mayoría eran más que nada como campos. Y el cálculo que se realizaba en la orden de aplicación.
+- [15:21] Vamos a ver si es que existen los campos que se habían solicitado.
+- [15:34] La cárcel, la cárcel, la cárcel.
+- [16:04] Acá tengo que meterme de nuevo, si le hice una modificación al usuario.
+- [16:26] Sí, mira, prueba cerrando la sesión y volviéndola a abrir.
+- [16:37] Acá está la sesión del churrasco.
+- [16:39] ¡Oh, qué rico!
+- [16:44] ¿Cómo va con la apuesta y el desafío?
+- [16:51] Mira, tenemos dos posibles ganadores aquí, que se la han notado mucho en la caja de pensión.
+- [16:56] ¿Quiénes son?
+- [16:57] Un niño que se llama Cristian y la Lupe.
+- [17:01] ¡Ah!
+- [17:02] Así que esperamos el premio se quede en Administración y Finanza.
+- [17:06] ¿Que gane la Lupe entonces? ¿Que gane la Lupe?
+- [17:08] Sí, pues que gane.
+- [17:09] ¿Vayan a regalar churrascas a Cristian?
+- [17:12] Sí, me voy a regalar dos churrascas.
+- [17:14] ¿De qué puede ser? ¿De mantequilla?
+- [17:18] ¿Manteca con mantequilla?
+- [17:20] Claro.
+- [17:22] ¿Una barra de proteína ahí metida entre medio?
+- [17:27] No, ahí, pero metida entre la iglesia, por favor.
+- [17:32] No puedo hacerlo, no me busco el cambio.
+- [17:38] A ver, déjame revisar.
+- [17:42] Ese es el usuario de la Fran, ¿verdad?
+- [17:44] Sí.
+- [17:44] El Ignacio.
+- [17:51] A la Lupe pura agua, ¿no?
+- [18:05] No sé, a la Lupe va bien, se come una leche y está lista.
+- [18:09] La tengo en ayuno.
+- [18:12] Dile que le mandamos saludos y que aguante.
+- [18:14] Dile que le mandamos saludos y que aguante, que pues sabe que puede ser que ya lo vio.
+- [18:22] La pobre Lupe no tiene ni fuerza ni para caminar.
+- [18:25] No, si la Lupe entrena todos los días a la trotada, le puso bueno.
+- [18:33] Dándole ejemplo.
+- [18:35] Sí.
+- [18:36] De lo que no se tiene que hacer.
+- [18:39] De cómo ser infeliz.
+- [18:59] Ayer también les pasaba esto.
+- [19:13] Sí, cuando modificamos los roles no nos dejaba hacer la actualización de manera inmediata.
+- [19:53] Revisemos desde ahí el módulo de sumos.
+- [19:58] Efectivamente hay un problemita con los permisos, pero más que nada para ver si se aplicaron todos los cambios.
+- [20:04] Consulta, por ejemplo, si yo vuelvo acá en noviembre, ¿puede haber una alerta de que no estoy en el mes que corresponde?
+- [20:10] Sí, esto sería en sumos.
+- [20:13] ¿En todos los usuarios? O sea, ¿en todos los...?
+- [20:17] Los ingresos de fecha.
+- [20:18] Sí, en todo. En todo lo que se ingresa hay una alerta que no está en el periodo correspondiente.
+- [20:23] Ya, lo meto para la próxima corrección.
+- [20:39] Aquí también lo que me fijé, por ejemplo, de que cuando se seleccionó la bodega, lo que hizo en la parte de abajo solamente es delistar los que están dentro de esa bodega, pero me surgió la duda si es que una orden de aplicación en algún momento podría tener diferentes bodegas.
+- [20:55] Podría.
+- [20:58] En ese caso entonces deberíamos en la línea de detalle de cada ítem primero seleccionar la bodega para que se carguen los que tiene esa bodega.
+- [21:06] Sí. Por ejemplo, ¿qué nos va a dejar?
+- [21:11] Ah, claro. Porque dice bodega de origen.
+- [21:14] Sí, porque está limitado a la bodega.
+- [21:17] Ya. Ya probamos algo con bodega central.
+- [21:20] Pero sí, lo ideal es que uno pueda en insumo seleccionar la bodega.
+- [21:25] Sí, o acá arriba, no sé cómo se puede hacer eso.
+- [21:30] Porque, claro, como puede ser de diferentes bodegas, yo creo que lo más cómodo sería como por cada uno de los ítems.
+- [21:38] Ya, ponlo acá abajo.
+- [21:40] Sí, sí, por cada uno de los ítems, que primero te se pregunte la bodega, porque, por ejemplo, las órdenes de aplicación, ¿cuántas líneas de ítems tienen por lo general?
+- [21:49] Mira, por ejemplo, yo hablé con el encargado de bodegas agrícolas y me dijo que a lo más tenían ocho máximo, pero generalmente son uno o dos, pero como la hacen semanal en las aplicaciones, que así como lo máximo eran ocho.
+- [22:07] Ya. Yo dejé 10 por si acaso.
+- [22:10] Lo otro que estaba pensando, bueno, ahí si te diste cuenta igual, por el tamaño de la vista lo dejé limitado a 5.
+- [22:16] Se pueden agregar más, pero es como para que cubrieran los elementos en la vista.
+- [22:21] Sí, sí, pero no deberían ser, yo creo que son, contar con los de horas, que son más de 5.
+- [22:28] Perfecto. Mira lo que se me ocurre, también para que sea quizá un poco más cómodo visualmente,
+- [22:33] Es que uno pueda seleccionar cualquier insumo y que el segundo ítem sea las bodegas donde existe ese insumo.
+- [22:41] Para que quede igual ordenada la lista y que primero se vea el insumo que se va a consumir.
+- [22:48] O primero selecciona las bodegas.
+- [22:50] Yo prefiero que seleccione la bodega por el tema de que si selecciona el insumo y no le corresponde la bodega, o no, no sé, a ver.
+- [23:02] Bueno, si en realidad puede ser así.
+- [23:06] ¿Debería tener bodegas de otra empresa?
+- [23:10] Ya.
+- [23:11] ¿Cada empresa va a tener su bodeo?
+- [23:13] Perfecto.
+- [23:17] Entonces, por ejemplo, hagamos un envío de una orden de aplicación.
+- [23:25] En este caso, como estamos con problemitas con el acceso a la cuenta de la Fran, lo voy a probar desde la cuenta de administración cuando llegue.
+- [23:32] Ah, pero no tenemos insumos en la base de datos.
+- [23:34] Crevo, Javi, si tenemos, tenemos, mire, vamos en el segundo menú que es bodegas, perdón, el cuarto que es stock por bodega, no, no dice que no tenemos stock.
+- [23:59] ¿Pero acá lo ingresamos, no?
+- [24:03] Sí.
+- [24:05] ¿Acá?
+- [24:07] Ah, el código se crea automático.
+- [24:15] No, se crea automático.
+- [24:24] Y acá, por ejemplo, en familia no puedo...
+- [24:29] Ah, pero es que el maestro de artículos.
+- [24:32] ¿Dónde hago lo que saca?
+- [24:34] ¿En movimientos debería ser?
+- [24:43] Sí, nuevo movimiento.
+- [24:46] ¿Qué vamos a hacer?
+- [24:58] ¿Y qué vamos a hacer?
+- [25:01] Ah, y dejaré como bodega central también.
+- [25:03] Ya.
+- [25:04] Artículo y acelera esa cantidad.
+- [25:52] ¿Por qué dice bodega origen, bodega destino?
+- [25:56] ¿O eso es informativo nomás?
+- [25:58] ¿En caso de que haya otro tipo de movimiento?
+- [26:00] En caso de que haya un traslado entre bodegas.
+- [26:03] Ya.
+- [26:06] Pero yo creo que debería primero preguntar el tipo si es que...
+- [26:10] Dependiendo del tipo, si es que es un traslado o un ingreso.
+- [26:15] Ya.
+- [26:16] Acá tengo...
+- [26:17] movimiento.
+- [26:19] Y acá, si me voy a estos dos bodegas, no me aparece.
+- [26:22] Seleccionemos una bodega primero.
+- [26:52] Todo de impuestos que ingresaste, ¿cierto?
+- [26:53] Exacto.
+- [27:32] Hagamos el... la orden de obligación.
+- [27:47] Ah, pero aquí... acá igual no va a funcionar, ¿por qué?
+- [27:56] ¿La dosis?
+- [28:00] Sí, porque son...
+- [28:02] Son cajas.
+- [28:03] Sí, pero... asomamos que es un insumo.
+- [28:08] A lo mejor puedes agregar, ah, pero no, ¿puedo agregar un insumo o sí?
+- [28:13] Debería haber dejado de agregar un insumo.
+- [28:16] Pero, por ejemplo, acá me lo ha dado predeterminado.
+- [28:19] En el maestro de artículos debería dejarlo.
+- [28:23] Sí, acá en el maestro de artículos.
+- [28:26] ¿Cómo lo hago acá?
+- [28:33] Ah, falta agregar parametrización de familia a su familia.
+- [28:38] Tenemos que ir a parametrización.
+- [28:40] Deberíamos tener el mantenedor.
+- [28:48] El negocio, el producto.
+- [28:55] Oye, ¿no tenías el número de la mujer?
+- [28:57] No, no me aparece.
+- [28:59] ¿No estás pidiendo el número?
+- [29:01] ¿Número?
+- [29:02] ¿Nadie?
+- [29:02] Nadie.
+- [29:03] Nadie, gratis.
+- [29:05] A ver, déjame revisar.
+- [29:10] Ya, sí, ya.
+- [29:15] Ya, pero, ¿estábamos hablando?
+- [29:23] ¿Qué dice?
+- [29:24] ¿O no?
+- [29:33] Mira, en contratista me aparece acá, creo.
+- [29:35] Deberían ser en proveedores.
+- [29:52] Creo que ahí está, familia a sus familias.
+- [30:00] ¿Se fueron todos estos?
+- [30:02] Sí, no sé por qué están ahí.
+- [30:04] Me imagino que en algún punto decidimos dejarlos ahí porque de activos firmes parece que también sean otro de estos, pero deberían estar soltos afuera.
+- [30:14] Ay, pero acá...
+- [30:24] Yo la voy a poner en cualquier lugar.
+- [30:28] Ah, pero que es que me hacen la depreciación.
+- [30:31] Depreciación.
+- [30:33] Acá no va a ser, va a crear una familia.
+- [30:40] Esto es activo fijo.
+- [30:49] Deberían en ese caso estar separados de activo fijo y contratista, ¿verdad? O sea, ¿por dónde insumos?
+- [30:54] Es que lo que pasa es que activo fijo no, al crear una familia, me pide lo de activo fijo.
+- [30:59] Mire, ingresemos solo por mientras, para ver si es que efectivamente es el que se hereda en insumos.
+- [31:05] Sí, porque me pide depreciación.
+- [31:07] Yo creo que lo que tendríamos que hacer, bueno, más adelante, es dejar de que esto sea parametrizaciones que no estén ligadas a activos fijos y que activos fijos sean otra de estos para crear esta categorización.
+- [31:21] ¡Gracias por ver el video!
+- [32:12] Creo que era cuando creábamos en el maestro de artículos, que te pedían esos campos que no se listaban.
+- [32:29] Acá.
+- [32:30] Sí, al crear un nuevo.
+- [32:32] Era 0 a 1.
+- [32:35] Ahí sí creo, sí.
+- [32:36] Sí, vamos a tener que separar entonces a parametrización de activos fijos y de insumos.
+- [32:42] Ya.
+- [32:45] Unidad, deseo, otro.
+- [32:46] Oye, y eso lo de Wilfrid es lo que pegaría bueno, ¿no?
+- [32:49] Sí.
+- [32:51] Yo veo uno, por suerte.
+- [32:52] Acá lo que no me dice es cuánto estoy... Ah, porque está en el maestro de artículos, no va a enseñar.
+- [32:59] Claro, el ingreso lo hace desde el otro.
+- [33:01] Claro. Y...
+- [33:04] Bueno, me parece.
+- [33:18] Porque te falta hacer el ingreso ahora de ese nuevo artículo.
+- [33:22] Ah, perfecto.
+- [33:24] No tenemos existencia.
+- [33:25] Dormex, aquí está.
+- [34:28] Total consumo de esquina.
+- [35:18] Serían 200 por hectárea, dividiendo 100, eso está bien, sí, dividir 100, dosis por hectárea son 200, y el litro es, dividir 100, y me quedó una duda con el, con el, con el, con el, con el, con el, con el, con el, con el, con el.
+- [36:04] Y ahí envía la aprobación, ¿cierto?
+- [36:14] Sí, lo único que está aquí erróneo es si te das cuenta la cadena de aprobación, porque como te dijimos el primer eslabón de aprobación,
+- [36:24] y tú eres la persona que está solicitando, y no pasa de 50 millones como para que llegue Juan Agustín,
+- [36:30] abajito nos debería mostrar a Juan Agustín, debería dejarte a ti, pero como es un monto que tú puedes aprobar,
+- [36:38] debería pasar directamente, no va a salir la opción de enviar la aprobación.
+- [36:42] Ya. Eso tengo que corregirlo. Pero en este caso...
+- [36:45] O sea, igual no puede ser, por ejemplo, ya igual enviar aprobación y que me llegue la notificación de poder aprobarlo, como para seguir el ejemplo de acá, el conducto.
+- [36:55] Ah, que igual de todas formas, aunque sea una que hagas tú misma, que la tengas que aprobar.
+- [36:59] Sí, porque al final, si yo, como que si lo hago automático, no voy a tener la opción de poder revisar o algo.
+- [37:05] Claro, claro. Sí, sí, igual lo podríamos dejar así.
+- [37:09] Ya.
+- [37:10] Mira, Dios le envió una aprobación para que veamos qué es lo que el sistema nos muestra.
+- [37:18] Mira, ahora aparece este mensaje atrás de esta ventana, el que teníamos ayer.
+- [37:25] Apareció en otra ventana ahora.
+- [37:32] Ahí me dejó.
+- [37:33] Sí, al parecer solamente está mostrando la cadena completa, pero no debería, debería mostrarte hasta el tope que corresponde, que en este caso eras tú.
+- [37:42] Ya, entiendo.
+- [37:46] Ver detalle.
+- [37:48] 2.000, 1.200, 1.500.
+- [37:59] Hay que ir con una duda, pero la voy a resolver con el chico de bodega.
+- [38:11] ¿Cuál duda?
+- [38:12] Lo que pasa es que, por ejemplo, en el cálculo total del consumo, en la fórmula que él me dio, me dice que es dividido por 100.
+- [38:20] Pero según la explicación, he dividido por mil.
+- [38:23] Entonces ahí tengo la duda.
+- [38:24] Ah, ok. Bueno, ahí, en caso de hay que agregar solamente un cero, no va el cálculo, así que tampoco es mucho trabajo.
+- [38:33] Ya.
+- [38:34] En este caso, ¿podríamos, por ejemplo, probar generar también, pero desde una bodega que no sea bodega central?
+- [38:43] Como para que hagamos la validación completa de que también funcione con otra bodega.
+- [38:48] Pero, por ejemplo, ¿acá tendría que crear de nuevo otro artículo?
+- [38:51] Mira, veamos si es que tenemos más bodegas. Creo que deberían ingresar más de una bodega.
+- [38:57] Sí. Por ejemplo, podríamos ocupar la que se llama DESP y crear un ingreso de un artículo a esa bodega.
+- [39:05] Ya.
+- [39:12] Y es lo que te decía, dependiendo del tipo del movimiento, no debería pedirte la bodega de destino.
+- [39:19] Sí.
+- [39:20] O sea, no creo que va a revisar.
+- [39:22] Gracias.
+- [39:22] A cuál bodega? A la desk. Perfecto, mira, ahora revisemos en bodegas si es que existe ese insumo, perdón, en el stock por bodega. Stock por bodegas.
+- [39:45] Ahí filtramos por la bodega.
+- [39:49] Sí, y narándanos y dormes.
+- [39:52] Perfecto.
+- [39:52] Qué bodega más rara.
+- [39:56] Creo que el otro fue yo.
+- [39:58] Los narándanos deben estar podridos en esa bodega.
+- [40:04] Sí, tal cual.
+- [40:06] Con el intoxicado mutado.
+- [40:08] Pero aguantaron el tornado.
+- [40:11] Claro.
+- [40:12] Ya, ahora volvemos a hacer una orden de aplicación de esa bodega.
+- [40:19] Ya.
+- [40:20] Ya.
+- [40:43] Ya.
+- [40:44] Ya.
+- [40:45] Ya.
+- [40:47] Ya.
+- [40:48] Ya.
+- [40:49] Ya.
+- [40:50] Ya.
+- [40:55] Ya.
+- [40:56] Ya.
+- [40:57] Ya.
+- [40:58] Ya.
+- [40:59] Ya.
+- [41:00] Ya.
+- [41:01] Ya.
+- [41:02] Ya.
+- [41:03] Ya.
+- [41:04] Ya.
+- [41:05] Ya.
+- [41:06] Sí. Se supone que ya probando la cerra baja de stock, ¿cierto?
+- [41:23] ¿Valideamos también eso? Veamos en stock por bodega.
+- [41:27] Stock por bodega. Hice un consumo en central. Ya están los mismos mil.
+- [41:33] Y acá me bajó. Acá me bajó la cantidad de cajas.
+- [41:41] Es igual, va a haber que arreglarlo porque no...
+- [41:43] No voy a quedar con decimales.
+- [41:45] No, lo que pasa es que el de las cajas, bueno, en su momento, el de materiales, se va a hacer por receta o por consumo individual, no por orden de aplicación, la orden de aplicación es solamente para los insumos.
+- [42:00] Entonces, ahí quiso el cálculo porque está parametrizado así, pero no va a quedar así.
+- [42:07] Y Dormed sí, se consumieron los 3 kilos.
+- [42:11] Perfecto.
+- [42:12] Y acá no sé si me hizo el consumo. Sí, porque eran cinco. Me quedan dos. También consumo y tranquilo.
+- [42:26] Revisemos la orden de aplicación.
+- [42:29] Orden de aplicación. Dormex 3, desde despacho de importación. Y acá Dormex 3 también, desde bodegas entero.
+- [42:42] Podríamos validar, Mar, y generar una orden de aplicación, pero no aprobarla y fijarnos de que no nos descuente.
+- [42:56] Ya.
+- [42:56] Por ejemplo, creo que nos quedaban dos existencias en bodega, ¿verdad?
+- [43:01] No, si queda Dormex, queda mucho.
+- [43:04] Ya, por ejemplo, hagámosle un... no me acuerdo cuánto quedaba así en Dormex.
+- [43:09] Dormex en la bodega de exportación quedaban 197 kilos.
+- [43:14] Descontémosle 7.
+- [43:17] Ya.
+- [43:18] Voy a poner más hectáreas.
+- [43:27] Desconté 75 kilos.
+- [43:30] Ya.
+- [43:33] Ya, ahí nomás, ¿cierto?
+- [43:34] Ahí nomás, y veamos, no debería haberse ahora aplicado la...
+- [43:37] Ya, está por lo de...
+- [43:39] No, no se aplicó.
+- [43:43] Perfecto. Ahora validemos de que en aprobaciones te haya llegado la aprobación pensando en que, por ejemplo, podría ser...
+- [43:50] ¿No es del módulo del menú de la izquierda?
+- [43:54] Abajito, el tercero de arriba abajo, ahí es.
+- [43:57] Y también te llegó.
+- [43:59] Sí, me sale que la cadena fue Agustín, sí.
+- [44:02] Como que yo lo solicitaba fue Agustín.
+- [44:04] Sí, ahí debe estar el error que te decía que te mostraba que no correspondía que apareciera Juan Agustín porque ni la SOMO llegaba al tope.
+- [44:12] Yo creo que es por el tema de jerarquía, por dependencia.
+- [44:20] Sí, yo creo que ahí tengo que revisarlo cuando, por ejemplo, solicita un nivel 2, que en este caso serías tú, cómo se comporta.
+- [44:26] Pero al menos en lo que es comportamiento funciona y te deja probar a ti y te llega la notificación.
+- [44:39] Rechacemos esa solicitud.
+- [44:42] 55, 65, 75.
+- [44:54] Listo.
+- [45:33] En ese caso, Mori, también, por ejemplo, si tú te vas al menú de aprobaciones, esa aprobación que rechazaste, no te dejó registro.
+- [45:59] ¿Sería bueno que te deje un registro de que rechazaste esa aprobación?
+- [46:03] ¿Pero acá en auditoría me aparece o no?
+- [46:07] Ah, sí, sí, tienes toda razón.
+- [46:12] ¿Qué significa acción alta?
+- [46:18] Eso debe ser de cuando creamos el producto nuevo o cuando se hizo el ingreso.
+- [46:26] Por ejemplo, acá dice aprobar, acción aprobar. Yo no tengo ninguna pendiente.
+- [46:30] Ah, no, eso fue de que en ese momento lo que hiciste fue aprobar una... un ingreso.
+- [46:37] Ah, perfecto, ya.
+- [46:39] Entonces, esto si te das cuenta es como un registro de todo lo que se va haciendo y lo va anotando, anotando, anotando, anotando.
+- [46:46] Entonces, por ejemplo, si en algún momento se hizo una modificación de, por ejemplo, un monto, también debería aparecer acá.
+- [46:53] Sí, pero acá yo no la dejaría, tanto como el movimiento diario de la bodega.
+- [46:58] Yo lo dejaría como totales aprobadas, totales rechazadas, como más generalizados.
+- [47:04] Perfecto. También deberían aparecer, mira, sí, allá abajito donde dice mostrando 1 de 5 de 11, y dice por página 5 démosle a todos.
+- [47:15] Bueno, esta aparece, confirmación, confirmación alta, confirmación alta, ya también falta de que quede el registro de los ingresos.
+- [47:23] Sí, y lo otro es como que aparezco con dos usuarios.
+- [47:25] A ver si sale con nombre y con correo.
+- [47:55] Y la resta es también el banco, no sé si, no tiene problema.
+- [48:06] Lo dejo aquí, lo dejo aquí, lo dejo aquí, lo dejo aquí, lo dejo aquí.
+- [48:15] Ya, ahí lo noté, y lo que queríamos revisar primero, aprovechando, es el menú de ingreso de libros de guías manuales.
+- [48:44] Oh, ¿por qué no carga?
+- [48:47] A ver, déjame revisar acá.
+- [49:08] ¿En qué se refiere con orden de insumo?
+- [49:14] Que habíamos dejado la capacidad de que se generen órdenes de compra desde aquí del menú de insumos.
+- [49:21] Ya, entonces acá en el módulo faltaría el tema de la receta, de consumo por receta y un consumo manual, que no sea ni por orden, ah, pero está acá.
+- [49:37] Sí, sí, de hecho, ahí está la receta, sí, el consumo por packing de las recetas.
+- [49:43] Ya.
+- [49:45] De hecho, en el modo demo, si guste igual podemos hacer una receta ahora, para que probemos que el sistema funciona,
+- [49:50] pero en el modo demo debería estar como una muestra de las recetas.
+- [49:58] Y antes de crear la receta, acá.
+- [50:00] Entonces aquí yo voy...
+- [50:01] Eso sí, tienes que salirte del modo demo porque si no, no te la va a guardar.
+- [50:05] Y mira, fíjate que te dejó en agosto.
+- [50:13] Sí, me cambió automático.
+- [51:35] Y acá, ¿dónde hago el consumo?
+- [51:37] En esa vestadita que está a la derecha, que dice consumo por packing, ahí debería dejarte hacer el consumo.
+- [51:46] Pero acá, declarar consumo por packing está acá.
+- [51:50] Sí.
+- [51:52] ¿Te la aprieto?
+- [51:56] Ya, lo tengo aquí.
+- [52:12] En este caso tendríamos que ir al menú de la izquierda, en el tercero de insumos, y ingresar un packing.
+- [52:22] Aquí creo el packing, entonces acá me voy a órdenes de aplicación, consumo por packing,
+- [52:58] Decora el consumo, la receta, la fecha, la bodega y el paquete. Listo.
+- [53:19] Estos son suficientes.
+- [53:23] No tengo. Aquí no tengo.
+- [53:27] Hay algo entonces que debería...
+- [53:30] Aquí yo creo que entonces también debería mostrar la existencia de los consumos en las bodegas como totalizado.
+- [53:35] Esto tiene cerezas, arándano, y de ordenación.
+- [53:45] ¿Tú crees que tenía de los tres?
+- [53:47] Sí, yo creo que el problema es que debe estar sacando solamente de una bodega.
+- [53:52] Ah, perfecto. Sí, porque aquí, por ejemplo, ya.
+- [53:56] Entonces, la orden de insumos, la orden de administración, la orden de arreglamento.
+- [54:04] No lo puedo editar.
+- [54:04] Mira, dice consumo, me salen los dos.
+- [54:40] ¿Por aprobación la orden de aplicación?
+- [54:42] Sí, porque el consumo lo hace el analista y el jefe aprueba el consumo.
+- [54:49] Eso no lo habíamos considerado, así que vamos a programar de que aparezca la aprobación.
+- [55:04] Ah, y el consumo por packing no te deja editarlo porque lo habíamos dejado como dato informativo.
+- [55:10] Sí, y la receta embalaje no la dejaría aquí como parte del consumo, la dejaría como parte de la parametrización.
+- [55:16] Ya, ya, de que sea un módulo aparte.
+- [55:46] Y que no consuma solo la caja.
+- [56:12] Ahí me quedó una duda de que cuando tú te refieres así como de que sea manual por caja,
+- [56:19] ¿es que pueda consumirse uno de los ítems de una receta?
+- [56:23] Claro, que se pueda consumir uno de los ítems de la bodega.
+- [56:27] ¿Sin la receta?
+- [56:28] Sin receta.
+- [56:29] Puede que, bueno, yo creo que el 99% de bases con recetas es lo que es DLM, pero igual hay consumos que se hacen, no sé, pues, solo la caja, solo, no sé, la camisa, solo la bolsa.
+- [56:58] ¿Y eso se podría hacer directamente también con la orden de aplicación? Porque orden de aplicación lista todo lo que está en bodega.
+- [57:05] No se puede, porque si te fijas la orden de aplicación tiene un cálculo distinto.
+- [57:09] Ah, ok.
+- [57:11] ¿Cómo le podríamos llamar a esa como método?
+- [57:15] Consumo manual.
+- [57:16] ¿Consumo manual?
+- [57:18] Sí.
+- [57:18] Entonces este sería como el módulo de consumos.
+- [57:32] Sí.
+- [57:36] ¿Le cambiamos el nombre igual para que no quede como orden de aplicación?
+- [57:40] Es que orden de aplicación está bien para que sea el de insumo, el de agrícola.
+- [57:46] Y el otro dejarlo como consumo manual y el otro como consumo por packing.
+- [57:50] Y vamos a ver que en realidad una es receta, el otro es aplicación, y el otro es consumo, ya cuando ninguna de las dos te sirve.
+- [57:58] Ah, perfecto.
+- [58:02] Silvio, Silvio, Silvio, Silvio, Silvio, Silvio.
+- [58:12] También había un menú que no te lo buscaba, ¿no?
+- [58:15] Aquí ya me acordé que creo que era, que si no me equivoco es el libro de guías.
+- [58:19] Si ingresas al libro de guías creo que no te muestra información, ¿verdad?
+- [58:22] No, no muestra información.
+- [58:24] Perfecto, sé por qué hay que configurar la empresa AlmaWebExport SBA en administración.
+- [58:34] Hay empresas.
+- [58:38] Ingresemos a AlmaWebExport, démosle a editar y démosle al check rojo que dice recepción con guía.
+- [58:46] Lo guardamos.
+- [58:50] Y ahora ingresemos nuevamente.
+- [58:54] Y aquí está.
+- [59:27] ¿Tienes el celular?
+- [59:45] Ya me trajo la guía.
+- [59:50] Perfecto.
+- [59:53] Las fechas me interesa saber por qué.
+- [59:56] Te trajo 21 del 10.
+- [59:58] Perfecto.
+- [01:00:00] Si bajas un poquitito el scroll te muestra más páginas, ¿no?
+- [01:00:05] No.
+- [01:00:10] No sale que son 10 guías.
+- [01:00:17] Sí, aquí por ejemplo con las guías, supuestamente hay que hacer una acción previa, que es marcar la recepción, que es como ese check que aparece a la derecha de los penúltimos.
+- [01:00:27] Pero, ocurre un problema con GoSocket, de que no estaba permitiendo marcar la recepción de las guías.
+- [01:00:37] Ya.
+- [01:00:40] Pero la estaba recibiendo...
+- [01:00:43] Me dieron un archivo.
+- [01:00:47] Como estamos sin correo...
+- [01:00:49] Voy a aprovechar de aceptarme cinco minutitos, pero Oscar Agua, que me estoy deshidratando, cago en la tos.
+- [01:00:57] Oye, ¿demos la diez minutitos?
+- [01:00:59] ¿Sí? ¿Sí? ¿Volvemos a las diez treinta y cinco?
+- [01:01:01] Ya, va bien, sí.
+- [01:01:03] Ya, genial.
+- [01:01:04] Ya, gracias, de hecho.
+- [01:01:11] O sea, Carlos, me avisas.
+- [01:14:14] Déule lo más.
+- [01:14:14] ¿Dónde estamos?
+- [01:14:18] ¿En qué estamos?
+- [01:14:21] Habíamos visto lo que era orden de aplicación.
+- [01:14:35] ¿Ves?
+- [01:14:36] Ahí se ve perfecto.
+- [01:14:38] Mi usuario, ¿cierto?
+- [01:14:39] Sí, desde tu usuario.
+- [01:14:41] Ya.
+- [01:14:41] Entonces estamos recepcionando las guías de despacho, perfecto.
+- [01:14:48] Ahora lo que podríamos hacer, bueno, van a decir sin acuse por el tema de GoSocket,
+- [01:14:52] que eso tengo que consultarlo con ellos, de que no me deja marcar la recepción.
+- [01:14:56] Lo que podríamos hacer ahora es ver si es que desde el módulo de compras te recibe documentos también de facturas.
+- [01:15:16] Y ahí démosle a sincronizar. Eso, bien.
+- [01:15:58] Y llegaron.
+- [01:16:10] ¿Eso que dice rechazado por el SII son reales o es como un modo prueba?
+- [01:16:17] Son reales y, claro, efectivamente son facturas de que, en este caso, por ejemplo, ALM emitió AlmaWeb y el servicio en punto interno lo rechazó, pero en el modo como de pruebas que tiene GoSocket.
+- [01:16:36] Entonces, sí, las que valdrían son las que dicen aceptado.
+- [01:16:41] Exacto.
+- [01:16:43] Ya al menos tenemos dos y podríamos ver de esas que dicen aceptado.
+- [01:16:48] Ah, pero parece que tenemos más, porque tenemos más páginas, mira, en el numerito que sale abajo, el 5, déjame darle a todos, eso. Ahí tenemos más, perfecto.
+- [01:16:56] Mira, en este caso lo que podríamos hacer, aprovechando de que estábamos revisando el módulo de insumos, como ya estamos recepcionando guías de despacho y también estamos recepcionando facturas desde la empresa ALM AlmaWeb, podríamos aprovechar de dar la vuelta completa y ya sea generar cualquier documento que podamos asociarlo a una factura.
+- [01:17:16] Podríamos generar un activo fijo, podríamos generar una orden de compra.
+- [01:17:20] ¿De las que están aceptadas?
+- [01:17:22] Sí, tendríamos que generar...
+- [01:17:23] Ya, por ejemplo, esta es de 10.000. Voy a hacer un activo por 10.000.
+- [01:17:27] Ya, genial.
+- [01:17:28] ¿Nuevo activo?
+- [01:17:36] Sí, nuevo activo.
+- [01:17:37] Ah, pero primero tengo que crearlo, ¿no?
+- [01:17:40] No, en este caso el activo fijo, solamente tienes que darle nuevo activo y se asocia uno a una factura.
+- [01:17:49] Ah, hay que crear la orden de compra, ¿verdad? Que se generan desde una orden de compra.
+- [01:17:55] Ahí tendríamos que generar una...
+- [01:17:56] ¿Tendríamos que volver esto?
+- [01:17:57] Tendríamos que igual generar una orden de compra porque si no te va a generar el activo.
+- [01:18:01] Tendríamos que generar una orden de compra en compras de 10.000.
+- [01:18:14] La fecha es así.
+- [01:18:18] Hay que cambiarla para que aparezca porque está en noviembre.
+- [01:18:23] Agosto.
+- [01:18:26] En octubre debería ser.
+- [01:18:28] Porque estamos...
+- [01:18:31] Eso mismo.
+- [01:18:31] Ya.
+- [01:18:34] Ya, aquí, tipo de orden activo fijo.
+- [01:18:36] Acá tengo un tema, porque en el artículo de maestro me sale el dormex.
+- [01:18:46] Ah, aquí debería permitirte ingresar uno que no esté en bodega, ¿verdad?
+- [01:18:50] No, acá es la parametrización de activo fijo en cargar catálogo, nueva familia.
+- [01:18:58] Vamos a tener que trabajar un poquito más.
+- [01:19:05] Sí, porque este como que lo planificamos, pero si nunca lo hicimos como esta prueba.
+- [01:19:10] Sí.
+- [01:19:29] Y ahí crea el tote.
+- [01:19:44] Aquí también se pasó a llevar, si te das cuenta, la cadena de aprobación, porque debería mostrarte la cadena de aprobación cuando se ingrese el monto.
+- [01:19:53] Acá no me deja, no me apareció el tote.
+- [01:19:58] Y acá me aparece.
+- [01:20:04] En familias, me parece el toque.
+- [01:20:13] Ya te lo vamos a tener que trabajar, Carlos.
+- [01:20:15] Sí.
+- [01:20:16] Pero mira, si te gusta, porque igual...
+- [01:20:20] ¿Cuándo vamos a tener reunión de nuevo?
+- [01:20:23] Yo creo que eso podríamos también aprovecharlo y definir.
+- [01:20:27] Sí.
+- [01:20:27] Yo me imagino que igual podríamos conservarlas como las teníamos, martes y jueves yo creo, para la próxima semana.
+- [01:20:41] Ya, porque yo hoy día en la tarde pretendo enfocarme en el cierre, el lunes ver detalles, el lunes contingencia, y el martes podría trabajar este, o el lunes,
+- [01:20:52] Trabajar esta parte del módulo y ver cómo lo podemos separar por activo fijo y por insumo.
+- [01:21:03] ¿Te parece que dejemos...? Porque lo vas a revisar el lunes, ¿cierto?
+- [01:21:08] El martes la reunión en la tarde. ¿La dejamos igual para el martes en la tarde?
+- [01:21:13] Ahora, si gustas, para el miércoles ideal, porque si yo te mando las mejores no va a alcanzar a hacer nada de ahí el martes.
+- [01:21:22] ¿Para el miércoles en la tarde?
+- [01:21:23] ¿Cómo te gusta? Que en la mañana o la tarde nada da igual. Confirmemos lunes. Ya. Entonces sigue temando como un bosquejo de cómo podríamos hacer la subida de los activos y la subida de los insumos para que no se mezclen. Ya. Genial, genial. Ahora entonces lo que podríamos aprovechar este ratito que nos queda es...
+- [01:21:50] Pero igual tengo una duda, porque acá creé el Tote, pero no me aparece para la orden de compra.
+- [01:21:56] Y el Dormex sí.
+- [01:21:58] Mira, podríamos revisarlo de nuevo cómo aparece la orden de compra.
+- [01:22:04] Vamos a orden de compra, y nueva.
+- [01:22:08] Proveedor, pongo activo fijo, siguiente.
+- [01:22:16] Y acá, me sale Dormex.
+- [01:22:19] ¿Y si el artículo del maestro...? ¿Y si nos vamos, por ejemplo, al maestro de artículos de insumos?
+- [01:22:28] Sí. Insumos. Maestro de artículos. Insumos agrícolas. No me parece el tote.
+- [01:22:38] Como que la orden de compra no está ligada al activo fijo.
+- [01:22:45] Acá le puse que era activo fijo.
+- [01:22:47] Hay que revisarlo porque como que la interacción al módulo de orden de compra cuando es activo fijo no se está encadenando bien.
+- [01:23:08] Mira, en ese caso lo que podríamos aprovechar entonces es ver el flujo completo de lo que vendría a ser una compra generada desde el módulo de compras, no desde activos fijos.
+- [01:23:21] Ahí generamos una orden de compra, ¿era de 10.000 la factura que llevó?
+- [01:23:24] De 10.000, sí.
+- [01:23:26] Perfecto.
+- [01:23:40] Centro de costo, centro de costo, centro de costo.
+- [01:23:43] Y ahí el ítem aparece solamente el... no aparece, porque ahora no pusiste activo fijo, ¿verdad?
+- [01:23:50] No, cantidad 10. Sí.
+- [01:23:54] No, acá puse servicio.
+- [01:23:55] ¿Cómo, servicio?
+- [01:23:57] Sí, y aún así me aparece solo el Dormex.
+- [01:24:00] Sí, algo que revisar entonces.
+- [01:24:04] Pero en este caso hagámoslo con el Dormex.
+- [01:24:07] Ya, acá puse cantidad 10, precio unitario 10 y porque me dieron esta la factura.
+- [01:24:11] Lo que no me fijé es si la factura estaba neta o bruta. Los 10.000 son brutos o netos.
+- [01:24:19] Revisemos en el dato anterior. Pues miren, en la parte de arriba donde dice 1 de datos generales, debería...
+- [01:24:26] Vamos a esa misma pestañita, si no vamos a modificar nada.
+- [01:24:29] ¿Acá?
+- [01:24:30] A la izquierda, abajo de la nueva orden de compra, el número 1, un poquito más a la derecha, un poquito más arriba, donde está 1, 2 y 3, dale al 1.
+- [01:24:41] ¿Ya?
+- [01:24:41] Esto está como afecto.
+- [01:24:48] Sí, lo que no me fijé en la factura en sí.
+- [01:24:51] Ah, ¿en qué venía la factura, perdón?
+- [01:24:53] Sí, acá es el factor de contabilidad.
+- [01:24:58] ¿En el mismo compras? ¿En el libro de compras?
+- [01:25:00] Ya, Lupe, en este libro, gracias.
+- [01:25:07] Y acá la factura es de 10, veis, el total neto, ya, total neto.
+- [01:25:12] Entonces acá, siguiente, 10, siguiente.
+- [01:25:15] Y acá tipo de...
+- [01:25:17] Eh... ¿cuánto? Foro 01, barra, fecha, ya. ¿Y ahí? ¿Guardar barra? Ah, en la derecha, enviar aprobación. Ah, perfecto. Acá yo no me puedo aprobar, ¿así? Eso también quería que probáramos.
+- [01:25:39] Veamos si es que te aparecen en aprobaciones, que está abajito del módulo, en la segunda opción, si te llega.
+- [01:25:50] Aprobado. Ah, supongo, maravilloso. Yo creo que voy a dejarlo así.
+- [01:25:56] Perfecto.
+- [01:25:57] Ya, entonces acá me aparece aprobado. Perfecto. Sin recepción. Entonces vamos a meter aquí en la recepcional.
+- [01:26:05] Eso tenemos que hacerlo en el libro de compras, pero asociar las facturas si mal no me equivoco.
+- [01:26:12] Ya, ahí hay un tema, porque primero va la recepción y después la asociación de la factura.
+- [01:26:16] La recepción es un botón que hay que darle que se recepcionó solamente.
+- [01:26:24] Sí, es como lo mismo de la aprobación.
+- [01:26:29] Porque puede ser, por ejemplo, acá dice aprobaciones y otro abajo que diga recepciones.
+- [01:26:34] Entonces una vez que yo apruebo la orden de compra, se me va a ir el módulo de recepción.
+- [01:26:38] Y en la recepción puedo poner la fecha en que fue el servicio.
+- [01:26:42] Le llega a la persona que solicitó la orden de compra.
+- [01:27:19] Y ahí te pide la fecha. Entonces, va a ser la fecha, va a ser la contabilización que queda al servicio o lo que tú estás recepcionando.
+- [01:27:33] ¿Aportaría valor que se agreguen, no sé, quizás documentos, algún comentario?
+- [01:27:42] No.
+- [01:27:44] Sí, como documentos, refiriéndome quizás como a fotos.
+- [01:27:47] Lo que pasa es que se agregaría valor porque no fuera como requisito, porque acá hay áreas que tienen una facturación gigante en temporada, entonces no van a estar subiendo archivos.
+- [01:27:59] Quizá como un dato opcional.
+- [01:28:00] Sí, quizá un dato opcional, por ejemplo, para bodegas es ideal, que se puedan subir fotos, comentarios, cualquier cosa, pero para un tema de servicios generales es mejor dejarlo opcional.
+- [01:28:23] Y una vez marcada la recepción, deberíamos hacer esta parte que vamos a probar ahora, que sería la asociación de la factura.
+- [01:28:36] Exacto, una vez que está recepcionado, poder linkearlo a la factura.
+- [01:28:40] Perfecto. Bien, en este caso hagámoslo mal y asociamos la factura.
+- [01:28:45] Ya, libre de compra. Acá era esta.
+- [01:28:48] Entonces, acá, ¿dónde la asocio?
+- [01:28:51] ¿A por quién?
+- [01:28:53] Ah, no permite.
+- [01:28:55] Desde el módulo de órdenes de compra tampoco te permite asociar.
+- [01:29:03] Si ves el detalle de la orden de compra...
+- [01:29:09] Deja de dar datos.
+- [01:29:13] Mira, tenemos un menú abajito que dice orden de compra y atente de recepción en reportería.
+- [01:29:19] Y aparece ahí. Ah, perfecto.
+- [01:29:25] Entonces, eso es lo que falta. Falta que aquí te permita marcar la recepción. Y ahí se habilita para que te deje... Está codeado a medias.
+- [01:29:36] Ah, tenía. Esto tendría que pasar arriba. Abajo de recepción y arriba de libro de compra.
+- [01:29:42] Sí, y le falta la opción de poder marcar recepcionado para que te aparezca en el otro módulo del libro de compras poder asociar.
+- [01:29:50] Sí.
+- [01:29:56] Gracias.
+- [01:30:00] ¿Cómo es que se llama el orden de los municipios?
+- [01:30:04] No, no lo he explicado, pero...
+- [01:30:06] ¿No lo conocí yo.
+- [01:30:08] ¿Sí? ¿No lo conocían en Nueva Armin?
+- [01:30:10] No, sí, en el departamento.
+- [01:30:12] Sí, en el departamento.
+- [01:30:14] ¿Eso es el que vamos a poner en el de Nuevo Sur?
+- [01:30:16] No lo sé.
+- [01:30:18] ¿Un volador?
+- [01:30:22] ¿Alguna tributación?
+- [01:30:24] El que mandamos nosotros.
+- [01:30:29] ¿Entre los gramos, o...?
+- [01:30:31] No, puede haber...
+- [01:30:33] Para que tengamos este paso intermedio que está a medias, valga la redundancia, para que podamos marcar la recepción.
+- [01:30:45] Dentro de todo lo que habíamos codeado, hay hartas cosas que dependen mucho de la generación de la orden de compra,
+- [01:30:53] que eso es lo que todavía no tenemos, que no lo podemos mostrar hasta tener eso activo.
+- [01:30:57] Así que, no sé si es que a lo mejor tendrás alguna duda, algo que querías ver dentro de los módulos con nosotros en línea.
+- [01:31:05] Mira, la verdad es que solamente me dediqué a revisar contratistas, y ahora que estamos revisando insumos, que es la parte de la emisión de la cuenta de aplicación.
+- [01:31:17] Pero lo único que me quedaba duda es que ya lo vimos, fue el tema de poder ingresar los insumos manuales, el consumo manual, y en el de compra, el tema de la recepción.
+- [01:31:29] Perfecto, perfecto. Porque como te decía, parte de lo demás depende mucho de tener la posibilidad de poder emitir documentos entre las dos empresas,
+- [01:31:38] así que eso, mientras no tengamos más CAF de GoSocket, está un poquitito al debe.
+- [01:31:43] Pero, por lo que veo y lo que hemos revisado el día de hoy, son prácticamente detalles nomás que nos faltan para terminar, por ejemplo, el módulo completo de lo que vendría a ser contratistas.
+- [01:31:55] Faltarían solamente dos tardes para empezar a hacer la prueba faltante que vendría a ser la asociación de los documentos.
+- [01:32:03] Tengo una duda, Carlos. Por ejemplo, nosotros ya ahora vamos a firmar el contrato con GoSocket y nos van a pasar al modo operativo.
+- [01:32:09] Genial.
+- [01:32:10] Ya, cuando pasemos al modo operativo todavía no vamos a estar linkados con AlmaWebRP.
+- [01:32:18] ¿Te refieres a la recepción de los documentos, verdad?
+- [01:32:21] Me refiero a la emisión del documento en general.
+- [01:32:25] Hola, Sergio.
+- [01:32:26] Hola, hola, hola, estaba escuchando. No, o sea, van a trabajar con el portal de GoSocket, que se llama IONI, ¿no?
+- [01:32:36] Sí, ese mismo.
+- [01:32:38] Ya, pero la integración, nosotros vamos a seguir apuntando al ambiente de prueba, hasta que ya validemos todo lo que está funcionando en la red, y ahí vamos a ir a la ambiente de prueba.
+- [01:32:50] Pero, por ejemplo, una vez que nosotros estemos con GoSocket facturando, ¿ustedes no van a poder pescar su documento para hacer las pruebas en el sistema?
+- [01:32:56] No, no, porque son ambientes distintos.
+- [01:33:00] Ah, perfecto.
+- [01:33:00] Lo que sí, cuando pasemos a producción, ahí sí podríamos descargar los de prop.
+- [01:33:06] Ya, perfecto. Entonces, si nosotros llegamos a firmar con GoSocket y queremos facturar,
+- [01:33:10] lo hacemos directamente de la aplicación de ellos.
+- [01:33:13] Sí, del portal.
+- [01:33:14] Y ya después cuando pasemos a producción, ya pasamos a producción de la RPA,
+- [01:33:17] el poco de facturación pasaría desde la RPA y no tendría que acceder a ese portal.
+- [01:33:23] Ya, perfecto.
+- [01:33:26] Ya, me he que parar.
+- [01:33:29] No hay silencio.
+- [01:33:31] Gracias, gracias.
+- [01:33:33] La voz, eh, no.
+- [01:33:36] El narrador.
+- [01:33:39] En ese caso, chicos, bueno, al menos por mi parte, Maya, no tengo mucho que mostrar fuera de esto de avance.
+- [01:33:47] Así que, no sé si es que nos liberamos para poder ir viendo estas correcciones que quedamos de los módulos que revisamos
+- [01:33:55] Y también tenerte para que pueda empezar a hacer la revisión de los demás módulos.
+- [01:33:59] Ya. Perfecto. Igual, Carlos, cualquier cosa, WhatsApp, no hay ningún problema.
+- [01:34:05] Perfecto. Ahí voy a... Yo creo que ahora, como ya se empiecen las partes un poquito más específicas, voy a empezar a abusar de enviar los mensajes por WhatsApp.
+- [01:34:12] Sí, tranquilo. Dale nomás.
+- [01:34:14] Menos correo, menos correo, cambios.
+- [01:34:19] No tenemos correo.
+- [01:34:22] Voy a aprovechar de mandar todo por correo, para que nos respondan.
+- [01:34:25] Muy bien, y entonces el lunes cuadramos bien, ¿cuándo sería la reunión? ¿Qué sería para el miércoles?
+- [01:34:34] Ya, puede ser martes o miércoles, vamos coordinando, va a depender de si es diente o al cierre, ya queda más liberada para hacerlo el martes.
+- [01:34:41] Ya, bueno.
+- [01:34:41] Si no lo logro, tendría que ser el miércoles.
+- [01:34:43] Entonces ahí el lunes vamos cuadrando.
+- [01:34:45] Sí.
+- [01:34:47] Ya, pues eso, muchas gracias, Mario.
+- [01:34:50] Ya, gracias a ustedes.
+- [01:34:51] Que tengan muy buen día.
+- [01:34:53] Que tengan buen fin de semana.
+- [01:34:54] Igual.
+- [01:34:55] Chao.

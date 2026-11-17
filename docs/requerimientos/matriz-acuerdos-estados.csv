@@ -1,0 +1,73 @@
+ERP ALMAHUE - Matriz de acuerdos (totalizado automatico)
+Cambiar el Estado en la columna F. El resumen de arriba se recalcula solo. No editar las formulas de Cantidad ni %.
+
+Resumen por estado
+Estado,Cantidad,%
+En QA,"=COUNTIF($F$13:$F$200,A6)","=IF($B$10=0,""0%"",ROUND(100*B6/$B$10,0)&""%"")"
+testeado y listo,"=COUNTIF($F$13:$F$200,A7)","=IF($B$10=0,""0%"",ROUND(100*B7/$B$10,0)&""%"")"
+Codeado sin revision,"=COUNTIF($F$13:$F$200,A8)","=IF($B$10=0,""0%"",ROUND(100*B8/$B$10,0)&""%"")"
+Pendiente de codigo,"=COUNTIF($F$13:$F$200,A9)","=IF($B$10=0,""0%"",ROUND(100*B9/$B$10,0)&""%"")"
+Total,=COUNTA($F$13:$F$200),"=IF($B$10=0,""0%"",""100%"")"
+
+N,Dia,Acuerdo / Requerimiento Auditado,Solicitante,Modulo,Estado
+1,21/10,Registro de guias manuales de insumos sin obligatoriedad de factura inmediata.,MJ [17:56],Insumos,testeado y listo
+2,21/10,Hijas sin saldo: control de recepcion parcial sobre ordenes madre.,MJ [22:21],Compras / Insumos,Codeado sin revision
+3,21/10,Cierre operativo de contratistas al termino de la temporada agricola.,MJ [41:22],Contratistas,Codeado sin revision
+4,22/10,"Anulacion de comprobante contable sin emitir contra-asiento distorsionador; estado ANULADO con motivo registrado, visado por jefatura sin eliminacion fisica.",MJ,Contabilidad,Codeado sin revision
+5,22/10,Filtro del Libro Mayor excluyendo asientos anulados.,MJ,Contabilidad,Codeado sin revision
+6,22/10,Campo de comentario independiente en detalle del asiento (preservando la glosa).,MJ,Contabilidad,Codeado sin revision
+7,22/10,Exportacion a Excel y PDF con formato institucional en balances y presupuestos.,MJ,Contabilidad,Codeado sin revision
+8,26/10,Estado de Resultados mensual versus Estado de Situacion Financiera clasificado al 31/12.,MJ [00:19],Contabilidad,Codeado sin revision
+9,26/10,Carga masiva de asientos contables restrictiva tipo Agrosoft (transaccion atomica todo-o-nada).,MJ [08:47],Contabilidad,Codeado sin revision
+10,26/10,Presupuestos por departamento con semaforos porcentuales de ejecucion.,MJ,Presupuestos,Codeado sin revision
+11,26/10,Lineas de imputacion contable multiple en Orden de Compra.,MJ [47:25],Compras,Codeado sin revision
+12,26/10,Alerta de dimensiones contables faltantes con solicitud directa al administrador.,MJ [44:13],Compras / Contabilidad,Codeado sin revision
+13,27/10,Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte.,MJ,Contabilidad,Codeado sin revision
+14,27/10,Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos.,MJ,Compras / Facturas,Codeado sin revision
+15,27/10,Carga masiva de notas de cobro con archivo Excel estructurado.,MJ / Mario,Compras,Codeado sin revision
+16,27/10,"Reversa de proformas en periodo cerrado condicionada a aprobacion previa; correccion directa sobre la linea del comprobante existente, sin reapertura de periodo mensual.",MJ [48:10],Contratistas / Contabilidad,Codeado sin revision
+17,27/10,"Activo fijo originado estrictamente desde OC recepcionada, con aviso preventivo de factura pendiente (reemplazando criterio de alta libre).",Agustin [24:00],Activo Fijo,Codeado sin revision
+18,28/10,Cartola bancaria: no duplicar movimientos al reimportar el archivo semanal del mismo periodo; se omiten las lineas ya cargadas y se avisa cuantas. [02:18:21],Lupe / MJ,Tesoreria,Codeado sin revision
+19,28/10,"Flujo de caja: check Ver en pesos con tipo de cambio del Banco Central de hoy (informativo, no cambia saldos nativos). No es la cartola. [02:37:40] [02:39:10]",Lupe / MJ,Tesoreria,Codeado sin revision
+20,28/10,Asiento de banco anclado a la cartola (CARTOLA:{id}): el pago no genera asiento PAGO:{id} redundante. [02:30:57],MJ,Tesoreria / Contabilidad,Codeado sin revision
+21,28/10,Devolucion a proveedor: precio comercial de la guia (o digitado); el stock baja al costo promedio; la guia de llegada no se desarma. [01:38:17],MJ,Insumos / Bodega,testeado y listo
+22,28/10,"Estado de cuenta por RUT (cliente, proveedor y productor). El folio abre el PDF de la factura o un modal del movimiento bancario; el historico pide rango de fechas. [02:57:46] [02:58:44] [02:59:03]",Lupe / MJ,Tesoreria / Contrapartes,Codeado sin revision
+23,03/11,No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma.,Voz cliente (PM),Contratistas / Traspaso,testeado y listo
+24,03/11,Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos.,Voz cliente (PM),Contratistas / Proformas,testeado y listo
+25,03/11,Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos).,Voz cliente (PM),Contratistas / Proformas,testeado y listo
+26,03/11,Libro de Compras: no mostrar boton 'Contabilizar' si el documento no esta asociado a una OC o Proforma.,Voz cliente (PM),Compras / Libro Compras,testeado y listo
+27,03/11,Hijas de insumos: solo la ultima guia recepcionada ajusta el saldo de la orden madre.,Voz cliente (PM),Insumos / Compras,testeado y listo
+28,03/11,Calce de guias por codigo de articulo del maestro al recepcionar.,Voz cliente (PM),Insumos / Guias,testeado y listo
+29,05/11,"Estructura jerarquica unificada de 4 niveles acordada con Fran y MJ (Gerencia General, Gerencia de Area, Jefatura, Analista/Asistente).",Fran / MJ [01:13:24],Admin / Organigrama,testeado y listo
+30,05/11,Retiro definitivo del mantenedor 'Administradores por modulo'; control de acceso y operacion basado estrictamente en roles.,Fran / MJ [34:28],Admin / Seguridad,testeado y listo
+31,05/11,Administracion de usuarios ligada a la jerarquia: seleccion por area/rama y nivel con derivacion automatica de jefatura y topes.,Fran / MJ,Admin / Usuarios,testeado y listo
+32,05/11,"Mantenimiento de grupos y ramas de aprobacion por area operativa (Agricola, Packing, Finanzas, Contratistas) con topes diferenciados.",MJ [52:59],Compras / Aprobaciones,testeado y listo
+33,05/11,Regla estricta de visacion: la orden de compra siempre pasa por la jefatura del area .,MJ [48:46],Compras / Aprobaciones,testeado y listo
+34,05/11,Tope maximo de visacion obligatorio en el ultimo aprobador de la escala (Gerencia General) para contencion de errores de tipeo.,Fran / MJ [01:03:04],Compras / Aprobaciones,testeado y listo
+35,05/11,"Topes de visacion multimoneda (CLP, USD, Yuanes) con tipo de cambio oficial del Banco Central editable y persistido fijo.",Fran / MJ [01:05:10],Parametrizacion / Monedas,testeado y listo
+36,05/11,Modalidades colegiadas multi-aprobador: Unanime (AND) para aprobaciones conjuntas y Paralelo (OR) para suplencia operativa en faena.,Fran / MJ,Admin / Aprobaciones,testeado y listo
+37,05/11,Recetas de insumos asociadas al embalaje (no a un solo packing) y consumo repartido por packing con centro de costo.,MJ (Agustin via MJ),Insumos / Recetas,testeado y listo
+38,05/11,Consumo de insumos valorizado al precio promedio ponderado del stock mensual de bodega (sin FIFO rigido por guia).,MJ [01:46:17],Insumos / Bodega,testeado y listo
+39,05/11,Stock de guias de insumos se incrementa exclusivamente al confirmar la recepcion fisica en faena con adjuntos y fotografias.,MJ [02:10:19],Insumos / Guias,testeado y listo
+40,10/11,Reversa de proforma: tras 2 VB (Contratistas + Contabilidad) ejecutar automaticamente sin PIN del solicitante [01:41:05],MJ,Contratistas / Reversa,testeado y listo
+41,10/11,OC servicio: factura solo tras RECEPCIONADA; asiento individual en recepcion; servicios no se centralizan (si insumos y contratistas) [02:10:59],MJ,Compras / Contabilidad,testeado y listo
+42,10/11 (fix 16/11),"UX modales: confirmaciones y avisos encima del modal padre (organigrama, insumos y demas). Correccion sala [17:06] 10/11 y [37:18] 13/11.",Devint [17:06],Admin / UI,testeado y listo
+43,13/11,Orden de aplicacion con bodega por linea. El cliente prefiere elegir la bodega primero.,MJ,Insumos,testeado y listo
+44,13/11,Familias y subfamilias de insumos separadas de activo fijo y de contratistas. El articulo se elige en la OC sin pedir depreciacion.,MJ,Parametrizacion / Insumos,testeado y listo
+45,13/11,Movimiento de bodega: primero el tipo. La bodega de destino solo si es un traslado.,MJ,Insumos,testeado y listo
+46,13/11,Quien solicita y tambien puede aprobar igual envia a aprobacion y recibe el aviso. No queda aprobada sola.,MJ,Insumos / Aprobaciones,testeado y listo
+47,13/11,La cadena que se muestra corta en el tope del monto. No mostrar el eslabon siguiente.,MJ,Insumos / Aprobaciones,testeado y listo
+48,13/11,"La receta de embalaje va en parametrizacion, no dentro de la pantalla de consumo.",MJ,Insumos,testeado y listo
+49,13/11,"Al declarar el consumo por packing, la existencia de cada material es la suma de todas las bodegas (no el stock de una sola). [53:27] [53:47].",MJ,Insumos,testeado y listo
+50,13/11,La orden de aplicacion es solo de insumos agricolas. Cajas y materiales van por receta o por consumo manual.,MJ,Insumos,testeado y listo
+51,13/11,"La orden de aplicacion muestra 8 a 10 lineas de insumo en la vista (no recortar a 5). [21:49] [22:10] [22:21] no es un modulo de horas.",MJ,Insumos,testeado y listo
+52,13/11,"Alerta si la fecha no cae en el periodo abierto, en todo ingreso. Hoy el aviso esta solo en la orden de aplicacion (#55).",MJ,Insumos / Contabilidad,testeado y listo
+53,13/11,"Al aprobar la proforma se ve el detalle de los ingresos diarios: fecha, contratista, labor o trato y monto.",MJ,Contratistas,testeado y listo
+54,13/11,"El asiento de cierre y su PDF muestran el tipo de cambio USD del dia del asiento, o del habil anterior. No se recalcula el debe ni el haber.",MJ,Contabilidad,testeado y listo
+55,13/11,En un comprobante contabilizado o anulado no se ofrece Editar glosa. El comentario se guarda aparte y no cambia la glosa ni los montos (#6).,MJ,Contabilidad,testeado y listo
+56,13/11,"Si la fecha de la orden de aplicacion no cae en el periodo abierto, se muestra un aviso y se puede guardar igual.",MJ,Insumos,testeado y listo
+57,13/11,"Auditoria de insumos: solo solicitudes, aprobaciones y rechazos, con el nombre de la persona. No el movimiento diario de bodega.",MJ,Insumos,testeado y listo
+58,13/11,Consumo por packing: lo declara el analista y lo aprueba la jefatura. El stock baja al aprobar.,MJ,Insumos,testeado y listo
+59,13/11,"Consumo manual: un item suelto, sin receta y sin dosis por hectarea.",MJ,Insumos,testeado y listo
+60,13/11,Recepcion de la OC antes de asociar la factura. La fecha de recepcion es la fecha contable. El menu queda entre Aprobaciones y Libro de compras.,MJ,Compras,testeado y listo
+61,13/11,Fotos y comentarios de la recepcion son opcionales. Sin ellos igual se puede recepcionar.,MJ,Compras,testeado y listo

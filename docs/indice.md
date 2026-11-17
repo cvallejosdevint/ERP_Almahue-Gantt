@@ -28,6 +28,7 @@ Mapa vigente desde el 2026-09-28. El código de la app sigue en `ERP/erp_back` y
 | Plan implementacion por modulo (menu ERP, post 26/10) | `docs/requerimientos/PLAN-IMPLEMENTACION-MODULOS-2026-10-26.md` |
 | Excel/plan cuentas MJ 26/10 | `docs/reuniones/compartidos/mj-2026-10-26/` |
 | Reunion 03/11/2026 (screen recording AM+PM, contratistas/compras/insumos) | Transcripcion [`transcripcion-2026-11-03-reunion.md`](reuniones/transcripciones/transcripcion-2026-11-03-reunion.md) · minuta [`reunion-2026-11-03-cliente.md`](reuniones/minutas/reunion-2026-11-03-cliente.md) · interactiva [`reunion-2026-11-03-cliente-interactiva.html`](reuniones/minutas/reunion-2026-11-03-cliente-interactiva.html) |
+| Reunion 13/11/2026 (screen recording, contratistas/insumos/compras) | Transcripcion [`transcripcion-2026-11-13-reunion.md`](reuniones/transcripciones/transcripcion-2026-11-13-reunion.md) · minuta [`reunion-2026-11-13-cliente.md`](reuniones/minutas/reunion-2026-11-13-cliente.md) |
 | Notas de una fecha, con sus capturas | `docs/sesiones/` |
 | Planes de prueba | `docs/qa/planes/` |
 | QA Reu4 archivado | `docs/qa/historico-reu4/` |

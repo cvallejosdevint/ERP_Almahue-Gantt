@@ -112,8 +112,8 @@
 
 - **6.1 Cartola Bancaria con Desglose y Conversión a Moneda Base (Pesos)** — `COMPLETO` ([`CartolaBancariaPage.tsx`](file:///e:/source/repos/Almahue/ERP/erp_front/src/features/tesoreria/CartolaBancariaPage.tsx)).
 - **6.2 Validación de No Duplicidad en Movimientos Semanales** — `COMPLETO`.
-- **6.3 Conciliación de Movimientos Bancarios sin Generación de Asiento `PAGO:{id}`** — `COMPLETO`.
-- **6.4 Asiento Banco Anclado Exclusivamente a la Cartola (`CARTOLA:{id}`)** — `COMPLETO`.
+- **6.3 Tesoreria Pagos no genera asiento de banco** — `COMPLETO` (el banco se mueve al contabilizar la cartola, para no duplicar el mayor).
+- **6.4 Asiento de banco al contabilizar cada movimiento de cartola** — `COMPLETO` (MJ 28/08; el numero de asiento se ve en la linea).
 
 ---
 

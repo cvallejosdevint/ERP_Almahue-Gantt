@@ -38,9 +38,9 @@ La CC de compra debe usar la fecha fiscal del DTE (`fechaDocumento`), no el dia 
 
 El front envia el flag; el back lo acepta (fix F4-04). Sin proyecciones solo muestra cartolas Contabilizadas + aperturas.
 
-### Pago/cobro genera asiento PAGO?
+### Pago/cobro genera asiento de banco?
 
-No. El asiento de banco sale de la cartola (`CARTOLA:{id}`). El pago solo calza CC/aging.
+No. El asiento de banco sale al contabilizar la linea de cartola (el numero queda en la linea y en Contabilidad > Asientos como Cartola). El pago solo calza CC y aging.
 
 ## Contabilidad / cierre
 

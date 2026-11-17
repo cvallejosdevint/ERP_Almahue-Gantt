@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Cierre acuerdos sala 10/11 - antes y después</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font: 16px/1.45 "Segoe UI", sans-serif; background: #f4f1ea; color: #1c1917; }
+    header, section { max-width: 1600px; margin: 0 auto; padding: 0 32px; }
+    header { padding-top: 28px; }
+    h1 { font-size: 1.6rem; margin: 0 0 8px; }
+    header p, .nota { margin: 0 0 8px; color: #57534e; }
+    section { margin: 28px auto; padding-bottom: 8px; }
+    h2 { font-size: 1.15rem; margin: 0 0 12px; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+    figure { margin: 0; background: #fff; border: 1px solid #e7e5e4; border-radius: 10px; overflow: hidden; }
+    figcaption { padding: 10px 14px; font-weight: 700; }
+    figure.antes figcaption { background: #e7e5e4; }
+    figure.despues figcaption { background: #dcfce7; color: #14532d; }
+    figure img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+    ul.nota { padding-left: 1.2rem; }
+    ul.nota li { margin: 4px 0; }
+    @media (max-width: 900px) { .pair { grid-template-columns: 1fr; } }
+    .visor { position: fixed; inset: 0; z-index: 20; display: none; background: rgba(12, 10, 9, 0.92); color: #fafaf9; }
+    .visor.abierto { display: block; }
+    .visor-bar { position: absolute; top: 0; left: 0; right: 0; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: linear-gradient(rgba(12, 10, 9, 0.85), transparent); }
+    .visor-bar strong { margin-right: auto; font-size: 0.95rem; }
+    .visor-bar span { color: #d6d3d1; font-size: 0.85rem; }
+    .visor button { border: 0; border-radius: 8px; background: #292524; color: #fafaf9; font: 600 14px/1 "Segoe UI", sans-serif; padding: 8px 12px; cursor: pointer; }
+    .lienzo { position: absolute; inset: 0; overflow: hidden; cursor: grab; touch-action: none; }
+    .lienzo.arrastrando { cursor: grabbing; }
+    .lienzo img { position: absolute; top: 50%; left: 50%; max-width: none; max-height: 88vh; transform-origin: center center; user-select: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cierre acuerdos sala 10/11/2026 - antes y después</h1>
+    <p>ALMAHUE EXPORT SPA · modo real · local 11/11. Incluye A1-A10 / P5-P7 de la reunion de ayer y el cierre de hoy: titulos de nivel, vocabulario Rama/Eslabón/Persona, zoom fino y cabos JWT/UsuarioRol. El recuadro verde y NUEVO estan solo en la captura. Un clic abre la imagen. Rueda o + / - hacen zoom. Izquierda / derecha cambian antes y despues. Esc cierra. Sesion previa: <a href="../acuerdos-sala-2026-11-10/comparacion.html">acuerdos-sala-2026-11-10</a>.</p>
+  </header>
+
+  <section>
+    <h2>1. Organigrama - titulos Nivel 1 / Nivel 2 + vocabulario</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-organigrama.png" alt="Banner Nivel 1 de Ramas con nombre de rama pegado" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-organigrama-marcado.png" alt="Titulo solo Nivel 1, titulo Nivel 2 antes de segmentar, vocabulario" />
+      </figure>
+    </div>
+    <p class="nota">El estrato N1 dice solo «Nivel 1». Antes de la segmentacion de ramas aparece «Nivel 2». Vocabulario: Rama = columna · Eslabón = tarjeta · Persona = integrante. Zoom al 70% solo para encuadrar. No se guardo ni se creo rama.</p>
+  </section>
+
+  <section>
+    <h2>2. Organigrama - vista simple (A1)</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-organigrama.png" alt="Solo vista detalle densa" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-organigrama-simple-marcado.png" alt="Vista simple con titulos de nivel" />
+      </figure>
+    </div>
+    <p class="nota">Simple es el default al entrar. Las tarjetas muestran nombre y rango. Titulos de estrato siguen visibles. No se apreto Guardar.</p>
+  </section>
+
+  <section>
+    <h2>3. Editar rama - aprobador VºBº de reversa (A7)</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-modal-rama.png" alt="Modal rama solo con modulos" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-modal-rama-marcado.png" alt="Campo Aprobador VºBº de reversa" />
+      </figure>
+    </div>
+    <p class="nota">Campo bajo modulos vinculados. Lista jefaturas de la rama. Modal cerrado con Escape (no se guardo).</p>
+  </section>
+
+  <section>
+    <h2>4. Editar usuario - topes por moneda (A2)</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-editar-usuario.png" alt="Modal usuario sin bloque de topes" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-editar-usuario-marcado.png" alt="Bloque Topes de aprobacion CLP USD CNY" />
+      </figure>
+    </div>
+    <p class="nota">Al elegir un cargo con facultad de visacion aparecen CLP/USD/CNY del cargo. Cancelar - no se guardo.</p>
+  </section>
+
+  <section>
+    <h2>5. Reversa - sin PIN del solicitante tras 2 VºBº (P5)</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-modal-reversa.png" alt="Modal reversa pidiendo clave o PIN" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-modal-reversa.png" alt="Modal solicitar reversa" />
+      </figure>
+    </div>
+    <p class="nota">Si la solicitud ya tiene ambos VºBº (edicionHabilitada), Ejecutar no exige PIN. No se ejecuto reversa en la captura.</p>
+  </section>
+
+  <section>
+    <h2>6. Usuario - varias jefaturas (A5 / A6)</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-editar-usuario-multi.png" alt="Modal usuario solo con un cargo" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-editar-usuario-multi-marcado.png" alt="Topes y panel Otras jefaturas / ramas" />
+      </figure>
+    </div>
+    <p class="nota">A6: cargos de otras ramas; sync con organigrama (A5). Ficha wide con multi-rol. Cancelar - no se guardo.</p>
+  </section>
+
+  <section>
+    <h2>7. Listado usuarios - cargos compactos (A6)</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-usuarios-multi.png" alt="Columna de un solo cargo" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-usuarios-multi-marcado.png" alt="Columna Cargos compacta con principal y +N mas" />
+      </figure>
+    </div>
+    <p class="nota">La columna resume membresias (principal + extras) sin choclo. No se edito usuario desde el listado.</p>
+  </section>
+
+  <section>
+    <h2>8. Temporadas - mantenedor general (P6)</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-temporadas.png" alt="Parametrizacion sin mantenedor Temporadas" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-temporadas-marcado.png" alt="Pantalla Temporadas en Parametrizacion" />
+      </figure>
+    </div>
+    <p class="nota">Parametrizacion › Temporadas con codigo, nombre y fechas. No se creo temporada en la captura.</p>
+  </section>
+
+  <section>
+    <h2>9. Cadena OC - color por rango (A4)</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-organigrama.png" alt="Organigrama previo; cadena OC con color fijo" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-cadena-oc.png" alt="Wizard OC con cadena que reutiliza paleta de rangos" />
+      </figure>
+    </div>
+    <p class="nota">Misma paleta de rangos (A3) en la cadena. A10: OR = basta uno. No se envio la OC.</p>
+  </section>
+
+  <section>
+    <h2>10. Backend / cabos cerrados hoy (sin foto de UI)</h2>
+    <ul class="nota">
+      <li>A8: VºBº de reversa por rama.vbReversaUsuarioId.</li>
+      <li>A9: Contratistas bloquea rango 1.</li>
+      <li>P7: OC servicio solo vincula factura tras RECEPCIONADA.</li>
+      <li>deleteRol limpia UsuarioRol + revoca refresh.</li>
+      <li>updateUsuario: cargo solo si viene en el DTO (PUT parcial no desconecta).</li>
+      <li>Cambio de roles/cargos revoca refreshToken (JWT viejo no queda vivo).</li>
+      <li>Guardar miembros del cargo no pisa cargo principal A6 de otro eslabon.</li>
+      <li>Pendiente producto (no codigo): paleta definitiva MJ; permisos especiales usuario vs jefatura.</li>
+    </ul>
+  </section>
+
+  <div class="visor" id="visor" hidden>
+    <div class="visor-bar">
+      <strong id="visor-titulo"></strong>
+      <span>izquierda / derecha: antes y después. + y - : zoom. Esc cierra</span>
+      <button type="button" id="zoom-out" aria-label="Alejar">-</button>
+      <button type="button" id="zoom-reset">100%</button>
+      <button type="button" id="zoom-in" aria-label="Acercar">+</button>
+      <button type="button" id="visor-cerrar">Cerrar</button>
+    </div>
+    <div class="lienzo" id="lienzo"><img id="visor-img" alt="" /></div>
+  </div>
+  <script>
+    const pares = [...document.querySelectorAll(".pair")].map((pair) => {
+      const titulo = pair.closest("section").querySelector("h2").textContent.trim();
+      return [...pair.querySelectorAll("img")].map((img) => ({
+        src: img.getAttribute("src"),
+        alt: img.alt,
+        lado: img.closest("figure").classList.contains("despues") ? "Después" : "Antes",
+        titulo,
+      }));
+    });
+    const visor = document.getElementById("visor");
+    const visorImg = document.getElementById("visor-img");
+    const titulo = document.getElementById("visor-titulo");
+    const lienzo = document.getElementById("lienzo");
+    let par = 0, lado = 0, escala = 1, x = 0, y = 0, arrastrando = false, origenX = 0, origenY = 0, baseX = 0, baseY = 0;
+    function pintar() {
+      const item = pares[par][lado];
+      visorImg.src = item.src;
+      visorImg.alt = item.alt;
+      titulo.textContent = item.titulo + " - " + item.lado;
+      visorImg.style.transform = "translate(calc(-50% + " + x + "px), calc(-50% + " + y + "px)) scale(" + escala + ")";
+    }
+    function abrir(indicePar, indiceLado) {
+      par = indicePar; lado = indiceLado; escala = 1; x = 0; y = 0;
+      visor.hidden = false; visor.classList.add("abierto");
+      document.body.style.overflow = "hidden";
+      pintar();
+    }
+    function cerrar() { visor.classList.remove("abierto"); visor.hidden = true; document.body.style.overflow = ""; }
+    function zoom(delta) { escala = Math.min(6, Math.max(0.4, Math.round((escala + delta) * 10) / 10)); pintar(); }
+    document.querySelectorAll(".pair img").forEach((img) => {
+      img.addEventListener("click", () => {
+        const pair = img.closest(".pair");
+        abrir([...document.querySelectorAll(".pair")].indexOf(pair), [...pair.querySelectorAll("img")].indexOf(img));
+      });
+    });
+    document.getElementById("visor-cerrar").addEventListener("click", cerrar);
+    document.getElementById("zoom-in").addEventListener("click", () => zoom(0.25));
+    document.getElementById("zoom-out").addEventListener("click", () => zoom(-0.25));
+    document.getElementById("zoom-reset").addEventListener("click", () => { escala = 1; x = 0; y = 0; pintar(); });
+    lienzo.addEventListener("wheel", (event) => { event.preventDefault(); zoom(event.deltaY < 0 ? 0.15 : -0.15); }, { passive: false });
+    lienzo.addEventListener("pointerdown", (event) => {
+      arrastrando = true; lienzo.classList.add("arrastrando");
+      origenX = event.clientX; origenY = event.clientY; baseX = x; baseY = y;
+      lienzo.setPointerCapture(event.pointerId);
+    });
+    lienzo.addEventListener("pointermove", (event) => {
+      if (!arrastrando) return;
+      x = baseX + (event.clientX - origenX);
+      y = baseY + (event.clientY - origenY);
+      pintar();
+    });
+    lienzo.addEventListener("pointerup", () => { arrastrando = false; lienzo.classList.remove("arrastrando"); });
+    document.addEventListener("keydown", (event) => {
+      if (visor.hidden) return;
+      if (event.key === "Escape") cerrar();
+      if (event.key === "ArrowRight" || event.key === "ArrowLeft") { lado = lado === 0 ? 1 : 0; pintar(); }
+      if (event.key === "+" || event.key === "=") zoom(0.25);
+      if (event.key === "-" || event.key === "_") zoom(-0.25);
+    });
+  </script>
+</body>
+</html>
