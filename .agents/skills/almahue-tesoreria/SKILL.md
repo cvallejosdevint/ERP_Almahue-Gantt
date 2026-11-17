@@ -9,8 +9,8 @@ Módulo **existe**. Contrato ciclo: `docs/canonico/plan-tesoreria-ciclo-completo
 
 ## Cerrado 21/08 (ciclo)
 
-- Asiento banco = movimiento de cartola (`origen CARTOLA:{id}`). Periodo ABIERTO.
-- Pago/cobro = calce + CC + aging. **No** asiento `PAGO:{id}` (ni con cartola ni sin ella).
+- Asiento banco = al contabilizar la línea de cartola (`origen CARTOLA:{id}`). Pedido MJ 28/08 (Reu2). Periodo ABIERTO. En asientos se muestra «Cartola», no el id técnico.
+- Pago/cobro = calce + CC + aging. **No** asiento de banco desde Tesorería › Pagos (consecuencia: no duplicar el mayor). El 28/10 `[02:30:57]` solo muestra el número de asiento en la línea; no es un pedido de origen `PAGO:{id}`.
 - Al contabilizar compra/venta: CC + aging (neto+IVA).
 - Gate: no pagar OC no operable; no cobrar factura no `CONTABILIZADA`.
 - Cartola: solo import con líneas; `usuarioCarga` = email de sesión.

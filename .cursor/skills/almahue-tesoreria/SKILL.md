@@ -9,8 +9,8 @@ Módulo **existe**. Contrato ciclo: `docs/canonico/plan-tesoreria-ciclo-completo
 
 ## Cerrado 21/08 (ciclo)
 
-- Asiento banco = movimiento de cartola (`origen CARTOLA:{id}`). Periodo ABIERTO.
-- Pago/cobro = calce + CC + aging. **No** asiento `PAGO:{id}` (ni con cartola ni sin ella).
+- Asiento banco = al contabilizar la línea de cartola (`origen CARTOLA:{id}`). Pedido MJ 28/08 (Reu2). Periodo ABIERTO. En asientos se muestra «Cartola», no el id técnico.
+- Pago/cobro = calce + CC + aging. **No** asiento de banco desde Tesorería › Pagos (consecuencia: no duplicar el mayor). El 28/10 `[02:30:57]` solo muestra el número de asiento en la línea; no es un pedido de origen `PAGO:{id}`.
 - Al contabilizar compra/venta: CC + aging (neto+IVA).
 - Gate: no pagar OC no operable; no cobrar factura no `CONTABILIZADA`.
 - Cartola: solo import con líneas; `usuarioCarga` = email de sesión.
@@ -36,7 +36,7 @@ Fuente: `docs/reuniones/minutas/reunion-2026-08-28-tesoreria-mj-lupe.md` + `docs
 
 - T2: **hecho (Fase 2).** Contabilizar 1:1 en cartola (contracuenta + destino + código financiero). Maestro `CodigoFinanciero` en Parametrización (catálogo vacío hasta que Almahue cargue). Lookup documento en tesorería; miss → mensaje Anticipo, sin cambio silencioso. Sin batch. Cerrar cartola: pago solo si destino factura/anticipo.
 - T1: **hecho (local, sin merge).** `PagoTcEvento`; TC editable al crear/editar; `POST /pagos/:id/calzar-productor` si nació sin folio; `GET .../tc-eventos`. Cartola inmutable. No maestro Productor.
-- T6: **hecho (local, sin merge).** Estado de cuenta por RUT (`GET /cuentas-corrientes/por-rut`); dual cliente+proveedor; pendiente/calzado; folio→libro; calce desplegable; multi-select informativo.
+- T6: **hecho (local, sin merge).** Estado de cuenta por RUT (`GET /cuentas-corrientes/por-rut`); dual cliente+proveedor; pendiente/calzado; folio de factura abre visor PDF (no el libro); pago/cartola abre modal; historico exige rango Desde/Hasta; calce desplegable; multi-select informativo.
 - T5: **hecho (local, sin merge).** UX año→mes→semana (default año actual, semanas futuras); título «Nómina semanal de pagos»; totalizadores semana vs mes; filtro pendientes/todos; export CSV/Excel. Aplazar sigue en `semanaCompromiso` (no muta DTE).
 - T3: **hecho (local, sin merge).** Flujo solo lectura; filtro moneda CLP/USD/yuan nativo; nutrir desde cartola CONTABILIZADO + apertura inmutable; columna código financiero (T2). Eje nativo; equivalente CLP es T4 (opt-in).
 - T4: **hecho (local, sin merge).** `tcDeFecha` (hábil anterior) en back/front; default TC BC al crear pago no productor (no pisa `ANTICIPO_PRODUCTOR`); flujo equivalente CLP opt-in (fecha vs “hoy” con pinzas, default OFF); sync CNY = yuan (no yen); import CSV/Excel + plantilla en Indicadores BC. Yuan 0 no pisa histórico. GET indicadores con `tesoreria:read` + `apiErrorMessage`.
