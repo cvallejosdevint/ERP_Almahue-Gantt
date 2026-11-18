@@ -15,9 +15,12 @@ Los **informes de corrida** (`YYYY-MM-DD-*.md`, `*.json`) viven **solo en disco 
 
 ## Planes (sí en git)
 
+- [`../planes/PLAN-FLUJOS-BASE-TESTEADOS-2026-11.md`](../planes/PLAN-FLUJOS-BASE-TESTEADOS-2026-11.md)
 - [`../PLAN-PRUEBAS-INTEGRAL-ERP-v2-2026-08-15.md`](../planes/PLAN-PRUEBAS-INTEGRAL-ERP-v2-2026-08-15.md)
 - [`../PLAN-PRUEBAS-APROBACIONES.md`](../planes/PLAN-PRUEBAS-APROBACIONES.md)
 - [`../PLAN-PRUEBAS-E2E-MANUAL-SIN-SEED.md`](../planes/PLAN-PRUEBAS-E2E-MANUAL-SIN-SEED.md)
+
+Campana 18/11 (versionada, sin JWT): usuarios organigrama, ola 1 RBAC/E1-E7, olas 2-5, inventario permisos.
 
 ## Nuevas corridas
 

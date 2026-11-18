@@ -47,10 +47,14 @@ ERP/qa-tmp-*
 ERP/qa-reu4-*/session-*.json
 ERP/qa-reu4-*/qa-sessions.json
 
-# Informes de corrida QA (solo local; en git: README + PLANTILLA)
+# Informes de corrida QA (solo local; en git: README + PLANTILLA + campana 18/11)
 docs/qa/resultados/*
 !docs/qa/resultados/README.md
 !docs/qa/resultados/PLANTILLA.md
+!docs/qa/resultados/2026-11-18-usuarios-organigrama.md
+!docs/qa/resultados/2026-11-18-ola1-rbac-organigrama-e1e7.md
+!docs/qa/resultados/2026-11-18-olas2-5-flujos-apis.md
+!docs/qa/resultados/2026-11-18-inventario-permisos.md
 
 # Dumps QA con tokens (nunca versionar)
 docs/qa/resultados/*-raw.md
