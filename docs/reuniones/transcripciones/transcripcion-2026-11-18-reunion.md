@@ -1,0 +1,1060 @@
+# Reunion Almahue 2026-11-18 (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-11-18 121142.mp4 (02:37:11)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:23] No separes modismos.
+- [00:25] No separes modismos.
+- [00:27] No separes modismos.
+- [00:29] No separes modismos.
+- [01:21] María, ¿de casualidad pudiste realizar lo de cargar caps?
+- [03:00] No. La verdad es que ayer fue un día de locos.
+- [03:04] Me imagino. Están en plena producción ustedes.
+- [03:08] En esta reunión te lo dejo cargado.
+- [03:10] Ya, perfecto. No hay problema.
+- [05:10] Lo primero que vamos a revisar va a ser lo de la cuenta de la FRAN, que no sé si recuerdan que la semana pasada no le permitía generar la proforma con los ingresos diarios.
+- [05:31] Entonces les voy a pedir si podríamos compartir pantalla para que revisemos desde la cuenta de la FRAN que pueda realizar esa acción.
+- [05:58] ¿Se ve ahí?
+- [05:59] Sí, ahí se ve.
+- [06:00] Ya, mira, igual yo tengo unas observaciones cuando estuvimos haciendo las pruebas.
+- [06:07] Cuéntame.
+- [06:08] Por ejemplo, en el usuario de la FRAN, cuando se mete, le pregunta el periodo contable y a mí no.
+- [06:16] Ah, como en el primer inicio.
+- [06:18] Sí, de hecho ahí dejé algunas observaciones.
+- [06:28] No a todos los usuarios le pregunto el mes de trabajar, a Francisca le aparece un módulo que no le corresponde, que es la parametrización de contratista.
+- [06:35] Ok.
+- [06:47] ¿Dónde realizar como el cierre?
+- [06:59] Eso es desde la cuenta de la FRAN, ¿no? ¿O de todos?
+- [07:05] Proforma, pero yo me metí en mi cuento y tampoco encontré dónde abrir los meses.
+- [07:14] Mira, revisémoslo de inmediato, porque eso debería ser directamente en, si mal no me equivoco, en contabilidad.
+- [07:23] ¿En contabilidad?
+- [07:27] Ahí, en periodos contables. Abriendo el periodo contable del mes te debería abrir directamente como lo de los demás módulos.
+- [07:35] No, lo que pasa es que contablemente están abiertos los tres.
+- [07:38] Ah, pero te tiraron como que estuvieran cerrados en los módulos.
+- [07:42] El de contratista. Entonces tienen que ser cierres independientes.
+- [07:51] Al menos la apertura sí está como unificada, pero los cierres sí se hacen de manera independiente.
+- [07:55] ¿Debería, por ejemplo, ahí en contratista, ese mismo en traspaso contable y cierre del mes, debería permitir realizar el cierre?
+- [08:01] Es que, por ejemplo, acá el traspaso contable y cierre del mes, a mí no me deja abrir en noviembre, por ejemplo.
+- [08:06] Y noviembre está en curso.
+- [08:07] Y contratista está cerrado, eso sí. Está cerrado el módulo de contratista. Faltaría como reabrirlo, ¿verdad?
+- [08:18] Es que eso me parece raro porque si estamos en noviembre no debería estar cerrado. Eso me parece raro. Porque nosotros cerramos en octubre el año pasado.
+- [08:44] Ah, sí, es que en noviembre, el 10, hicimos el cierre... el 10 de noviembre hicimos el cierre del módulo de contratista.
+- [08:59] ¿Cómo lo puedo abrir?
+- [09:00] Eso no lo teníamos contemplado. En ese caso, me imagino que lo más cómodo es que, por ejemplo, ahí mismo en el cierre de contratistas te aparezca en la parte de arriba un botón que sea apertura, ¿verdad?
+- [09:15] Mira, por ejemplo, en contratista, aquí me voy a cierre de mes y me sale al tiro. Entonces yo aprieto, por ejemplo, octubre y abro el candado.
+- [09:46] Bueno, hice un error, pero...
+- [10:26] Contratista cerrado, de hecho aparece en rojito. Cuando ya esté cerrado, no sé si es que te sería más cómodo que en esta misma página tengamos la opción de realizar una reapertura, o que por módulo que tenga cierre, tengamos como ese submenú que sea del estado y apertura.
+- [10:45] Prefiero como aparte, porque así también puedo ver en qué fecha fue cerrado, y por qué fue cerrado.
+- [10:54] Perfecto. Porque al menos lo teníamos pensado para que se reflejara en la auditoría, pero si lo necesitan podemos generar el submódulo como de cierre, por así decirlo.
+- [11:04] Sí, tendría que ser en contratista y en insumos.
+- [11:06] En ese caso, la persona que marcamos como administrador de... o sea, perdón, la persona que marcamos como la que tiene que dar el visto bueno de las reaperturas debería ser la persona también que autorice o que pueda hacer esta reapertura, ¿verdad?
+- [11:37] Sí.
+- [11:37] Bien, perfecto. Porque actualmente como lo teníamos es que se realiza el cierre y después solamente te permite hacer modificaciones, no te permite como realizar una reapertura para ingresar nuevos movimientos, que eso efectivamente se nos había escapado un poquitito de la planificación.
+- [11:53] Me había dicho que esto aplicaba en contratistas y en cuál otro módulo?
+- [11:57] Y en insumos.
+- [11:58] Mira, para ejemplos de esta prueba, no sé si es que podríamos utilizar otro mes contable para realizar las pruebas y aperturarlo.
+- [12:13] ¿En octubre, por ejemplo?
+- [12:15] Parece que octubre está abierto. Sí, octubre está abierto, perfecto.
+- [12:21] ¿En contadistas?
+- [12:23] Sí, en contadistas, pero el problema es que también está cerrado.
+- [12:29] Creo que lo tenemos disponible.
+- [12:32] Y aquí está abierto, en septiembre.
+- [12:42] Sí, justamente estaba viendo eso.
+- [12:44] Entonces, aquí en septiembre, desde la cuenta de la FRAM, validemos si es que le permite hacer los ingresos diarios y registrar la proforma.
+- [12:52] Mira, aquí está lo que te decía. ¿Le aparece parametrización? O si aprieta contratista, le lleva al panel operativo.
+- [13:02] Eso vamos a tener que corregirlo. ¿El rol que tiene ella tiene acceso a parametrización?
+- [13:09] No.
+- [13:11] Ya.
+- [13:36] Me sale un mensaje. Dice, no hay temporadas en parametrización. Cargue el corte antes de ingresar labores.
+- [13:45] Mira, me imagino que el mensaje de error no está bien tipificado, pero creo que podría ser por el tema de la temporada, que incluimos la creación de temporadas, como se había dicho, en parametrización.
+- [15:00] Que no debería aparecer 2026 en esa opción.
+- [15:04] ¿Tengo que poner nueva temporada?
+- [15:16] Sí, carguemos una nueva temporada.
+- [15:32] Comprate acá un poco, oiga.
+- [15:52] Y cambio la temporada, al menos.
+- [16:08] ¡Gracias por ver el video!
+- [17:22] Debería cargarse en blanco.
+- [17:29] Hagamos igual un segundo ingreso diario aprovechando que tenemos estos datos cargados para que lo carguemos en la proforma que vamos a generar.
+- [17:41] ¿Cómo, perdón?
+- [17:42] Hagamos un segundo ingreso diario para que hagamos una proforma con dos ingresos diarios.
+- [17:47] Ya, aquí no hay que nada.
+- [17:56] Acá, cien.
+- [17:58] El día.
+- [18:01] Cantidad de horas.
+- [18:03] No debería, al poner trato, no debería considerar las horas, ¿verdad?
+- [18:07] Eh, no, pero se puede rellenar con uno. Ya. Ya. Proformas. Nueva proforma.
+- [18:25] Bien, bueno, doble contratista. Ingresos. Ya, esto hay que eliminarlo.
+- [18:35] Ese habíamos dejado de que apareciera la opción de al crearse, de hecho, si te das cuenta, el texto cambió.
+- [18:43] Antes decía enviarse a aprobar y ahora es al momento de aprobarse le envía ese al proveedor.
+- [18:53] Ah, perfecto. Ya, proforma creada.
+- [19:01] Ahora desde tu cuenta validamos que te haya llegado la aprobación.
+- [19:07] Sí, me llegó. Pendiente de aprobación.
+- [19:11] Perfecto. Eso sí, ese orden de que debería aparecerte arriba la más reciente en ese módulo de...
+- [19:19] ¿No se aparece arriba?
+- [19:21] No, no, en la lista que está ahí en esa pantalla.
+- [19:23] Ah, acá, ya.
+- [19:24] Sí, que aparezca abajo.
+- [19:27] Ah, porque se aparece así como...
+- [19:29] Sí, debería ser ascendente, sí.
+- [19:33] Alberres.
+- [19:34] Ya.
+- [19:54] Bueno, ahora veamos de la cuenta de la Francia, actualizamos, si es que se aprobó la proforma...
+- [20:00] ¿Qué era esto?
+- [20:03] Eso es una reversa, si te das cuenta.
+- [20:08] De hecho, el tipo, en la primera columna que es tipo, uno se da cuenta del tiro, que es lo que es cada cosa.
+- [20:19] Ahora, de la cuenta de la Francia...
+- [20:20] Pero esta reversa igual está modificada, ¿no? ¿Es que no exista?
+- [20:28] Claro, es una modificación que se hizo.
+- [20:30] Yo creo que aquí habría que cambiar reversa.
+- [21:46] Me aparece esto que es como el total.
+- [21:52] Ah, ok.
+- [21:56] Y abajo me aparece lo mismo.
+- [21:59] Faltaría el detalle de lo que se modificó, ¿verdad?
+- [22:01] Claro.
+- [22:07] Esto es en contratista, aprobaciones al ver la reversa, ¿verdad?
+- [22:11] Sí.
+- [22:11] Y si por ejemplo le das abajito al botón que te lleva al documento, mira, si le das ahí mismo que estábamos viendo el PDF, que dice ir al documento, y nos muestra la proforma.
+- [22:54] Ah, ya sé por qué no filtró, porque parece que ese era de otro periodo. Si le damos al check de todos, debería aparecer esa proforma.
+- [23:47] Sí, porque era de noviembre y estamos en septiembre. Sí, faltaría que marque el check para que te lleve al detalle.
+- [23:57] A las menores los contrarios no se la hacen.
+- [24:01] Si vemos ese detalle de esa proforma, Fran, démosle clic así al título nomás.
+- [24:12] Entonces, claro, aquí tampoco nos muestra rastros de que se hizo una modificación en la misma proforma.
+- [24:23] En ese caso, por ejemplo, lo habíamos considerado para que las modificaciones se vieran directamente en auditoría,
+- [24:29] pero por lo que estoy viendo acá, a modo de navegación, cuando uno quiera ver la reversa,
+- [24:34] igual me imagino que en esta ficha debería tener como un indicio de que hubo modificación, ¿verdad?
+- [24:41] Sí.
+- [24:41] Si vamos, por ejemplo, salgamos de esta ventanita, démosle al cerrar, y donde está en las acciones, el que parece un relojito, trazabilidad, veamos ese.
+- [24:56] Tengo visto una solicitud de la reversa, solicitud de la reversa, aquí sí se registra de que hubo una reversa, pero tampoco me está mostrando los montos.
+- [25:08] Y yo creo que igual en las fichas debería aparecer un icono que muestre que se hizo una modificación.
+- [25:13] Sí.
+- [25:14] Sí, porque si no nos obliga a ir aquí y ver detalle por detalle de lo que se realizó en cada modificación.
+- [25:35] Claro, y ahí dice estado borrador.
+- [25:39] Pendiente de aprobación.
+- [25:41] Claro, ahí estamos viendo el ciclo completo.
+- [25:44] Más arribita debería estar el que se aprobó.
+- [25:50] Ahí está la solicitud de reversa.
+- [25:52] También me imagino que este puede ser uno que no tenga el rastro porque es el que estaba con el sistema antiguo.
+- [26:02] ¿Se acuerdan de que antes se podía solicitar la reversa, la aprobaban y uno después podía hacer la modificación?
+- [26:10] Ahora se cambió y al momento de realizar una modificación, junto con la aprobación, uno manda la modificación.
+- [26:18] Y recién la solicitó la prueba.
+- [26:21] Exacto, entonces me imagino que esta reversa fue con el sistema anterior, en las pruebas que estábamos haciendo la semana pasada. Voy a darle igual una revisión para que quede, uno, una forma fácil de ver en la misma proforma de que se realizó una modificación, de que quede un indicio de que se realizó esa modificación, y de que también acá en la trazabilidad te muestre con el nuevo sistema que se hizo,
+- [26:50] Y al momento de enviar la aprobación, el antes y el después.
+- [26:55] Claro.
+- [26:57] Perfecto.
+- [26:57] Y para ver qué se modificó ahí con detalle.
+- [27:01] Exacto.
+- [27:06] Y ya teniendo lo que vendría a ser listo y validado de que desde tu cuenta podemos realizar registros diarios proformas,
+- [27:16] lo que nos faltaría es de todas formas realizar una modificación, ahora que ya está aprobada esa proforma,
+- [27:23] Para que veamos este también nuevo sistema, en este caso tendríamos que sacar el filtro que está arriba, Fran, que dice en buscar, el texto que está ahí es el mismo, eliminarlo, y buscar la que acabamos de hacer, que si mal no me equivoco es la última de 500.000.
+- [27:51] Exacto.
+- [27:52] Sí, ¿qué fecha tiene? 22 del 9 y 18 del 9. ¿Por qué hay una con el 22 del 9? Ah, sí, porque es verdad que no estamos en este... me da con que estamos en noviembre, es verdad que esto lo generamos en septiembre.
+- [28:13] Sí, y parece que sí coincide con las dos que hizo la Marisival, no me equivoco.
+- [28:18] En este caso, salgamos de este menú de cerrar, eso, y en esa misma, la PF05, que es la última, démosle a la acción, que es la flechita roja.
+- [28:31] Ese mismo.
+- [28:35] Y solamente te pide el motivo y el visto, bueno, démosle a cancelar, si mal no me equivoco, entonces será el botoncito que está al lado de solicitar modificación, si lo dejamos aparte.
+- [28:44] ¿El motivo?
+- [28:47] Sí, el motivo.
+- [28:49] Ya le voy a poner el error número.
+- [28:52] Error test, ahí va que como que fui yo.
+- [28:56] Cada cosa que diga test, fue Carlos.
+- [29:00] A la nueva carrera has probado, de Carlos.
+- [29:03] Y si gustas, podríamos modificar las cantidades y los precios para que tengamos ahí alguna modificación.
+- [29:15] ¿Una nomás, suficiente?
+- [29:17] Como sea, mientras tengamos una modificación, nos sirve.
+- [29:19] El periodo de contratistas del 10 está cerrado, pero el 10 es octubre.
+- [29:28] Sí, está cerrado.
+- [29:32] Y estas proformas están con fecha... Ah, claro, pues están con octubre.
+- [29:38] Entonces, no era esta proforma.
+- [29:41] Mira, quitémosle el filtro de todos.
+- [29:43] Pero será esta de noviembre, o sea, de...
+- [29:45] Sí, porque estamos viendo todos. Mira, saquémosle el check de todos que están los filtros de arribita.
+- [29:50] ¡Esa es! Se está escondiendo.
+- [30:00] Sí, porque esta es 100 y 400 y la otra era 150.
+- [30:03] Ahí sí.
+- [30:11] ¿Y ahí tenía que cambiarme de cuenta?
+- [30:17] Sí, ahí vamos.
+- [30:18] ¿Eso sí tiene abierta en el Chrome la cuenta de la María?
+- [30:21] No sé.
+- [30:22] Sí.
+- [30:23] Oye, tu computador se ve muy oscuro.
+- [30:27] Ah.
+- [30:28] ¿Te gusta así?
+- [30:29] ¿Para montarlo más oscuro?
+- [30:32] No, ahora sí.
+- [30:33] ¿Más oscuro?
+- [30:34] Sí.
+- [30:35] ¿Pero tiene una retina?
+- [30:38] Pero mira la diferencia.
+- [30:39] Sí, eso sí.
+- [30:42] Qué justo nos cambiamos de computador.
+- [30:44] Hay que cuidarse la retina, oye.
+- [30:46] La miopía está fuerte.
+- [30:48] ¿Entonces hay que dejarlo más oscuro?
+- [30:50] Más que oscuro hay que dejarlo con colores oscuros.
+- [30:55] Yo todo blanco, así que...
+- [30:56] Me imagino así como abriendo el computador en la noche y saliendo un as de luz.
+- [31:05] ¿Quieren ir al usuario de la fran?
+- [31:08] Ahora, a tu usuario tenemos que aprobar esta modificación.
+- [31:12] ¿Ya? Ah, modificación pendiente.
+- [31:16] ¿Pero eso se le hizo en su usuario?
+- [31:22] Sí, el tema es que era aprobaciones.
+- [31:24] Tendría que...
+- [31:28] No, pues tendría que ir al de Agustino, ¿no?
+- [31:35] Porque se hizo la solicitud en su usuario.
+- [31:40] No tiene que ser con el tuyo.
+- [31:43] Lo hicimos ahí.
+- [31:45] No me di ni cuenta que lo hicimos con el de la Marina, ¿verdad?
+- [31:49] Ah, ¿verdad?
+- [31:49] ¿Pero hay una solicitud en ese caso? ¿No pueden traer una solicitud?
+- [31:55] No.
+- [31:57] ¿Le cambiamos la contraseña? ¿Se la cambio?
+- [32:00] Si quieren ingreso yo.
+- [32:03] Ah, ingresa tú.
+- [32:04] Perfecto. Ahora soy el jefe.
+- [32:09] Todo aumento de sueldo.
+- [32:13] Y no vienen libres.
+- [32:16] No, vienen medio día. No abusen.
+- [32:19] Ah, sí, sí.
+- [32:20] Bien, bien, lo conformamos.
+- [32:23] Entonces, usuarios, reseña, en caso de cualquier cosa la dejé como Alma2026 con la mayúscula.
+- [32:45] El pin de esta cuenta tampoco.
+- [33:25] Era 12.45.
+- [33:31] Sí, muy bien, ahí me dejo aprobarlo. Debería ya aparecerte aprobada al momento de recargar.
+- [33:49] Definitiva eso.
+- [33:50] Perfecto, y el monto también cambió, 505, ya.
+- [33:54] Genial. Por lo que veo, lo único que nos faltaría sería probar el adjuntar los DTE, las facturas a las proformas, que eso ya sería parte de lo que vendría a ser compras cuando tengamos los CAF, pero solamente veo que nos faltaría la reapertura en el módulo de contratistas por lo que estoy viendo.
+- [34:15] Sí.
+- [34:16] Genial, que ya lo tengo aquí anotado también en las notas de que permita.
+- [34:49] ¿Podríamos hacer de que solamente estas personas que están acá puedan realizar la reapertura del módulo?
+- [34:56] Sí, eso va a quedar como perfil de administrador.
+- [34:59] Perfecto. Y en ese caso, Mari, no sé si es que los demás usuarios, los mortales, podrán realizar la solicitud de reapertura o tendría que ya ser solicitado de manera interna para la jefatura.
+- [35:15] No, ahora la solicitud de apertura sí la pueden realizar.
+- [35:18] Ya, entonces vamos a dejar en el menú arribita la opción de, si es que es un usuario normal, que le aparezca el botón de solicitar reapertura, y si ya es uno de estos dos usuarios, que le aparezca directamente realizar reapertura y el motivo.
+- [35:34] Claro.
+- [35:36] Perfecto. No sé si es que de casualidad habrá algún aspecto de lo que es contratistas, proformas que no hemos hablado.
+- [35:46] O sea, la idea de tener como un módulo aparte para abrir y cerrar meses, solamente como algo más rápido para poder parametrizar lo que está en el mes. Pero que siga siendo, por ejemplo, si hay un asiento de cierre, que se siga modificando como lo habíamos conversado, no solamente la línea y cómo que se recalcule.
+- [36:07] Claro, en ese caso, la reapertura solamente te daría la opción de adjuntar más proforma al mes que estaba cerrado.
+- [36:15] Claro.
+- [36:15] Ya, en ese caso, por ejemplo, porque cuando se realiza la centralización, mira, no se me había ocurrido esto, cuando se realiza la centralización se genera un asiento para el cierre de contratistas, por ejemplo, estamos ahora en noviembre y, por ejemplo, cerramos el primero de octubre, por darte un ejemplo, cerramos el mes.
+- [36:36] Y se puede dar la casualidad de que se necesiten ingresar más proformas que corresponden a ese mes, por eso necesitamos la reapertura, ¿verdad?
+- [36:43] En ese caso, ese asiento de centralización, cuando yo realizo la reapertura, debería modificarse adjuntando las proformas que se agregaron con esta reapertura al momento de volver a cerrarlo, ¿cierto?
+- [36:59] Perfecto. En ese caso, entonces, mientras esté abierto el periodo, no sé si es que, por ejemplo, en el asiento que era el de cierre, tendríamos que dejar una notificación de que se reabrió el periodo y que ese asiento podría modificarse.
+- [37:17] Sí.
+- [37:18] Así como para que la gente de contabilidad también esté pendiente de que se rehizo una reapertura.
+- [37:23] Exacto.
+- [37:24] Perfecto. Entonces, ahí en ese caso tendríamos...
+- [37:26] Igual todas las reaperturas de todos los módulos van a quedar como dependiendo de contabilidad.
+- [37:31] Claro. En ese caso también tendríamos que pedir vistos buenos a contabilidad cuando se haga una reapertura.
+- [37:38] Sí.
+- [37:39] Ah, entonces hacemos la reapertura con los dos.
+- [37:42] Sí, se supone que el jefe de abastecimiento y contratista va a solicitar la reapertura, pero él no va a ser el que tenga el control del módulo.
+- [37:50] Ya.
+- [37:50] Y cerrar el mes.
+- [37:52] Es parte de como los vistos buenos solamente.
+- [37:54] Sí.
+- [37:55] Pero se necesita también de contabilidad.
+- [37:57] Sí, él va a tener todo el control de lo que es crear insumo, aprobar proforma, todo eso sí, pero por ejemplo cuando ya se cierra el mes, porque la contabilidad cierra el mes, contabilidad va a abrir.
+- [38:15] Ya, ya, perfecto. Entonces el jefe es como el primer visto bueno, como para que el jefe diga a contabilidad que necesita que abra en el periodo del mes nomás.
+- [38:24] Como para que esté la intervención de...
+- [38:54] ¿Para modificar, proforma?
+- [39:05] Sí, pero en insumo igual va a depender de la contabilidad. Todos los módulos que se puedan cerrar y abrir dependen de la contabilidad.
+- [39:29] Los módulos que tienen reapertura tendrían que ser insumos y contratistas, ¿verdad?
+- [39:36] Insumos, contratistas...
+- [39:39] Compra y ventas no creo, ¿verdad?
+- [39:45] Lo que pasa es que compra y ventas prácticamente no se cierra.
+- [39:48] Claro, se hace la centralización por cada movimiento.
+- [39:51] Claro, compra y ventas deberían cerrarse cuando yo cierro el módulo de contabilidad, el mes contable.
+- [39:55] Claro, claro, claro.
+- [39:56] Sí, nos faltaría entonces solamente el de insumo acá, identificar al jefe para que tenga ese poder de hacer la reabertura de insumo.
+- [40:04] Sí, y yo creo que tesorería también, la dejaría linkeado al mes contable.
+- [40:08] Ya, entonces compra, venta y tesorería no tendrían como un cierre particular, sino que cada uno estaría ligado al periodo contable.
+- [40:22] Claro, o sea, si yo cierro el mes contablemente el mes de septiembre, esos tres módulos se cerran automático.
+- [40:27] Claro, y prácticamente no te dejarían hacer como el ingreso dentro de ese módulo porque el periodo está cerrado.
+- [40:33] Exacto, o sea, se puede revisar, pero no se puede modificar.
+- [40:37] Te entiendo, te entiendo.
+- [40:40] Mira, acá te voy a, bueno, yo creo que se me cerró la sesión, pero si yo, por ejemplo, me voy a, si se sabe, hacer lo malo de, una de las cosas malas de Agrosoft.
+- [40:53] Oye, hablando de eso, de los cierres de sesión, porque nosotros en sí igual tenemos configurado en el RP de que tenga como una expiración de sesión, de todas formas.
+- [41:09] No sé si es que eso les causa problemas, al menos por las normas de seguridad la idea es que tu sesión no tenga la posibilidad de que quede aperturada indefinidamente.
+- [41:20] Pero como este va a ser un sistema que van a utilizar solamente ustedes, no sé si es que, por ejemplo, debería, por lo menos, quedarse abierta la sesión mientras la ventana esté abierta.
+- [41:32] ¿Se puede hacer como por tiempo de uso?
+- [41:38] Sí, sí.
+- [41:39] Pero me refiero a, por ejemplo, si yo estoy en la página y dejo de utilizarla, no sé, 20 minutos, que se cierre.
+- [41:46] Sí, sí, sí, podemos hacerlo, podemos hacerlo porque la otra opción, podemos dejar dos ganchos, podríamos dejarlo de que tenga tiempo o que es como el método de seguridad más como por defecto que hay, que cuando tú cierres la pestaña, si es que por ejemplo no tienes ninguna pestaña activa del RP en el navegador, si no hay ninguna, te pide iniciar la sesión.
+- [42:10] Esto es más que nada como en caso de que necesites rápidamente cerrar el navegador y que no tengan acceso a tu data, cierre el navegador y no tengas que hacer como un cierre de sesión.
+- [42:19] Ya, sí.
+- [42:21] Entonces, ya sea por tiempo, que vendría a ser, bueno, igual ahí lo podemos definir, yo creo que igual ahora como estamos en periodo de prueba lo voy a dejar igual bien extenso de que sea por lo menos una hora de inactividad, o si es que se cierra la ventana.
+- [42:34] Sí, porque nos pasa, por ejemplo, en Agrosoft que estamos usando el programa y ya de repente tenéis que meterte en uno.
+- [42:42] Ah, aunque lo estén usando.
+- [42:43] Aunque lo estén usando. Como que se van bloqueando los módulos inactivos.
+- [42:47] Ah, no.
+- [42:48] Yo estoy en contabilidad y después me quiero cambiar el insumo y ya está cerrado.
+- [42:51] Qué tedioso.
+- [42:53] Sí, es fome.
+- [42:55] Pero mira, por ejemplo, acá me fui a junio, que es un mes que está cerrado.
+- [42:59] Yo me voy a procesos diarios, o sea, comprobantes diarios, me aparece así.
+- [43:06] Lo sé, yo sé que aquí no puedo ingresar nada. No me va a guardar nada. Lo mismo en venta, si me voy a procesos diarios, me aparece en gris.
+- [43:22] Esto tenemos que replicarlo, tesorería, venta y compras.
+- [43:25] Sí, entonces yo así sé que el módulo está cerrado.
+- [43:29] Perfecto. Todo en gris.
+- [43:32] Claro, todo en gris.
+- [43:33] En ese caso, Mari, si por ejemplo tenemos cerrado el periodo contable, obviamente tenemos cerrado también los módulos que tienen su cierre centralizado,
+- [44:25] pero por ejemplo si yo hago o necesito realizar una reapertura de un módulo en el cual está cerrado el módulo y el mes contable,
+- [44:35] Si necesito hacer una modificación, ¿se debería primero abrir el mes contable?
+- [44:43] Sí.
+- [44:46] Ya, eso no lo tenía considerado.
+- [44:50] Sí, si hay que empezar a abrir los módulos, tiene que empezar del que se cerró último al que se cerra primero.
+- [44:58] Entonces, por ejemplo, ya teniendo contablemente cerrado el mes,
+- [45:04] ¿sí o sí tengo que pasar, por ejemplo, si necesito hacer una modificación de una proforma,
+- [45:08] De dos aperturas que vendrían a ser del periodo y del módulo.
+- [45:12] Sí, habría que abrir el periodo, el mes contable, y después abrir el módulo que se quiere modificar.
+- [45:22] Perfecto. Y en ese caso, a nivel contable, si yo hago una modificación de un periodo que está cerrado,
+- [45:30] después del momento de cerrarlo, debería realizar un recálculo para lo que vendrían a ser los saldos que se van a pasar al próximo periodo, ¿verdad?
+- [45:39] Sí, se hace un retálculo de lo que yo estoy ingresando o quitando.
+- [45:48] Entonces, sí también deberían hacerse, si se hace una reapertura de ese caso, dos cierres después también, ¿verdad?
+- [45:54] Sí, por el cierre del módulo y el cierre de contable.
+- [45:58] Perfecto. Ya, ahí puedo cerrar un poquitito más el círculo. ¿Por qué? Porque estaba pensando en las notificaciones internas del ERP,
+- [46:05] De que, por ejemplo, si es que se detectó que se necesitaba realizar una reapertura, tengamos que tener la notificación de que ya se realizó la modificación, el cierre del módulo, para que en contabilidad hagan el cierre contable también, de que les llegue una notificación.
+- [46:20] Sí.
+- [46:50] Exacto. El cierre quedó con reparos. Claro, en auditoría siempre va a estar el registro, el culpable, quien lo solicitó. El deadline. Exacto. Pero, no sé si es que también será útil de que ese periodo quede como marcado o algo, o eso realmente no es necesario. No, no, no es necesario que quede como marcado, pero sí, por ejemplo, que si yo voy al cierre, me aparezca que tuvo modificaciones, ¿cuáles fueron las modificaciones?
+- [47:17] Perfecto. Tanto en contabilidad como en el mismo módulo, ¿verdad?
+- [47:22] Sí.
+- [47:23] Ya, sí. Ahí voy a idear una forma de que aparezca un ícono que dé a entender de que hubo modificaciones post-cierre.
+- [47:30] Para que ese ícono lo podamos tener también en las listas o en el mismo detalle de la ficha como del cierre de que aparezca.
+- [47:37] Ya.
+- [47:39] Y ese te podría gatillar de que si le das clic que te lleva a la auditoría que tiene que ver con ese cierre.
+- [47:44] Y ahí también cerramos un poquitito y dejamos rápido el acceso dentro de los módulos.
+- [47:50] Eso mismo.
+- [47:52] Perfecto.
+- [47:53] Bueno, dentro de lo que teníamos como modificación y cuota pendiente,
+- [48:05] teníamos aquí anotado aproximadamente un total de 70 cambios que teníamos de estas últimas 3 semanas,
+- [48:12] de los cuales nos faltan aproximadamente unos 6 más o menos,
+- [48:16] y quedaríamos con la cuota actualizada sin contar los que estamos viendo el día de hoy.
+- [48:19] Ya.
+- [48:19] Dentro de eso, son muchos casos, así que yo creo que, bueno, descartando lo que vendría a ser facturación, hasta que no tengamos los CAF, no lo podemos hacer, yo creo que eso lo podríamos ya coordinar para la próxima reunión.
+- [48:34] Te lo voy a mandar, cariño.
+- [48:37] ¿Qué, qué, qué? Estoy dejando aquí el registro de que no soy yo esta vez.
+- [48:40] No, no me han enviado los CAF, no, es lo que tengo que acordar, porque no es que ayer yo le dije, tú lo hiciste, y me dijo, aprende.
+- [48:49] Se acabó la semana que he hecho un bosquejo de cómo se hacían.
+- [48:54] Sentí el ping-pong ayer.
+- [48:56] Puede demorar un poquito en sacar los CAF.
+- [48:58] Ah, lo que me dijo es que me fijara en los documentos que te faltaban, porque los tenían a un CAF.
+- [49:06] Sí, de hecho eso podríamos probar ahora, generar una factura de exportación.
+- [49:13] Si gustan podríamos hacerlo directamente del módulo de ventas, emitir una factura de exportación, porque de esa tenemos cuota.
+- [49:24] ¿Ya en orden de venta?
+- [49:25] Sí.
+- [49:27] En orden de ventas primero.
+- [49:29] Orden de venta. Nueva orden.
+- [49:32] ¿Ya?
+- [49:33] ¿Ya?
+- [49:34] Vale.
+- [49:39] Fecha de emisión estamos en septiembre.
+- [49:44] Fecha de vencimiento es la 30 de...
+- [49:50] Fecha de emisión, fecha de insinuación, propuesta, crédito, siguiente.
+- [50:42] Exportación, no trabajamos con inventario físico porque nosotros compramos y vendemos.
+- [50:46] Ya.
+- [50:48] Entonces, acá por ejemplo, cuando yo ingreso la orden de venta, en el artículo de servicio, ¿cómo me va a llamar el artículo?
+- [50:58] Si no trabajo con...
+- [51:00] Con stock, por así decirlo.
+- [51:06] ¿Cómo lo hacían con Agrosoft en ese caso?
+- [51:09] Lo poníamos manual. Por ejemplo, poníamos el S5K y le poníamos la cantidad, no sé, 2.400 cajas. Y el precio y todo lo ingresábamos.
+- [51:18] Claro. Mira, en ese caso lo que me imagino sería parametrizar por empresas, tener en la parametrización de administración de empresas, la opción de chequear si es que la empresa maneja inventario o no. Y que dependiendo de eso, discrimine si es que tienen que hacer como aquí el ingreso manual solamente.
+- [51:43] Ya.
+- [51:43] Sí, porque actualmente no lo estábamos considerando la exportación.
+- [51:50] Claro, y consulta, mira, deja de darle una vuelta a este módulo con Agustín, por el lado de la exportación, porque quizá igual serviría que pudiéramos cargar un stock ficticio y como ir trabajando de ahí.
+- [52:15] Ah, como que podrían tener esta nueva modalidad de manejar como un stock virtual, por así decirlo, más que nada como para que el ERP sepa lo que se puede enviar.
+- [52:24] Claro, o ver cómo nos podemos parametrizar para que la cantidad que nosotros pongamos nos entregue como un totalizado a fin de mes. Por ejemplo, vendiste, no sé, cereza, 5.000 cajas, arándanos, 1.000, durarnos 100.000 y nos ayude también a hacer la facturación de nuestra empresa.
+- [52:41] Claro, perfecto. Tendríamos entonces que, dependiendo de lo que digan ustedes, cómo poder controlarlo ahí.
+- [52:49] Sí, porque por el lado de AlmaWeb no genera un tema con el tema de inventario, porque no trabajamos con stock, pero la otra empresa es con stock.
+- [52:59] Sí, sí, estaba pensando, estaba pensando. Voy a dejar sonido de fondo para que me entran. Musiquita de ascensor.
+- [53:15] Claro. Sí, porque estaba pensando cómo podríamos, claro, porque tienes razón, al fin y al cabo, en lo que vendría a ser la exportadora, ustedes compran la fruta y la mandan directamente, ¿verdad? No queda como un lugar intermedio.
+- [53:33] No, prácticamente lo que, de hecho, la facturación entre empresas es, yo te compré, no sé, exporté mil, te compré mil.
+- [53:40] Primero la exportación, por así decirlo.
+- [53:42] Sí, mágicamente compramos lo mismo que exportamos.
+- [53:44] Mira, en ese caso quizás lo que podríamos hacer es que parta directamente desde la emisión de la factura.
+- [53:56] Porque al fin y al cabo, eso es lo que pasa, ustedes facturan y después compran y envían.
+- [54:01] Exacto.
+- [54:02] Entonces lo que podríamos manejar es como un sistema de cuotas, por así decirlo.
+- [54:07] De tener como identificado lo que se facturó como exportación para después hacerlo cuadrar con las compras de la misma fruta.
+- [54:20] Sí, yo creo que actualmente creo que eso se hace manual.
+- [54:24] Pero habría que ver cómo lo podríamos hacer con el ARP.
+- [54:36] Porque por lo que entiendo y por lo que me explicaste, a la persona que va a recibir la fruta usted le marca.
+- [54:46] Y en ese caso, por ejemplo, cuando facturan, ¿cómo ustedes saben qué es lo que tienen disponible para enviar antes de tener como la recepción?
+- [54:56] ¿Eso se va comunicando con los proveedores, por así decirlo?
+- [55:00] Lo que pasa es que nuestro proveedor es el EM, que somos los mismos dueños.
+- [55:03] Ah, son ustedes mismos, claro.
+- [55:04] Sí.
+- [55:06] Entonces ahí sabemos cuánto vamos cargando los embarques.
+- [55:10] ¿Y eso lo saben porque lo tienen como de memoria o hay como un sistema que tienen actualmente?
+- [55:20] No, hay un sistema donde van totalizando las cajas.
+- [55:23] Ya.
+- [55:25] Sí, por eso déjame darle una vuelta que no es la Agustín, para ver cómo lo podemos hacer en el sistema de AlmaWeb.
+- [55:31] Perfecto.
+- [55:32] Para no saltarnos el tema de la orden de venta y que vaya como corresponde en todas las empresas nomás.
+- [55:38] Perfecto.
+- [55:39] Si ahí podríamos, bueno, igual para que lo tengan en consideración, mira, vayamos al módulo de administración empresas, en esta misma página, ingresa cualquiera de las dos empresas para que veamos el detalle.
+- [55:59] Aquí, por ejemplo, le dejamos, bueno, aparte del check que está arriba, que es para ver si es que la empresa está activa o inactiva, le dejamos este check de configuración, que le podríamos agregar más.
+- [56:13] Por ejemplo, la recepción con guías no se activa, no te permite realizar recepción de guías de despacho desde GoSocket si es que no activas ese check, por así decirlo.
+- [56:26] Ya.
+- [56:26] Entonces, igual, por empresa tenemos la opción de realizar como estas configuraciones más macro, por así decirlo, más generales, donde podemos identificar las diferencias entre las dos empresas.
+- [56:43] Entonces, la idea es que si hay como, por ejemplo, algo en este caso que es la exportación, que la exportación solamente se hace desde AlmaWeb, ¿verdad? O sea, de ALM.
+- [56:55] AlmaWeb.
+- [56:55] De AlmaWeb, de AlmaWeb Export.
+- [56:58] Sí.
+- [56:59] ¿Y ALM no genera documentos de exportación?
+- [57:04] No, solamente venta nacional.
+- [57:07] Perfecto. Mira, ahí tenemos un identificador importante que eso podría pasar a llevar a los demás módulos, el tema de la venta, si es que solamente venta nacional o exportación. Y ya teniendo esa identificación, podríamos hacer de que tengan comportamientos diferentes.
+- [57:24] Claro, quizás si es venta-exportación no debería tener el módulo de emisión-nota de venta.
+- [57:32] Exacto.
+- [57:32] Solamente se emite la factura.
+- [57:34] Exactamente.
+- [57:37] Entonces, para que le den ahí una vueltecita de que tenemos esta opción de cómo hacer la identificación por empresas de las acciones que pueden realizar cada uno,
+- [57:44] y ahí, ya sabiendo eso, de cómo podría ser el proceso de realizar el documento de exportación.
+- [57:50] Yo creo que en ese caso lo más cómodo, en vez de hacerlo de la orden, sería directamente desde el módulo de emitir DTE, que en compras...
+- [57:59] ¿Me la vuelves a la otra pestañita que habías dejado?
+- [58:00] Pues ahí que igual me gusta la opción de nota de venta porque así, un ejemplo, en Comex, el analista puede emitir la nota de venta y una vez que el jefe la revise, es solamente apretar facturar.
+- [58:14] Exacto.
+- [58:15] Entonces igual me sirve como un control.
+- [58:19] Sí, también.
+- [58:20] Por eso déjame ver cómo lo podemos hacer para que siga existiendo la nota de venta.
+- [58:26] Perfecto.
+- [58:31] Lo guardo.
+- [58:37] Yo creo que sigamos acá.
+- [58:39] Eso sí, lo que me faltó acá, en el paso número uno, no vi que marcamos, o no vi realmente la opción de marcar que sea factura exportación.
+- [58:52] No, no aparecía.
+- [58:55] No, no aparece.
+- [58:57] Aquí estamos en el módulo de venta, ¿cierto? Sí.
+- [59:00] Sí.
+- [59:00] Podrías revisar directamente en el tercero que se llama emitir DTE, nota de crédito, nota de débito, guía de despacho solamente.
+- [59:20] Si algo pasó de que, quizás debe haber sido alguna de las modificaciones que hicimos con el tema de las nuevas reglas de aprobación,
+- [59:28] ...de que se pasó a llevar el check del tipo de documento, porque recuerdo de que habíamos implementado la opción de cómics, de comercio exterior, me acuerdo de haberlo visualizado y de que lo mostramos en reunión, pero claro, no van a aparecer si es que se marca ese check. Voy a revisarlo, chiquillas, porque debería haber aparecido en la primera página.
+- [59:57] ¿Lo vas a revisar ahora?
+- [59:59] No, yo creo que...
+- [01:00:00] Yo creo que lo reviso tras bambalinas para que aprovechemos el tiempo y revisemos otro módulo.
+- [01:00:04] Ahí está.
+- [01:00:06] ¿O quiere tomarse un break?
+- [01:00:08] Era para el break.
+- [01:00:11] Ya, sí, sí, ningún problema.
+- [01:00:13] Pero mira, hagamos break al avance, porque como vamos a estar hasta las dos y media...
+- [01:00:17] Perfecto.
+- [01:00:18] Ya.
+- [01:00:20] Acá...
+- [01:00:31] Entonces, en este caso tendríamos que restaurar la facultad de hacer una orden de venta de exportación
+- [01:00:37] Para poder adjuntarlo a una factura de exportación, ¿verdad?
+- [01:00:40] Sí.
+- [01:00:40] En ese caso, ¿ustedes también reciben facturas de exportación o solo emiten?
+- [01:01:03] Recibimos invoice.
+- [01:01:05] Ahora, lo que podríamos aprovechar de revisar sería en el módulo de compras, lo que vendría a ser las notas de cobro.
+- [01:03:07] También teníamos unas modificaciones.
+- [01:03:11] Ya.
+- [01:03:15] Eso sí, dame un segundo porque no sé si estoy viendo otra página. ¿Por qué te aparece con ese botón y a mí me aparece con el nuevo? ¿Que ese que dice gasto directo? Se le eliminó el Asoex, se dejó solamente como gasto directo y se cambió el color, pero no sé por qué te...
+- [01:03:43] Aquí estoy con la cuenta de Juan Villanueva. Dame un momento para validar.
+- [01:03:49] Noto de...
+- [01:03:50] Está usando el ECHO, ¿cierto? Sí.
+- [01:05:05] Parece que nos falta hacer una limpieza de los temporales del equipo porque está cargando información antigua que ya se actualizó.
+- [01:05:15] Mira, en este caso te voy a pedir, Mari, que le demos al botón F12 y debería abrirse un menú de desarrollador en tu navegador.
+- [01:05:26] Solo la calculadora.
+- [01:06:07] ¿Acá? Sí, ese mismo. Borrar todo. Hackear sistema.
+- [01:06:44] Y vamos a abrir el que dice Application, que está dos más a la derecha, ese mismo.
+- [01:06:49] Ahora vamos a darle en la lista que sale a la izquierda, donde dice Storage, y vamos a darle a Clear Selected.
+- [01:07:00] Ahora démosle nuevamente a F12, pongámosle a abrir, no se cerró.
+- [01:07:10] Ya démosle al cerrar que está arribita a la derecha, ese mismo.
+- [01:07:16] Recarguemos ahora la página, iniciamos la sesión.
+- [01:07:22] Salgo.
+- [01:07:25] A mí me pregunta.
+- [01:07:25] Sí, parece que tenía una versión antigua.
+- [01:07:30] ¡El colmo!
+- [01:07:37] ¿Qué está en compras?
+- [01:07:40] Compras, notas de cobro.
+- [01:07:43] Ahí está.
+- [01:07:44] Ahora sí está actualizado.
+- [01:07:46] Ya, no estaba loco.
+- [01:07:51] Era el computador.
+- [01:07:54] Perfecto.
+- [01:07:54] Mira, aquí también se hizo parte de un poquitito de actualización visual.
+- [01:07:59] Se dejó también la posibilidad de dejar el calce por facturas y nos faltaría, que nos habían dicho que tenían un Excel con todo lo que vendría a ser las notas de gasto, como para exportar.
+- [01:08:22] Probemos generar una nueva, de los dos tipos, notas de gasto directo y notas de embarcador.
+- [01:08:31] ¿El número lo pongo yo?
+- [01:08:32] Sí, por lo que recuerdo, ese era un número que venían en el documento, que tenían que tipearlo.
+- [01:08:37] Y beneficiario y proveedor.
+- [01:08:40] Exacto.
+- [01:08:41] ¿Puedo ir cambiando esos títulos?
+- [01:08:43] Sí, por supuesto, de hecho, si me gustas, voy aquí tomando nota de cómo necesitas que vayas diciendo.
+- [01:08:48] Esto es nueva nota de crédito.
+- [01:08:55] Cambiar de beneficiario a...
+- [01:08:58] A proveedor.
+- [01:09:04] Donde dice observación que diga Glosa.
+- [01:09:15] Perfecto, beneficiario a proveedor, observación a Glosa.
+- [01:09:38] Acá, por ejemplo, en la descripción 2 estaría de más.
+- [01:09:43] Debería duplicarse de la observación de arriba, ¿verdad? De la closet.
+- [01:09:46] Sí.
+- [01:09:47] Perfecto. Esa es la observación de cada línea, ¿verdad?
+- [01:10:11] Pero aquí lo voy a poner en dólares.
+- [01:10:19] Ahí, en ese caso, en el momento de seleccionar otra moneda sería, bueno, igual de que te haga como informativo solamente, el tipo de cambio al día de hoy.
+- [01:10:28] Sí. Y de hecho, tiene que quedar como en dos o tres monedas. Acuérdate que toda la contabilización la vamos a llevar en tres monedas. Entonces, independiente de la moneda que yo elija, se tiene que contabilizar en dólar, en peso y en yuan.
+- [01:11:13] Veamos igual si es que te permite agregar una línea con otra moneda.
+- [01:11:21] Consulta, Carlos, por ejemplo, en cantidad. Estaría de más y podría subir el precio unitario.
+- [01:11:27] ¿Solamente precio unitario?
+- [01:11:30] Sí, porque son servicios. En realidad siempre la cantidad va a ser uno.
+- [01:11:34] Entonces tendríamos que eliminar descripción y cantidad.
+- [01:11:52] Sí.
+- [01:11:58] ¿Segura?
+- [01:12:00] Sí, lo que pasa es que la observación, como acá va a ser la glosa, es lo que nos ponemos como la glosa del asiento contable.
+- [01:12:08] Y la descripción estaría además, porque en realidad en la glosa nosotros detallamos a qué corresponde el servicio.
+- [01:12:15] Perfecto.
+- [01:12:17] Entonces acá iría la cuenta, el centro de costo y el precio, porque la cantidad también siempre va a ser uno.
+- [01:12:28] Ya por ejemplo acá si agrego una línea no me deja cambiar la moneda.
+- [01:12:34] Debería ser entonces por detalle de línea la moneda.
+- [01:12:37] Igual yo creo que en el documento siempre va a venir en una sola moneda.
+- [01:12:40] En ese caso, entonces, ¿lo dejamos el selector arriba y que la línea respete en ese o lo dejamos por línea que tenga tipo de moneda?
+- [01:12:56] Déjalo por línea y sabéis que se me abrió la ampolleta porque en el módulo de compras, nosotros vamos, en algunos casos, los que son los productores, por ejemplo, el neto va en dólar y el IVA va en peso.
+- [01:13:11] Entonces también deberíamos tener por línea para seleccionar la moneda.
+- [01:13:17] Sí, sí.
+- [01:13:19] Y también para seleccionar el IVA aparte.
+- [01:13:24] Sí.
+- [01:13:24] ¿O el IVA siempre va en peso?
+- [01:13:26] El IVA siempre va en peso.
+- [01:13:27] Ah, entonces por línea de moneda, pero que se respete que el IVA vaya en peso haciendo la conversión al tipo de cambio de hoy.
+- [01:13:34] No, tendría que ser al tipo de cambio del documento.
+- [01:13:36] Del documento, ya.
+- [01:13:37] Sí, pero la nota de gasto no es lo mismo que la del libro de compra.
+- [01:13:41] Es para que después lo veamos el otro tema.
+- [01:15:03] En este caso, debería pasar por aprobación también, ¿verdad?
+- [01:15:12] Sí.
+- [01:15:14] Quizás porque estoy en mi módulo.
+- [01:15:16] Estamos de la cuenta de la Fran.
+- [01:15:23] ¿Dónde está ahí Fran?
+- [01:15:26] La Fran se pierde.
+- [01:15:28] Y la Fran se ve como con más grande la letra, ¿no?
+- [01:15:31] En el otro tenía un zoom out, si te das cuenta.
+- [01:15:34] Ah, pues sí.
+- [01:15:41] De hecho, si le pones un zoom menos, se debería ver igual.
+- [01:15:49] Y aquí hay una que le aparece la que yo hice, y vamos a hacer otra, la 250.
+- [01:15:55] Esta generémosla con una sola línea, aprovechando de hacer el testing.
+- [01:16:01] Y la vamos a hacer, ya igual del borrador.
+- [01:16:29] Y a Fran también le aparece la opción de contabilizar directamente.
+- [01:16:33] Sí.
+- [01:16:35] No, ya, eso hay que revisarlo, tiene que pasar por las aprobaciones.
+- [01:16:38] Sí.
+- [01:16:56] No, al aprobarla yo creo que se contabiliza automático. O quizás me da la opción de aprobar, contabilizar, como para apretar en el mismo.
+- [01:17:08] Yo creo que igual sería bueno de que tú solamente apruebes y Fran contabilice porque así las dos tienen el doble check.
+- [01:17:19] Sí, o sea, al final si yo te apruebo tú contabilices.
+- [01:17:22] A menos que a Fran le pase algo, pero ahí igual tú tendrías la posibilidad.
+- [01:17:27] Todas las líneas se contabilizan directo.
+- [01:17:29] Quizás por eso lo dejamos así.
+- [01:17:30] Ah, porque haya sido una decisión.
+- [01:17:35] Sí, pero mejor revisar.
+- [01:17:37] Igual que pase por aprobación, yo creo.
+- [01:17:39] Sí, pero quizás cuando esté aprobada que se contabilice.
+- [01:17:42] Directamente.
+- [01:17:43] Sí.
+- [01:17:43] Sí, porque aquí se detalla la imputación, entonces es solamente dar, ni siquiera elegir las líneas, solamente darle contabilizar.
+- [01:17:51] Claro.
+- [01:17:52] Si, hay que ir a lanzarlo yo, yo voy a estar chico.
+- [01:17:55] Sí, pues.
+- [01:17:57] Exacto.
+- [01:17:58] Entonces, ¿qué? ¿Al aprobarse contabilice solo?
+- [01:18:02] Que al aprobarse contabilice automático.
+- [01:18:04] Ya, genial.
+- [01:18:06] Ya, Carla, vamos a empezar el break.
+- [01:18:09] Me parece perfecto.
+- [01:18:11] Vamos por un café.
+- [01:18:14] Sí, sí, vamos a hacerme un cafecito. Ojalá me llegue el Sergio, que siento que el Sergio siempre llega cuando...
+- [01:18:18] Pero estamos en break.
+- [01:18:19] Estamos en break.
+- [01:18:20] Sí.
+- [01:18:21] Tiene un sensor.
+- [01:18:23] Quizás piense que no hacemos nada en esa hora y me dejo solo.
+- [01:18:26] Sí, yo, eso es la impresión que creo que se está llevando. Usted tiene que apoyarme y decirle que Carlos no dejaba de hablar, tiene que decirle.
+- [01:18:37] Vamos a tener que dejar a alguien de turno.
+- [01:18:40] Un relevo, claro, un relevo. Bueno, nosotros tres estamos de testigos que las reuniones sí se hacen.
+- [01:18:53] Claro, mándale los videos mejor.
+- [01:18:55] No, no es solo como Adrián.
+- [01:18:57] ¡Ja, ja, ja! ¡Uy, ya! ¿Les parece? Miren, igual voy a aprovechar un poquitito ahora el break. No sé si esta vez nos tomamos 15 minutitos.
+- [01:19:08] Bueno.
+- [01:19:09] Sería a las...
+- [01:19:11] 11.10.
+- [01:19:12] Ya, 11.10.
+- [01:19:14] Ya.
+- [01:19:15] Nos vemos.
+- [01:19:16] Adiós.
+- [01:32:11] Ya estoy de vuelta por si acaso.
+- [01:32:13] Veré cruz.
+- [01:34:39] No veré cruz.
+- [01:35:57] Nos alimentamos.
+- [01:35:58] La Fran se me está desmayando.
+- [01:36:01] ¿No tomó desayuno?
+- [01:36:03] No.
+- [01:36:03] Era más una jera de guata que persona.
+- [01:36:06] Pucha, yo dije 9 y media para que alcancen a tomar desayuno.
+- [01:36:11] No, aquí estamos recién despertando ya, ¿sabes?
+- [01:36:15] Recién saliendo de la cama.
+- [01:36:16] No nos giramos, no nos instalamos.
+- [01:36:20] Está cargando el sistema.
+- [01:36:24] Y si como es muy temprano me da más hambre.
+- [01:36:28] A mí no me baja el apetito tan temprano, esa es la verdad.
+- [01:36:32] Y acá tampoco, es como a las 10 como que decimos y ya me salí.
+- [01:36:36] Las reuniones de la mañana entonces son excelentes.
+- [01:36:42] Vamos a tenerlo en consideración.
+- [01:36:46] No, igual prefiero en la mañana.
+- [01:36:47] Es cierto que estoy más, como que ahí, sin necesidad de ver la página, se me hacen 10 preguntas en la cabeza y en la tarde como que tengo que ver la página para ver si es que se me ocurre una pregunta.
+- [01:37:00] Sí, igual estoy más activa en la mañana.
+- [01:37:07] Habíamos visto, notas de cobro, queda, gasto directo, eso es lo que alcanzamos a hacer ahora, ya habíamos definido que tienen que pasar por aprobación, ya el momento de aprobarse, contabilizarse de inmediato.
+- [01:37:19] Sí.
+- [01:37:19] Ok, perfecto. Entonces ahora nos faltaría ver nota de embarcador. Que si mal no me equivoco, esta es cuando hay un embarcador que paga por los proveedores, ¿verdad?
+- [01:37:31] Sí, que se asocia a facturas.
+- [01:37:34] Perfecto. Entonces acá nos debería filtrar, dependiendo del embarcador, las facturas que tenga disponible.
+- [01:37:46] Ese monto esperado no debería estar ahí, ¿verdad?
+- [01:37:49] O sea, podría estar porque nosotros igual tenemos el totalizado de la nota de cobro, pero debería sumar lo mismo que los documentos que nosotros ingresemos.
+- [01:37:58] Los seleccionados de abajito, ¿verdad?
+- [01:37:59] Sí. A ver si le pongo...
+- [01:38:10] Debería ser como un dato informativo solamente.
+- [01:38:15] Claro, pero acá me deja pincharlas.
+- [01:38:19] Ahí te está, por ejemplo, mostrando todos los proveedores, pero igual puedes filtrar por proveedor o buscar por folio.
+- [01:38:27] Ya. A ver si pongo guardar borrador.
+- [01:38:31] Voy a ver, y acá tipo de proveedor, agro y insumo, no tengo, y de tampoco.
+- [01:38:41] Ese sería OPB.
+- [01:38:42] Exacto. En ese caso, por ejemplo, OPB puede pagar de diferentes proveedores.
+- [01:38:49] Es que eso, OPB paga a diferentes proveedores.
+- [01:38:52] Ah, perfecto, porque si te diste cuenta, al momento de cambiar el proveedor, te borró las de ALM, pero abajito igual te dice que quedan tres facturas seleccionadas.
+- [01:39:02] Mira, cambio de ALM.
+- [01:39:03] No, pero igual me cambia todo, me lo mantiene.
+- [01:39:09] Sí, lo mantiene, perfecto.
+- [01:39:12] Sí, está bien.
+- [01:39:12] El filtro filtra.
+- [01:39:15] Sí, totalmente.
+- [01:39:29] Sí, y no la despincha, muy bien.
+- [01:39:31] Excelente.
+- [01:39:33] Excelente.
+- [01:39:41] Aquí también pasa eso de que quedan desordenadas, si te das cuenta queda a la mitad.
+- [01:39:46] Sí, acá faltaría la imputación contable que sería proveedor.
+- [01:39:53] Ah, perfecto. ¿Siempre va a proveedor?
+- [01:40:00] Sí, porque nosotros vamos a rebajar el proveedor, que ya pagaron nuestro proveedor, y vamos a reconocer la deuda con el proveedor que nos pagó a los proveedores.
+- [01:40:18] Entonces faltaría la imputación ahí, ¿verdad?
+- [01:40:20] Sí.
+- [01:40:30] Ya, ese BDF está desactualizado, no tiene el detalle, como los colores.
+- [01:40:39] Para cuidar la vista.
+- [01:40:40] De hecho el sitio tiene modo color oscuro, no sé si lo habían ocupado.
+- [01:40:51] ¿Dónde está?
+- [01:40:52] Arribita en la luna.
+- [01:40:55] ¡Qué romántico!
+- [01:41:02] Perdón, me descuadré.
+- [01:41:04] Partimos por el día bien.
+- [01:41:12] Esto no está en la grabación por si acaso.
+- [01:41:16] Estoy escuchándolo.
+- [01:41:18] No está el Sergio, ¿cierto? No, no está el Sergio.
+- [01:41:26] Ah, bueno, ya quizás me costó usar la silla.
+- [01:41:29] ¿Esto me cuida la vista?
+- [01:41:30] Sí, porque cuidamos el iris, los celestes.
+- [01:41:35] ¿Qué hace con celestes?
+- [01:41:38] Los celestes cafezosos.
+- [01:41:41] Ya, entonces aquí nos faltaría solamente que esté imputado, que venga la línea de imputación.
+- [01:41:50] Eso, me confirma Mari, es fijo la línea de imputación para todos, ¿cierto?
+- [01:41:58] Sí, siempre va a ser, si nosotros estamos direccionando facturas del proveedor, va a quedar a la debe todos los proveedores que estoy rebajando y a la ver el proveedor que me pagó todas esas facturas.
+- [01:42:16] Perfecto. Y en este caso también debería pasar por aprobación, ¿verdad?
+- [01:42:28] Sí.
+- [01:42:28] Y lo mismo, al momento de realizar la aprobación, ¿que se contabiliza automáticamente?
+- [01:42:38] Sí.
+- [01:42:39] Bueno, también se implementó, si te das cuenta, aquí en compras está ya el menú de recepciones, que está de tercero en la lista de la izquierda.
+- [01:43:06] Entonces, cuando tú generas una orden de compra, queda pendiente de recepción, y una vez se realice la recepción...
+- [01:43:14] Va a aparecer en el libro de compras para el match.
+- [01:43:17] Exactamente. De hecho, en este caso, ¿podríamos generar una orden de compra para que no aparezca la recepción?
+- [01:43:28] Aquí vamos a hacer una modificación porque la lista de aprobación está ocupando mucho espacio.
+- [01:43:47] Y esto más que nada porque el primer eslabón puede ser aprobado o por Mario, o por Mari, o por Lupe.
+- [01:43:57] Cualquiera de ellos que la apruebe va a pasar aprobada, pero ocupa mucho espacio.
+- [01:44:01] Pero por ejemplo acá si la Fran está haciendo la orden de compra, ¿nos va a llegar a los tres?
+- [01:44:04] Exacto, le va a llegar a los tres, y el primero que apruebe va a pasar la aprobación.
+- [01:44:10] ¿Pero ahí por qué sería si como en cadena ya es, depende de mí?
+- [01:44:16] Vamos a revisar de inmediato, déjame verlo acá, para que no tenga que cambiar de página,
+- [01:44:21] porque puede que sea un error del sistema, porque claro, no me acuerdo que se haya hecho el cambio de la cadena de aprobación.
+- [01:44:29] Un momentito, Fran.
+- [01:44:39] Aquí.
+- [01:44:41] ¿Cómo andas?
+- [01:44:46] Mira, puede que a lo mejor hayan sido los cambios de la implementación que hicimos, pero sí se cambió la escala.
+- [01:44:54] Duplícala, o si quieres verlo directamente de tu perfil, si vas a Administración, Organigrama, y la rama moradita, si te das cuenta, el que sigue de la frana hacia arriba, que vendría a ser el rango 3, aparece Mario, María y Lupe.
+- [01:45:15] Ya, esto deberíamos como modificarlo un poco, porque por ejemplo la Siri depende de Mario, la Fran depende de mí, y la Lupe directamente con Agustín.
+- [01:45:25] Ya, claro, ahí tendríamos que hacer más ramas, como para poder estandarizarlo.
+- [01:45:31] Sí.
+- [01:45:34] Pero claro, responde aquí, está actualmente con esta configuración de que ustedes tres son como la misma jefatura para Fran.
+- [01:45:42] Sí, ahí vamos a hacer la modificación.
+- [01:45:44] Mira, en este caso, como no hemos, de hecho voy a hacer las pruebas porque no hemos considerado de que se modifiquen los eslabones, mientras se genera una aprobación, eso lo voy a testear, que yo creo que no va a funcionar, así que lo voy a testear para cubrir esos casos, pero claro.
+- [01:46:02] ¿Pero por ejemplo acá se puede, no sé, por la rama de administración y finanzas, abrirla en todas las áreas que controla Agustín? ¿Cómo crean los departamentos? ¿Como un verdadero organigrama?
+- [01:46:12] Sí, pues sí, sí se puede.
+- [01:46:51] No te deja guardar, ¿verdad?
+- [01:46:56] No.
+- [01:46:58] Ya, puede ser a lo mejor porque se configuró del administrador.
+- [01:47:03] Déjame intentarlo desde acá que estoy con la cuenta de administrador.
+- [01:47:06] Sí.
+- [01:47:09] En ese caso, Mari, por ejemplo, esto igual, es como una regla de negocio que habíamos pensado de que solamente el administrador pudiera modificar el organigrama.
+- [01:47:21] Ya.
+- [01:47:21] ¡Gracias por ver el video!
+- [01:48:16] ¡Gracias por ver el video!
+- [01:49:06] ¿Qué rol tenía la Fran?
+- [01:49:08] Oye, comenta.
+- [01:49:11] La Fran...
+- [01:49:12] La de lista contable, ¿cierto?
+- [01:49:14] Sí.
+- [01:49:16] Escuché que error.
+- [01:49:17] Sí.
+- [01:49:21] Personal en la hora.
+- [01:49:24] Te bendifiquemos.
+- [01:49:28] Centrémonos en la pega, por favor, Carlos.
+- [01:49:29] Ya estoy bien.
+- [01:49:32] Ya mira, ahí hice una actualización.
+- [01:49:35] Volvamos desde tu vista a ver el módulo de Organigramo.
+- [01:49:39] A las finales, para salir del paso un poquitito, eliminé la rama completa y la volví a generar.
+- [01:50:55] El organigrama lo armaría de la creación del usuario, porque acá yo le pongo la jefatura, ¿o no?
+- [01:51:04] Claro, mira, tú primero creas la rama, y el primer nivel que vas creando es como el que tiene más poder, por así decirlo.
+- [01:51:20] Entonces aquí estás en editar usuario, ¿cierto?
+- [01:51:29] Sí, en usuario.
+- [01:51:30] Mejor que cuando yo creo el usuario, le ponga que en él la jefatura, como estaba antes.
+- [01:51:53] Y ahí se va armando la canigrama solo.
+- [01:52:02] Lo que pasa es que al definir solamente la jefatura, no queda como a qué área corresponde, por así decirlo.
+- [01:52:11] Tendríamos que seleccionar jefatura y área.
+- [01:52:15] O área y jefatura realmente.
+- [01:52:17] Pero, o sea, claro, porque si yo creo en Agustín, yo lo voy a poner como gerente de administración y finanza.
+- [01:52:23] Entonces, cuando yo me cree a mí, yo me voy a poner que dependo de la Agustín, entonces se va a entender que yo pertenezco a Administración y Finanza.
+- [01:52:35] Y después cuando cree a la Fran, que dependa de mí, como que igual va a querer la Ramón.
+- [01:52:40] ¿Y cómo vas a, por ejemplo, identificar cuando ya no son las gerencias generales, son las gerencias de área?
+- [01:52:47] Porque, por ejemplo, como tú lo dices, claro, se puede hacer, pero al momento de definir desde la gerencia general a las gerencias de área, en ese caso todas las personas serían como a un mismo jefe, ¿verdad?
+- [01:53:03] O sea, no porque si yo, porque yo al crear un usuario también le creo el cargo. Entonces, por ejemplo, si me creo yo, yo voy a ser el jefe de contabilidad. Y a la Fran, que dependa del jefe de contabilidad, entonces igual se va a ir armando el organigrama solo.
+- [01:53:21] Todos tenemos dependencia de alguien.
+- [01:53:51] Si es que analista, si es que jefatura, subjefatura, si es que gerente.
+- [01:53:55] Exacto, que el organigrama al final se nutra del usuario.
+- [01:53:59] Perfecto, yo creo que así quedaría más simple. Voy a darle una vueltita porque sí, de hecho intenté encontrar como una forma de que quedara, porque al fin y al cabo lo que se tiene que unificar en esta parametrización son dos aspectos.
+- [01:54:18] Que vendría a ser el aspecto de la jerarquía que tienen de manera interna ustedes, con todas sus áreas, gerencias, jefaturas, analistas, y el otro como vértice que estamos también abarcando acá son más que nada los montos de aprobación, aprovechando de que estaba organizado como jerárquicamente los montos de aprobación.
+- [01:54:41] Entonces yo creo que, claro, la forma de dividirlo más simple sería que en el organigrama solamente generemos como las áreas y en los mismos usuarios ver a qué área corresponde en qué jefatura, pero me quedaría el debe, ¿dónde parametrizar los topes de aprobación?
+- [01:55:00] Ya, los topes serían iguales en el usuario, porque independiente que pertenezcamos a la misma gerencia, como jefatura de departamentos distintos, tenemos distintos topes.
+- [01:55:11] Y lo mismo pasa con otras gerencias, por ejemplo, la gerencia comercial, el tope que tiene el jefe de abastecimiento es mucho mayor al tope que tiene el jefe de cómics.
+- [01:55:24] Perfecto. Mira, David, que dejes de compartir pantalla, voy a compartir un poquitito yo, para mostrarte una como propuesta que se me ocurra. Me avisan si es que se ve.
+- [01:55:38] Perfecto. Yo creo que entonces acá lo que vendría a ser administración, en organigrama,
+- [01:55:47] generemos solamente estas casillas, sin como marcar los usuarios.
+- [01:55:52] Solamente generar como las áreas, sub-áreas, dentro de lo que vendría a ser entonces el usuario,
+- [01:55:59] ya pensando en que, por ejemplo, tendríamos que generar una parametrización desde cero del ERP.
+- [01:56:04] Lo primero entonces que tendríamos que venir aquí es generar esta estructura que no van a tener los usuarios.
+- [01:56:09] Solamente va a ser la estructura.
+- [01:56:12] Después, iríamos a la creación de usuario y tendríamos que generarlo por orden jerárquico, obviamente.
+- [01:56:19] Primero generando lo que vendría a ser la gerencia, que vendría a ser como el más importante.
+- [01:56:25] Y ahí definiríamos en el mismo usuario que pertenece a dirección general, por ejemplo.
+- [01:56:32] Y ahí se ubicaría acá.
+- [01:56:33] Y de ahí en adelante ir marcando las jefaturas.
+- [01:56:36] Y yo creo que igual tendría que ser con el área, ¿por qué?
+- [01:56:39] Porque, por ejemplo, si yo quiero crear a Juan Agustín y no defino que él va a ser de la rama agrícola, él podría quedar debajo de, bueno, en este caso sale la cuenta de admin, como gerencia general, pero él quedaría como debajo de gerencia general, pero no se definiría en cuál de estos cuatro.
+- [01:56:59] Entonces igual tenemos que definir jefatura y la rama, por así decirlo.
+- [01:57:04] Y ya teniendo eso, en el mismo usuario podríamos configurar los topes, porque los topes los estábamos configurando acá.
+- [01:57:15] Claro.
+- [01:57:16] Entonces, este submenú lo podríamos trasladar al usuario, como una tabla.
+- [01:57:22] Sí.
+- [01:57:24] Y que no aparezca cuando esté en el rango más bajo.
+- [01:57:27] No, de hecho, ahí debería aparecer como los... no las personas, sino que los nombres de los cargos.
+- [01:57:33] Ya, ya. Puede pasar por ahí.
+- [01:58:07] No.
+- [01:58:11] Sí tener subjefatura, ¿cierto?
+- [01:58:14] No, tampoco. Yo creo que había quedado ahí porque yo podía probar las proformas de los contratistas.
+- [01:58:21] Perfecto. Entonces, cada cargo va a ser utilizado solamente por una persona.
+- [01:58:25] Exacto. Pero en la práctica yo no voy a probar las proformas, debería probar la José Tomás.
+- [01:58:35] Perfecto. Entonces, me parece...
+- [01:58:40] ¿Hay alguna duda, Carlos?
+- [01:58:42] Dígame.
+- [01:58:43] Porque, por ejemplo, en la práctica, la proforma la debería aprobar José Tomás.
+- [01:58:52] Pero yo tampoco quiero que quede muy rígido en caso de que José Tomás no pueda aprobarla, igual podría aprobarla yo.
+- [01:58:59] ¿Sí puede hacer eso?
+- [01:59:00] Aquí serviría esto.
+- [01:59:01] Ya. O sea, ¿me puedo dejar en otra área?
+- [01:59:04] Claro.
+- [01:59:05] Ya.
+- [01:59:05] Y ahí, por ejemplo, también es importante tener las jefaturas. ¿Por qué?
+- [01:59:09] Porque si tú vas a estar como, por ejemplo, acá como jefatura, pero acá vas a estar como digitador, ahí también tendríamos un conflicto.
+- [01:59:20] Claro. O sea, igual, se supone que si yo parametrizo el perfil que voy a tener, debería tener acceso a crear, a probar, todo el tema.
+- [01:59:30] Pero, claro, aquí como en el organigrama de cuando la Roxana emita la proforma, es como a quién le va a llegar.
+- [01:59:37] Porque la idea no es que no llegue a los dos y como que apruebe el primero, sino que siempre le llega a su jefe y en caso de, quizás la Roxana tenga la opción de mandarla a otra persona.
+- [01:59:48] En ese caso, ¿sería útil de que la persona que va a enviar la aprobación seleccione a quién se la va a enviar?
+- [01:59:56] Sí, sería útil.
+- [01:59:58] Entonces, ¿si podríamos conservar esto?
+- [02:00:00] Transcripción de reunión de ERP agrícola en español de Chile.
+- [02:00:36] ¿Tiene un tope aprobado por dos personas?
+- [02:00:39] Sí, hay una, sí, por ejemplo, puede ser que, no sé, pues José Tomás tenga, en insumos, tenga un tope de, un ejemplo, 50 millones, y que él apruebe esa orden de compra, pero que por monto igual le tenga que llegar a su jefatura, que es Martín.
+- [02:01:01] ¿Como que los dos tengan el mismo tope de aprobación?
+- [02:01:04] No, en este caso Martín tendría un tope de aprobación mayor. Es como, es lo mismo que se veía antes, porque al final si yo no alcanzo a tener el tope, que se le envíe a mi jefa a durar.
+- [02:01:18] Ah, ya te entiendo. En este caso, por ejemplo, si el tope del primer aprobador es de 50 y se pasa de 60, lo tenga que aprobar él, pero también tenga que aprobar el que sigue.
+- [02:01:29] Exacto.
+- [02:01:30] Ah, perfecto, como que siga la escala.
+- [02:01:31] Sí, eso sí pasa, y va a pasar mucho. Pero que, por ejemplo, haya una proforma o una compra que tenga que pasar por dos aprobaciones independiente del monto, no.
+- [02:01:45] Ya, ya. Sí, porque aquí habíamos considerado la opción de dejar estos eslabones, de que también sean, por así decirlo, restrictivos, de que sí o sí, por ejemplo, tengas que aprobarlo tú y José Tomás.
+- [02:02:04] ¡Ah, perfecto! ¡Claro, ahí no! ¡Yo soy como un vaca!
+- [02:02:23] ¡Claro! O sea, que en caso de... Por ejemplo, nos ha pasado que cuando yo he salido de vacaciones, la Fran en vez de mandarme las órdenes de compra a mí, se las manda a la Agustín.
+- [02:02:37] personas. O sea, yo dejaría el seleccionable cuando invito la orden de compra para el envío. Ya. Sí, sí. Es como la, igual la forma más simple de dejarlo, la verdad. Caso de cualquier cosa.
+- [02:02:54] Ya, entonces dijimos que aquí se iba a configurar solamente lo que vendrían a ser las ramas para nivel del programa, que en cada usuario se iba a decir en qué rama estaba y su jefatura, y de que los topes se configuran también dentro del usuario.
+- [02:03:17] Sí, en el usuario se...
+- [02:03:27] Que aquí entonces en cada uno de los usuarios, si es que por ejemplo, no es el eslabón más bajo y hay una jefatura, aquí al ladito tengo un tab que sean los rangos.
+- [02:03:34] De hecho yo creo que toda esta parte de ahí la vamos a pasar a un nuevo tab, porque igual es como información de organigrama y topes de aprobación, no es tanto como la información del usuario.
+- [02:03:43] Yo creo que vamos a tener dos tab acá.
+- [02:03:44] Ya.
+- [02:03:46] Para que no quede tan extenso.
+- [02:03:49] Sí, mejor.
+- [02:03:49] Al editar datos... Sí, esto solamente me lo muestra como informativo.
+- [02:03:58] Ya, voy a darle una vuelta para tener una propuesta dejando...
+- [02:04:13] Ah no, porque dijimos que iban a ser uno y no más, no estaba pensando en que pasaría en caso de que estuvieran dos personas con diferente tope, acá por ejemplo en este caso, pero eso no debería ocurrir, pues deberían tener el mismo tope.
+- [02:04:28] Porque, por ejemplo, poniéndome en el caso de que acá, por ejemplo, estás tú como backup y está José Tomás como la persona que es la jefatura, por así decirlo, y aquí tendríamos como más labones, ¿verdad?
+- [02:04:46] Sí.
+- [02:04:48] Y yo la configuración de los topes ya no la estaría haciendo desde acá, la estaría haciendo por usuario.
+- [02:04:53] Por usuario.
+- [02:04:55] En ese caso, ¿cómo funcionaría acá? Los dos deberían tener el mismo tope, ¿verdad?
+- [02:05:01] O sea, no, es que por usuario, por ejemplo, yo no voy a tener los mismos topes que José Tomás. Yo solamente daría como la aprobación para que le aprobara el gerente de esa rama.
+- [02:05:12] Ahí me perdí, porque yo había entendido que tú ibas a hacer como tener el mismo poder de José Tomás.
+- [02:05:17] O sea, solamente para aprobar, pero el tema es que como quizá en algunos casos quede pasado por monto, la idea es que quede mi aprobación para que pueda saltar al siguiente gerente, en este caso sería el de Martín.
+- [02:05:31] Claro, claro. Pero mi duda va más allá, Mari, de la configuración de los topes, porque van a estar los dos acá, y yo como voy a hacer la configuración de los topes de aprobación por usuario, se podría dar el error, o no sé si es un error, de que yo por ejemplo a José Tomás le ponga 50 millones y a ti te ponga 5 millones, que me haya faltado un cero.
+- [02:05:51] Y el comportamiento ahí no sería correcto porque si es que alguien hace una solicitud de sobre 5 millones, tú no la podrías aprobar.
+- [02:06:02] Pero ahí, claro, ahí tendríamos que ver si va a quedar, porque tampoco se puede poner tope por módulo.
+- [02:06:10] Así está ahora, pues, por ejemplo, el tope se configura acá, en este como, en el rango que podría ser.
+- [02:06:15] Ah, y si cuando lo llevemos al usuario se puede hacer tope por módulo.
+- [02:06:21] Y ahí, por ejemplo, ¿qué tendríamos que hacer? Que la configuración de los topes se habilite una vez ya esté ubicado el usuario en una rama y en un eslabón.
+- [02:06:32] Ya. Sí, porque al final yo, por ejemplo, si quedo como entre comillas para CAP de José Tomás y materiales, yo sé que, no sé, son 50 millones de topes, pero todo lo que es contabilidad deberían ser 5.
+- [02:06:44] Exacto. Yo creo que ahí entonces lo ideal sería de que se conserve, de que se configure en el tope para que los dos hereden lo mismo. Que se haga desde acá.
+- [02:06:55] Claro.
+- [02:06:56] Y así no tendríamos ese problema de que en caso de que tú quedes como backup, tengas un tope inferior y no puedas aprobar y no puedas pasar al siguiente eslabón.
+- [02:07:04] Claro.
+- [02:07:06] Ya, anteponiéndome a ese caso, entonces el tope se conservaría acá.
+- [02:07:11] Sí, se conservaría ahí.
+- [02:07:15] Perfecto.
+- [02:07:19] Pero ahí igual tenemos un tema porque, por ejemplo, en contratista voy a quedar como backup y pasa el tema de que somos de distintas gerencias.
+- [02:07:29] Pero por el lado de administración y finanza, nosotros como departamento tenemos diferentes topes.
+- [02:07:38] ¿Cómo podríamos hacer la diferenciación, Mari, de que, por ejemplo,
+- [02:07:42] ¿El sistema sepa identificar cuando tú eres parte del rol aprobador de acá o cuando eres parte como de los digitadores de acá? ¿Cómo podríamos hacerlo?
+- [02:07:57] ¿Sabes qué, Carlos? Yo creo que ahí mejor dejemos la jerarquía nomás.
+- [02:08:03] Quizás si José Tomás no puede aprobar, va a tener que aprobar su jefe.
+- [02:08:08] Que no hay otro departamento que lo pueda hacer de backup.
+- [02:08:13] Sí, porque en el caso de que tú quedes en dos ramas, los topes quedan totalmente desconfigurados.
+- [02:08:18] Sí, entonces mejor pasteler a sus pasteles. Si José Tomás no puede, lo verá con su jefatura.
+- [02:08:24] Claro, y ahí yo creo que podríamos utilizar como para dejarlo igual parametrizado,
+- [02:08:28] De que exista la posibilidad de dejar reemplazos y que, por ejemplo, si yo te habilito a ti como reemplazo de José Tomás, de tal fecha a tal fecha, durante esa fecha, tú pasas a estar acá y se te borre desde el otro.
+- [02:08:46] Es que, por ejemplo, si se me borra, igual tengo que seguir con mis funciones.
+- [02:08:49] Ah, sí, pues, verdad. Quizás, Mari, lo que podríamos hacer es...
+- [02:08:59] Es que no hay vacaciones.
+- [02:09:01] Nadie puede...
+- [02:09:02] Nadie se desperta, nadie se muere, nadie nada.
+- [02:09:05] No hay permisos para nada. Yo creo que lo que quizá nos faltaría es que me entregues un organigrama real con todos los casos y ahí viéndolo y, por ejemplo, si es que hay alguna parte que tú estés, por ejemplo, en tres secciones, por así decirlo, de diferentes áreas, de que esté especificado de que está en esos tres, si es que hay topes de aprobación, que salgan los topes de aprobación.
+- [02:09:30] Y ya con eso, yo creo que estas ramas sí o sí tienen que estar ligadas a los módulos. ¿Por qué? Porque ahí controlaríamos por módulo y tú podrías estar en dos ramas diferentes.
+- [02:09:44] Si, por ejemplo, este en vez de que diga Rama Pagin y abastecimiento, podría decir módulo de compras.
+- [02:09:51] Claro.
+- [02:09:52] Y ahí todo lo que sea acá en el módulo va a obedecer solamente a lo de acá.
+- [02:09:57] Y si, por ejemplo, tú también estás en contratistas, pero estás en el nivel más bajo y no tienes permiso de aprobación,
+- [02:10:03] mientras tú te muevas acá en el módulo, vas a ser parte de la aprobación, pero si pasas a compras, vas a estar parte de los aprobadores.
+- [02:10:09] Claro, yo creo que vamos a tener que darle una vuelta acá, ¿no?
+- [02:10:15] Pero mira, saliendo de la reunión te voy a enviar los CAF, que quede constancia, y te voy a armar un organigrama para que más o menos tengas la idea de cómo funciona la empresa.
+- [02:10:32] Sí, yo creo que así podríamos hacerlo, y de que esto se representa acá para que no se topen entre sí más que nada.
+- [02:10:37] Claro, sí, si ahí está como entre nosotros mismos nos cruzamos.
+- [02:10:41] Sí, sí, sí. Y ahí tú podrías ser parte de solamente digitadores, por ejemplo, en contratista, y en compras podrías ser parte del rango de aprobación.
+- [02:10:52] Claro.
+- [02:10:53] Y ahí queda bien segregado. Más allá de... Igual podríamos tener la vista de organigrama, pero solamente a modo informativo de que vaya mostrando las jefaturas que se pueden configurar por usuario.
+- [02:11:03] Solamente como informativo, pero yo creo que la configuración por topes tiene que ser por módulo.
+- [02:11:09] Y ahí nos queda más ordenado.
+- [02:11:39] Porque ahí podría juntar el rol más que a la persona directamente al rango, por así decirlo.
+- [02:11:46] Sí, es que por ejemplo, las otras áreas, los analistas no son analistas, sino que yo los tengo como, si no me equivoco, creadores de orden de compra.
+- [02:11:55] Y solamente hacen eso y no tienen mucho que ver con la operación de analista.
+- [02:12:02] No sé si te fijaste en los roles.
+- [02:12:05] Sí, sí.
+- [02:12:06] Entonces está aprobador orden de compra, creador orden de compra, que los demás departamentos aprueban y, o sea, generan y aprueban las órdenes de compra nomás, pero todo lo demás se hace en contabilidad.
+- [02:12:19] Ahí queda más cerrado, Mari, porque así, por ejemplo, si tenemos creador orden de compra y aprobador orden de compra, y por ejemplo, el organigrama, tenemos la rama de compras, podríamos, por ejemplo, imaginémonos que este, de hecho le voy a cambiar el nombre.
+- [02:12:34] Bueno, todo lo que diga texto fui yo por si acaso.
+- [02:12:40] Este, por ejemplo, que vendría a ser compras, podríamos dejar al digitador, el rol de digitador, al rango.
+- [02:12:47] Y todas las personas que estén en ese rango van a heredar ese rol.
+- [02:12:51] Es que es el tema, porque, por ejemplo, los analistas no tienen el mismo rol.
+- [02:12:56] La Fran no tiene el mismo rol que la Siri.
+- [02:12:58] Ya.
+- [02:13:00] Y las dos son analistas.
+- [02:13:02] Ah, entonces tendría que ser por usuario.
+- [02:13:04] Sí, o sea, claro.
+- [02:13:07] Porque, por ejemplo, la Sigrid tiene el rol de creador de orden de compra.
+- [02:13:10] Porque en realidad, lo único que ella se metería al sistema sería a crear órdenes de compra para Mario.
+- [02:13:17] Pero todo lo que es contabilización, revisión, y todo lo que es contable, lo ve la FRAN.
+- [02:13:23] Entonces los permisos son distintos.
+- [02:13:26] Sí, entonces los permisos tendrían que irse o si ligados a usuario específico.
+- [02:13:31] Sí, el usuario específico.
+- [02:13:33] Ya, entonces aquí dejaríamos solamente lo que vendría a ser la estructura.
+- [02:13:37] De los topes y por módulos.
+- [02:13:39] Claro, y puede que el día de mañana, por ejemplo, yo tenga dos analistas y aún así no van a tener los mismos permisos.
+- [02:13:45] Ah, mucho mejor.
+- [02:13:46] Sí.
+- [02:13:47] Ya, ya, yo creo que así lo podríamos cerrar y ya teniendo la propuesta armada y ya podríamos ver más detalles que se le podrían incluir, pero yo creo que así va a quedar más ordenado por módulo.
+- [02:13:58] Sí.
+- [02:14:05] Bueno, ahí te vamos a mandar los anigramos y...
+- [02:14:08] ¿A qué área perteneces?
+- [02:14:10] Ya, ahora te voy a pedir que compartas nuevamente tu pantalla y continuemos viendo lo que estábamos revisando, que... se me fue en que estábamos... estábamos en compras.
+- [02:14:31] En compras. Ahí se ve, ¿cierto?
+- [02:14:38] Sí, se ve. Hoy están como pixeleados, como que se les está yendo la internet.
+- [02:14:43] Raro.
+- [02:14:46] No, ahí se volvió, ahí volvió, ahí se ve bien.
+- [02:14:52] Dios te escuche.
+- [02:14:56] Ya, de compras en el de la Francia, ¿cierto?
+- [02:15:01] Sí, estábamos, habíamos terminado de ver lo que eran las notas de cobro, si no me equivoco, que...
+- [02:15:05] Ah, sí, por eso llegamos a las aprobaciones, porque las notas de cobro...
+- [02:15:08] Sí.
+- [02:15:09] Y, ah, verdad, estábamos generando una nueva orden de compra.
+- [02:15:12] Una nueva orden de compra.
+- [02:15:14] Sí, sí.
+- [02:15:15] Y aquí me salta la duda porque teníamos los tres aprobadores.
+- [02:15:19] Sí, sí. Mira, en ese caso... Ah, y estábamos probando las recepciones. Mira, ya, y recién llega la vuelta completa. Terminemos de generar esta nueva orden de compra para que validemos de que llegue la recepción.
+- [02:15:32] Dame un segundo, Diego. Quiero duplicar pantalla para verlo bien por el computador.
+- [02:15:36] No hay problema, dale nomás.
+- [02:15:39] Ya, ahí sí.
+- [02:15:41] Entonces, acá estamos nosotros. Ya, acá está la frente.
+- [02:15:45] Y entonces, ¿quiere girar una nueva orden de compra?
+- [02:15:48] Sí, eso sí, no estoy viendo.
+- [02:15:51] ¿No? ¿Qué hice mal?
+- [02:15:56] Parece que tienes que dejar de compartir y compartir de nuevo.
+- [02:15:59] Ahí está. Ahí sí.
+- [02:16:02] Ahora sí.
+- [02:16:06] Ya.
+- [02:16:10] Entonces me voy a orden de compra y pongo nuevo.
+- [02:16:13] ALM, giro, listo, en peso, afecta, sí, tipo de orden de servicio.
+- [02:16:23] Ah, pero es verdad que eliminamos a la Fran, quizás no te vaya a dejar. Fran, ya no existes.
+- [02:16:28] ¿Por qué?
+- [02:16:29] Será.
+- [02:16:32] Fran, te acabamos de anunciar tu...
+- [02:16:34] No te queríamos decir, pero...
+- [02:16:37] Es un problema que te enteres de esta forma.
+- [02:16:40] Vas a hablar con recursos humanos.
+- [02:16:41] ¿Hay un PDF con el nombre finiquito que te llegó?
+- [02:16:49] No tengo internet, no tengo internet.
+- [02:16:52] Déjame incluir a la Fran, un poquitito.
+- [02:17:02] Vamos a agregarla acá donde ya estás.
+- [02:17:05] María Jesús, perfecto.
+- [02:17:37] Ahora debería llegar la aprobación a ti, María.
+- [02:17:40] Y aquí no me llegó la notificación.
+- [02:18:16] Al generar la orden de compra, ¿cierto?
+- [02:18:18] Sí.
+- [02:18:28] ¿Y te aparece en compras, aprobaciones?
+- [02:18:34] No.
+- [02:18:36] ¿Y si le pones todos?
+- [02:18:38] Sí.
+- [02:18:46] ¿Por qué no aparecen al tiro todos?
+- [02:18:49] ¿En qué periodo está la cuenta de la Fran?
+- [02:18:53] En septiembre.
+- [02:18:55] ¿Sí?
+- [02:18:56] Estamos los dos en septiembre.
+- [02:18:57] ¿Le cambiaste la fecha a la orden de compra al generarla?
+- [02:19:03] Sí, la hice en septiembre.
+- [02:19:06] Por ejemplo, acá la Fran no puede verla, es que se tiene que arretar todo.
+- [02:19:10] Sí.
+- [02:19:12] Pendiente de orden de compra, fecha de emisión en noviembre, pero debería tener fecha septiembre.
+- [02:19:20] Mira, descartemos y generemos una nueva orden de compra fijándonos de que le demos a septiembre.
+- [02:19:41] ¿18 de noviembre?
+- [02:19:42] ¿Parece que sí?
+- [02:20:18] generar. Viene aquí ya después de tanto rato haciendo estos test, yo igual quedo igual de loco, como que me confunden los pasos de hace tres pruebas atrás con los de ahora y tengo que hacer otra cosa.
+- [02:20:37] Ah, no, acá le cambié la fecha. En la fecha de referencia. Sí. Yo creo que igual debería mostrarte, por ejemplo, al momento de enviar a aprobación, un mensaje de que está enviando algo que está fuera del periodo que tienes seleccionado.
+- [02:20:58] Eso yo creo que deberíamos implementar para que no ocurra lo que nos acaba de ocurrir.
+- [02:21:35] Que no me había dado cuenta que la habías dado a guardar a borrador, pensé que no la habías guardado, por eso fue mi no.
+- [02:21:43] No, sí, que quería ver si se podía enviar después.
+- [02:21:48] Ya, mira, aquí no me dejó, no me la envió.
+- [02:21:50] Sí, algo pasa con la notificación, pero parece que quedó ahí, ¿cierto? Sí.
+- [02:21:54] Y ahí está la anterior.
+- [02:21:56] Sí, están las dos.
+- [02:21:57] Entonces acá está la de noviembre, o sea, es que te la voy a rechazar.
+- [02:22:00] Aquí eso sí tengo una duda, porque primero debería, no, debería primero aprobarse y después marcar la recepción.
+- [02:22:10] Sí, primero se aprueba y ahí nos pasa el módulo de recepción.
+- [02:22:15] Ah, ya, entonces está bien, no he dicho nada.
+- [02:22:16] Sí, ahora tengo una duda, porque por ejemplo yo ahora la voy a visualizar.
+- [02:22:22] Interesaría, prima cantidad 1, precio, perfecto, distribución de centro de costo.
+- [02:22:27] ¿Aquí me podría aparecer centro de costo y elemento de costo?
+- [02:22:30] Sí, sí. Lo voy a agregar. Este es en el detalle de la aprobación, ¿cierto? Sí. Y este es como mi resumen para yo ver si la aprobo o la rechazo. Yo regresaría la factura o si hay alguna cotización. Y tendría que visualizarse, no era el centro de costo, era el área de negocio, ¿cierto? Elemento de costo. Elemento de costo, perdón. Sí. Tiene que aparecer la cuenta, el centro de costo y el elemento de costo.
+- [02:23:03] Perfecto. Tome nota para agregarle ese detalle.
+- [02:23:41] Montería prima, flete insumo, flete administración y finanzas, flete... lo que sea.
+- [02:23:48] Entonces, yo en el detalle de artículos puedo ver como toda la imputación.
+- [02:23:56] Pero si hoy me voy al balance, solamente voy a ver la cuenta fletes, como un saco de lo que yo parametrice en los artículos.
+- [02:24:07] Entonces, ¿qué pasa? El artículo sería como una subcuenta.
+- [02:24:11] Ok. Tendríamos que entonces tener como la doble cuenta, por así decirlo.
+- [02:24:24] Claro. Tendríamos que tener como algo que se llame subcuenta, y que la subcuenta reemplace actualmente los artículos.
+- [02:24:30] Porque los artículos es para que nosotros tengamos mayor detalle de la imputación, pero no podemos poner todo el detalle dentro del balance.
+- [02:24:38] No podemos crear 20 cuentas para que sean fletes. ¿Me cacháis?
+- [02:24:45] Claro.
+- [02:24:47] Ahí, en ese caso, al generar la orden de compra, ¿cómo se debería visualizar? Es por el detalle del ítem que se debería parametrizar, ¿verdad?
+- [02:24:55] Sí, mira, actualmente, cuando nosotros hacemos la orden de compra, se va al artículo. Y el artículo está linkeado a una cuenta contable. Automático.
+- [02:25:12] Entonces, acá lo que tendríamos que hacer es, por ejemplo, si seleccionamos la cuenta, que nos abra el tiro el módulo de subcuenta de todo lo que está linkeado a esa cuenta.
+- [02:25:19] Perfecto. Al momento entonces de generar la orden de compra, debería seleccionarse esa parametrización, ¿verdad?
+- [02:25:31] Sí, o sea, ideal que, por ejemplo, cuando yo genere la orden de compra, yo igual seleccione la cuenta y que ahí me diga como a qué subcuenta está parametrizado.
+- [02:25:41] Por ejemplo, si pongo la cuenta flete, que es la que va a ir en el balance, que me muestre el detalle de qué yo voy a meter en esa flete.
+- [02:25:48] Y, por ejemplo, ¿es solamente la cuenta fleta que tiene...?
+- [02:25:53] No, prácticamente todas las cuentas tienen subcuentas.
+- [02:25:57] Entonces, en el plan de cuentas nos faltaría parametrizar las subcuentas, ¿verdad?
+- [02:26:01] Sí. O sea, ideal si se puede parametrizar del mismo plan de cuentas, porque actualmente nosotros no tenemos un detalle que podamos bajar de qué artículo están asociadas las cuentas.
+- [02:26:13] Eso mismo te iba a preguntar si lo tenías.
+- [02:26:14] No. De hecho, es algo que vamos a tener que trabajar.
+- [02:26:18] Ya, ah, perfecto. Mira, en ese caso voy a llegar con una propuesta para ver si es que se ajusta a lo que necesitan y si es que se nos escapa alguno de los detalles y lo podríamos ir revisando en esta nueva parametrización de subcuenta.
+- [02:26:31] Claro, porque igual entiendo que puede ser un poco complejo porque la cuenta es la que va a todo lo que es informe. Me refiero a informe como tributario, así como el balance, el estado de resultados, el estado de situación financiera. Pero la subcuenta es la que nos permite hacer gestión.
+- [02:26:49] Y esa, entonces, por ejemplo, es generar la orden de compra, yo selecciono la cuenta, bueno, esta cuenta va a desplegarme las subcuentas que tienen asociado, eso también tendría que ser por cada una de las líneas de detalle, ¿cierto?
+- [02:27:07] Sí.
+- [02:27:08] Ya. También sucede en todo lo que vendría a ser generación de orden de compra, ¿cierto? Generación de orden de compra es normal, ¿y la generación de orden de compra de insumos también?
+- [02:27:18] O sea, la de insumo es más rígida. La de insumo y contratista va a una pura cuenta contable.
+- [02:27:26] Y ahí, por ejemplo, en contratista, lo que entre comillas sería la subcuenta, o en este caso el artículo, sería la actividad y labor.
+- [02:27:35] Ah, claro, claro.
+- [02:27:37] Exacto, entonces acá, en reemplazo de eso, tendríamos la subcuenta.
+- [02:27:42] De estas subcuentas, aparte de nombre y quizás como código, descripción, ¿qué otros parámetros son los que necesitan?
+- [02:27:53] No.
+- [02:27:57] Porque me imagino como código, nombre y descripción.
+- [02:28:03] ¿La subcuenta?
+- [02:28:05] Sí, la subcuenta.
+- [02:28:07] Código, nombre y descripción.
+- [02:28:10] Y quizás activa o inactiva, para poder deshabilitarla.
+- [02:28:14] Que sería como la misma parametrización que ya tiene en los planes de cuentas generales que lo aplicaría a este subcuenta nomás.
+- [02:28:22] Claro, quizás la descripción estaría además porque al final con el nombre ya como que anotamos por enterado aquí.
+- [02:28:28] Ya, ya, como te digo voy a darle un par de vueltas para que quede la parametrización de cuentas para poder agregar la subcuenta.
+- [02:28:36] Ya.
+- [02:28:36] En ese caso también, no sé si recuerdas que habíamos visto que en el plan de cuentas, las cuentas tenían como la posibilidad de configurar varios permisos, que era como una lista de cheque hacia el lado que aparecían.
+- [02:28:48] Sí.
+- [02:28:49] ¿De las subcuentas heredan esa información solamente? ¿No se tiene que configurar por subcuenta esa lista de cheque?
+- [02:28:56] No, la heredan, porque al final si una cuenta te pide, por ejemplo, centro de costo y elemento de costo, la subcuenta igual. De hecho, la subcuenta es la que nosotros vamos a alimentar con información.
+- [02:29:05] Ya.
+- [02:29:05] La cuenta solamente va a agrupar la subcuenta.
+- [02:29:09] Perfecto. Entonces, cada una de las cuentas podría tener muchas subcuentas.
+- [02:29:37] Estas subcuentas son a un plan de cuentas, ¿verdad? O sea, un plan de cuentas puede tener muchas subcuentas y estas subcuentas pueden tener solamente una cuenta del plan de cuentas, ¿verdad?
+- [02:29:48] Sí.
+- [02:29:49] ¿No se comparten entre las cuentas los subplanes?
+- [02:29:51] No.
+- [02:29:56] Y estas van a aparecer en las líneas de detalle una vez ya seleccionada la cuenta.
+- [02:30:00] ¿Puedo tener dos subcuentas de las órdenes de compra?
+- [02:30:02] Sí, en el detalle de la orden de compra va a aparecer la cuenta, subcuenta, elemento de costo y centro de costo si lo requiere.
+- [02:30:10] ¿Una línea de detalle puede estar en dos subcuentas de una cuenta o se selecciona solamente una?
+- [02:30:18] Puedo tener dos subcuentas.
+- [02:30:20] ¿Por cada una de las líneas?
+- [02:30:22] Sí, por ejemplo, puede ser que una factura venga con, un ejemplo, flete y con, no sé, un ejemplo, asesoría.
+- [02:30:36] Entonces, la cuenta del artículo, la subcuenta sería flete de materia prima quizás, y por el lado de la asesoría sería capacitaciones.
+- [02:30:44] Ah, entonces en ese caso, por línea, yo creo que lo más fácil sería como que primero te pregunte la cuenta, y después aparezca un botón que sea agregar subcuentas, y ahí tú puedes ir agregando de esa cuenta las subcuentas que necesite esa línea de detalle.
+- [02:31:01] Sí, y de hecho quedaría mejor así porque actualmente tenemos una limitancia en el sistema, que nosotros nos podemos poner dos elementos de costo para la misma cuenta.
+- [02:31:11] Ya. No te deja poner dos diferentes. No, me borra la anterior. Ya. De casualidad, ¿es necesario, por ejemplo, en las órdenes de compra, como en el detalle de las órdenes de compra, agregar el filtro para poder filtrar la redundancia por sus cuentas?
+- [02:31:43] Ya, ahora sí, Carla.
+- [02:33:48] Al artículo que a la cuenta. De hecho, como no tenemos el informe de cómo está parametrizado, a veces, no sé, pues revisamos el balance y tenemos que darnos como muchas vueltas para ver qué está imputado en esa cuenta.
+- [02:34:03] Vale, con no tener como ese acceso directo a las subcuentas, me imagino.
+- [02:34:07] Exacto.
+- [02:34:08] Perfecto.
+- [02:34:11] Miren, en este caso, yo creo que con el tema de la subcuenta ya nos llevamos un buen resto para poder realizar ajustes en el sistema.
+- [02:34:20] No sé si les parece que dejemos la revo hasta acá y las liberemos porque así llegamos a la próxima revo que eso también iba a preguntar, no sé si podría ser este viernes.
+- [02:34:32] ¿Por qué? Porque nos queda pendiente revisar activos fijos.
+- [02:34:36] ¿Sí?
+- [02:34:38] Cosa de que no veamos los ajustes que quedaron pendientes del día de hoy, sino que nos aboquemos a ver los módulos que no alcanzamos a ver y ir viendo el feedback que tenemos, porque si mal no me equivoco, nos faltó activo fijo e insumos. Insumos como tal también nos faltó.
+- [02:35:03] Sí, ya no importa, el viernes.
+- [02:35:06] Perfecto. ¿Qué disponibilidad tienen el viernes?
+- [02:35:10] Mira, el viernes... La frase no puede. Me acabas de pedir permiso.
+- [02:35:23] ¿Me acabas de recordar?
+- [02:35:26] No, pero, mira, el viernes yo creo que por...
+- [02:35:30] Yo en la tardecita estoy un poco complejo.
+- [02:35:36] ¿Y en la mañana entonces?
+- [02:35:37] Sí, lo que pasa es que el viernes no tengo nada, pero generalmente acá se juntan las reuniones de contingencia.
+- [02:35:49] Me imagino.
+- [02:35:51] Me imagino.
+- [02:35:53] Ya, pero déjamelo en horario M, porque así cualquier cosa yo tengo la tarde para poder mandarte información o si hay que seguir revisando.
+- [02:36:02] Perfecto. Cosa de que igual la podemos hacer cortita y revisamos estos módulos que nos faltaron y así para la próxima semana nos dedicamos a llegar con estos ajustes de esta semana de lo que no hemos visto.
+- [02:36:14] Ya, perfecto.
+- [02:36:15] Y si también nos podrías mandar ese documento que tenías con los detalles que habías visto para también considerarlo en estos ajustes que vamos a realizar en estos días.
+- [02:36:23] Ya. Igual voy a seguir viendo detalles porque llegué a, como la Fran no podía crear la orden de compra, llegué hasta ahí nomás. Me encuentro lista.
+- [02:36:30] Ah, bueno, ahora, bueno, igual de todas formas, Mari, si por ejemplo llegas a encontrar como un error así que no te permita avanzar en las pruebas, igual me lo puedes mandar por WhatsApp y ahí yo puedo ver si es que lo podemos ajustar rapidito para que continúen.
+- [02:36:44] Ya, perfecto.
+- [02:36:45] Ya, y, eh, conversemos bien durante la tarde de hoy día, a qué horas vemos bien la reunión del viernes para también validarlo con Sergio.
+- [02:36:54] Ya, igual yo creo que el año sería de día dos o algo así, ¿o no?
+- [02:36:57] Sí, yo creo que sería ideal.
+- [02:36:59] Ya.
+- [02:37:00] Ya pues, muchas gracias por su tiempo.
+- [02:37:03] Gracias a ti.
+- [02:37:04] Que estén bien, buena tarde.
+- [02:37:06] Adiós.

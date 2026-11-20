@@ -55,6 +55,11 @@ docs/qa/resultados/*
 !docs/qa/resultados/2026-11-18-ola1-rbac-organigrama-e1e7.md
 !docs/qa/resultados/2026-11-18-olas2-5-flujos-apis.md
 !docs/qa/resultados/2026-11-18-inventario-permisos.md
+!docs/qa/resultados/2026-11-18-fase1-erp-dte-existentes.md
+!docs/qa/resultados/2026-11-18-fase2-dte-internacional.md
+!docs/qa/resultados/2026-11-18-qa-reviewer-2fases.md
+!docs/qa/resultados/2026-11-18-operadores-front-gaps.md
+!docs/qa/resultados/2026-11-18-validacion-prod-afran-13-11.md
 
 # Dumps QA con tokens (nunca versionar)
 docs/qa/resultados/*-raw.md

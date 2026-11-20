@@ -1,0 +1,231 @@
+{
+  "h": {
+    "api": {
+      "status": "ok",
+      "service": "erp_back",
+      "version": "0.0.1",
+      "apiPrefix": "/api/v1",
+      "db": "ok",
+      "timestamp": "2026-11-18T18:02:52.358Z"
+    },
+    "front": {
+      "status": 200
+    }
+  },
+  "findings": {
+    "p01": {
+      "franModal1": false,
+      "mariModal1": false,
+      "mariModal2": false,
+      "franFlags1": {
+        "prompted": null,
+        "demo": "false",
+        "hasSession": true
+      },
+      "mariFlags1": {
+        "prompted": null,
+        "demo": "false",
+        "hasSession": true
+      },
+      "mariFlagsAfter": {
+        "prompted": "1",
+        "demo": "false",
+        "hasSession": true
+      },
+      "mariFlags2": {
+        "prompted": "1",
+        "demo": "false",
+        "hasSession": true
+      }
+    },
+    "p02": {
+      "veParam": false,
+      "franHrefs": [
+        "/",
+        "/contratistas",
+        "/contratistas/ingreso-diario",
+        "/contratistas/proformas",
+        "/contratistas/aprobaciones",
+        "/contratistas/auditoria",
+        "/contratistas/traspaso",
+        "/mis-solicitudes"
+      ]
+    },
+    "p03": {
+      "bloqueoTemp": false,
+      "combo2026": true,
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nTraspaso contable y cierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nP\nPaula Mendez\nContratistas\nContratistas\nIngreso diario de labores\n\nRegistro agrícola de jornadas y tratos. La aprobación queda en la proforma, no en cada ingreso.\n\nTOTALES\ndel listado\nPENDIENTES DE PROFORMA\n0\n$0\nMONTO 2026-11\n$0\n0 registro(s) · 0 h jornada\nHORAS JORNADA 2026-11\n0\nSuma de cantidad en ingresos JORNADA del mes\nEN PROFORMA / FACTURADO\n0\n$0\nOVERRIDES DE TARIFA"
+    },
+    "p04": {
+      "vals1": [
+        {
+          "n": "Buscar…",
+          "v": ""
+        },
+        {
+          "n": "INPUT",
+          "v": "on"
+        }
+      ],
+      "vals2": [
+        {
+          "n": "Buscar…",
+          "v": ""
+        },
+        {
+          "n": "INPUT",
+          "v": "on"
+        }
+      ]
+    },
+    "p05": {
+      "url": "http://localhost:5174/contratistas/aprobaciones",
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nTraspaso contable y cierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nP\nPaula Mendez\nContratistas\nContratistas\nAprobaciones de contratistas\n\nBandeja de jefatura: Proforma, Labor y Reversa (1º VºBº). El clic abre el detalle. El 2º VºBº Contabilid"
+    },
+    "p06": {
+      "diceReversa": false,
+      "diceModificada": false,
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nTraspaso contable y cierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nP\nPaula Mendez\nContratistas\nContratistas › Auditoría\nAuditoría\n\nTrazabilidad de acciones sensibles del módulo (últimos 200 eventos).\n\nTOTALES\n0 eventos\nEVENTOS\n\n0\n\nEn el resul"
+    },
+    "p070809": {
+      "tProf": "ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nTraspaso contable y cierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nP\nPaula Mendez\nContratistas\nContratistas\nProformas y Registro de Compras\n\nF",
+      "irCount": 0,
+      "todosChecked": null
+    },
+    "p10": {
+      "pideReaperturaModulo": false,
+      "haySolicitudProforma": true,
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nTraspaso contable y cierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nP\nPaula Mendez\nContratistas\nContratistas\nTraspaso contable y cierre de mes\nDescargar Excel completo\nCentralizar Contratistas\n\nIndica el mes que se cierra. Reconoce mano de obra contratista contra facturas por recibir contratista.\n\nRESUMEN TRASPASO Y CIERRE · 2026-11\nEntran 0 · $0\nENTRAN AL ASIENTO\n$0\n0 aprobada(s) del periodo (con o sin factura)\nPENDIENTES DE ASOCIACIÓN\n$0"
+    },
+    "p10b": {
+      "url": "http://localhost:5174/insumos/cierre",
+      "hrefs": [
+        "/",
+        "/mis-solicitudes"
+      ],
+      "snippet": "ALMAHUE ERP\nPanel operativo\nInsumos / Bodega\nMaestro artículos\nBodegas\nPackings\nStock por bodega / producto\nMovimientos / NC\nDevoluciones a proveedor\nÓrdenes de aplicación\nConsumo por packing\nConsumo manual\nRecetas de embalaje\nCierre de bodega\nÓrdenes de insumos\nAprobaciones\nRecepciones\nLibro de guías\nH\n\nHugo Saez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nH\nHugo Saez\nBodega / insumos\nInsumos / Bodega › Cierre de bodega\nCierre de bodega\nCerrar mes\n\nCentraliza el consumo del mes"
+    },
+    "p16": {
+      "exportacionPaso1": false,
+      "comexPaso1": false,
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nVentas\nÓrdenes de venta\nImportar COMEX\nEmitir DTE\nLibro de ventas\nClientes\nREPORTERÍA\nLibro de ventas SII\nVentas por cliente y producto\nInsumos / Bodega\nV\n\nValentina Diaz\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nV\nValentina Diaz\nVentas\nVentas\nNueva orden de venta\n\nProducto con stock por bodega. La cuenta contable se asigna en Libro de ventas después de f"
+    },
+    "p27": {
+      "comexPaso3": true,
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nVentas\nÓrdenes de venta\nImportar COMEX\nEmitir DTE\nLibro de ventas\nClientes\nREPORTERÍA\nLibro de ventas SII\nVentas por cliente y producto\nInsumos / Bodega\nV\n\nValentina Diaz\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / N"
+    },
+    "p12": {
+      "avisoCierre": true,
+      "gris": {
+        "pointer": "auto",
+        "opacity": "1"
+      },
+      "tOc": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nCompras\nInsumos / Bodega\nE\n\nElena Rojas\n\nALMAHUE EXPORT SPA\n\nMis solicitudes",
+      "tesoreria": "ALMAHUE ERP\nPanel operativo\nVentas\nCompras\nContabilidad\nTesorería\nCartolas\nConciliación\nFlujo de caja\nPagos\nCompromisos de anticipo\nNómina semanal\nEstado de cuenta\nI\n\nIrene Soto\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nI\nIrene Soto\nTesoreria\nTesorería\nCartolas bancarias\nImportar ",
+      "ovAviso": false
+    },
+    "p14": {
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nContratistas\nVentas\nCompras\nN\n\nNatalia Bravo\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11"
+    },
+    "p15": {
+      "expHint": [
+        "id",
+        "nombre",
+        "email",
+        "rol",
+        "rolId",
+        "roles",
+        "empresa",
+        "empresaId",
+        "empresaIds",
+        "permisos",
+        "adminConceptoModulos",
+        "bandejaModulos",
+        "tieneClaveReversa",
+        "aprobarConPin",
+        "tienePinAprobacion",
+        "token",
+        "refreshToken"
+      ],
+      "prompted": "1"
+    },
+    "p17": {
+      "beneficiario": true,
+      "proveedor": false,
+      "observacion": true,
+      "glosa": false,
+      "cantidad": true,
+      "descripcion": true,
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nCompras\nÓrdenes de compra\nAprobaciones\nRecepciones\nLibro de compras\nNotas de cobro\nREPORTERÍA\nOC pendientes de recepción\nOC por depto y usuario\nInsumos / Bodega\nE\n\nElena Rojas\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nE\nElena Rojas\nCompras\nNotas de Cobro\nRefrescar\nNota de gasto directo\nNota de embarcador\n\nGestión de notas de cobro emitidas por terceros: c"
+    },
+    "p18": {
+      "monedaLinea": 0,
+      "tc": false
+    },
+    "p19": {
+      "nContab": 0,
+      "bandejaNota": false
+    },
+    "p28": {
+      "nContab": 0
+    },
+    "p20": {
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nCompras\nÓrdenes de compra\nAprobaciones\nRecepciones\nLibro de compras\nNotas de cobro\nREPORTERÍA\nOC pendientes de recepción\nOC por depto y usuario\nInsumos / Bodega\nE\n\nElena Rojas\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nE\nElena Rojas\nCompras\nNotas de Cobro\nRe",
+      "lineaFija": false
+    },
+    "p21": {
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nContratistas\nVentas\nCompras\nÓrdenes de compra\nAprobaciones\nRecepciones\nLibro de compras\nNotas de cobro\nREPORTERÍA\nOC pendientes de recepción\nOC por depto y usuario\nN\n\nNatalia B",
+      "todosOc": 1
+    },
+    "p23": {
+      "cuenta": false,
+      "cc": false,
+      "elem": false,
+      "cantidad": false
+    },
+    "p22": {
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nCompras\nInsumos / Bodega\nE\n\nElena Rojas\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nE\nElena Rojas\nCompras\nCompras\nNueva orden de compra\n\nEl documento de inicio"
+    },
+    "p24": {
+      "subcuenta": false,
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nContratistas\nVentas\nCompras\nN\n\nNatalia Bravo\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nN\nNatalia Bravo\nGerencia (aprobador final operativo)\nParametrización\nP"
+    },
+    "p11": {
+      "pideReaperturaModulo": false,
+      "haySolicitudProforma": true
+    }
+  },
+  "notes": [
+    "[env] {\"api\":{\"status\":\"ok\",\"service\":\"erp_back\",\"version\":\"0.0.1\",\"apiPrefix\":\"/api/v1\",\"db\":\"ok\",\"timestamp\":\"2026-11-18T18:02:52.358Z\"},\"front\":{\"status\":200}}",
+    "[P-01] Paula/Fran analog login1 modal=false flags={\"prompted\":null,\"demo\":\"false\",\"hasSession\":true}",
+    "[P-01] Natalia/Mari analog login1 modal=false flags={\"prompted\":null,\"demo\":\"false\",\"hasSession\":true}",
+    "[P-01] Mari pulso mas-tarde",
+    "[P-01] Mari flags post modal {\"prompted\":\"1\",\"demo\":\"false\",\"hasSession\":true}",
+    "[P-01] Mari login2 (sin limpiar storage) modal=false flags={\"prompted\":\"1\",\"demo\":\"false\",\"hasSession\":true}",
+    "[P-02] hrefs Paula: /, /contratistas, /contratistas/ingreso-diario, /contratistas/proformas, /contratistas/aprobaciones, /contratistas/auditoria, /contratistas/traspaso, /mis-solicitudes",
+    "[P-03] bloqueoTemp=false texto2026suelto=true url=http://localhost:5174/contratistas/ingreso-diario",
+    "[P-04] alta1=[{\"n\":\"Buscar…\",\"v\":\"\"},{\"n\":\"INPUT\",\"v\":\"on\"}] alta2=[{\"n\":\"Buscar…\",\"v\":\"\"},{\"n\":\"INPUT\",\"v\":\"on\"}]",
+    "[P-05] aprobaciones url=http://localhost:5174/contratistas/aprobaciones ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nTraspaso contable y cierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNovi",
+    "[P-06] reversa=false modificada=false",
+    "[P-07] proformas http://localhost:5174/contratistas/proformas ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nTraspaso contable y cierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes",
+    "[P-08] Ir al documento count=0 todosAria=null",
+    "[P-09] reloj/trazab visible=false",
+    "[P-10] traspaso ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nTraspaso contable y cierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nP\nPaula Mendez\nContratistas\nContratistas\nTraspaso contable y cierre de mes\n",
+    "[P-10] Hugo hrefs /, /mis-solicitudes",
+    "[P-10] cierre bodega url=http://localhost:5174/insumos/cierre ALMAHUE ERP\nPanel operativo\nInsumos / Bodega\nMaestro artículos\nBodegas\nPackings\nStock por bodega / producto\nMovimientos / NC\nDevoluciones a proveedor\nÓrdenes de aplicación\nConsumo por packing\nConsumo manual\nRecetas de embalaje\nCierre de bodega\nÓrdenes de insumos\nAprobaciones\nRecepciones\nLibro de guías\nH\n\nHugo Saez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE",
+    "[P-12] OC nueva avisoCierre=true gris={\"pointer\":\"auto\",\"opacity\":\"1\"}",
+    "[P-16] OV nueva ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nContratista\nActivo fijo\nVentas\nÓrdenes de venta\nImportar COMEX\nEmitir DTE\nLibro de ventas\nClientes\nREPORTERÍA\nLibro de ventas SII\nVentas por cliente y producto\nInsumos / Bodega\nV\n\nValentina Diaz\n\nALMA",
+    "[P-27] OV avanzado comex=true url=http://localhost:5174/comercial/ordenes-venta/nueva emitir=true",
+    "[P-12] tesoreria url=http://localhost:5174/tesoreria/cartolas ALMAHUE ERP\nPanel operativo\nVentas\nCompras\nContabilidad\nTesorería\nCartolas\nConciliación\nFlujo de caja\nPagos\nCompromisos de anticipo\nNómina semanal\nEstado de cuenta\nI\n\nIrene Soto\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REA",
+    "[P-14] campana reapertura=false",
+    "[P-15] session keys/hint {\"expHint\":[\"id\",\"nombre\",\"email\",\"rol\",\"rolId\",\"roles\",\"empresa\",\"empresaId\",\"empresaIds\",\"permisos\",\"adminConceptoModulos\",\"bandejaModulos\",\"tieneClaveReversa\",\"aprobarConPin\",\"tienePinAprobacion\",\"token\",\"refreshToken\"],\"prompted\":\"1\"} (no se espera 20 min)",
+    "[P-17] labels Beneficiario=true Proveedor=true Observacion=true Glosa=false Cantidad=true",
+    "[P-18] selects en tabla (moneda linea?) count=0 TC=false",
+    "[P-19] botones Contabilizar=0 bandejaTexto=false",
+    "[P-20] imputacion fija=false",
+    "[P-21] bandeja OC http://localhost:5174/compras/aprobaciones Todos controls=1 ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\n!\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\n!\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\n",
+    "[P-23] cuenta=false cc=false elem=false qty=false",
+    "[P-22] aviso bajo fecha=false",
+    "[P-24] subcuenta=false agregar subcuentas=false url=http://localhost:5174/catalogos/plan-cuentas"
+  ]
+}

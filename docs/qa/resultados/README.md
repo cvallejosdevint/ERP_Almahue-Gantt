@@ -20,7 +20,7 @@ Los **informes de corrida** (`YYYY-MM-DD-*.md`, `*.json`) viven **solo en disco 
 - [`../PLAN-PRUEBAS-APROBACIONES.md`](../planes/PLAN-PRUEBAS-APROBACIONES.md)
 - [`../PLAN-PRUEBAS-E2E-MANUAL-SIN-SEED.md`](../planes/PLAN-PRUEBAS-E2E-MANUAL-SIN-SEED.md)
 
-Campana 18/11 (versionada, sin JWT): usuarios organigrama, ola 1 RBAC/E1-E7, olas 2-5, inventario permisos.
+Campana 18/11 (versionada, sin JWT): usuarios organigrama, ola 1 RBAC/E1-E7, olas 2-5, inventario permisos, fases ERP+DTE GoSocket.
 
 ## Nuevas corridas
 

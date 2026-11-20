@@ -111,6 +111,8 @@ Si el documento tiene **items** y/o **adjuntos**, la ficha de detalle y la de ed
 
 ## Tipografia de listas (DataTable)
 
+Encabezado con scroll: `thead` usa `erp-thead-sticky` (el sticky va en `th`, fondo opaco). No `sticky` en el `thead`: las filas se ven encima del titulo.
+
 Una sola tipografia de cuerpo en tablas:
 
 - Encabezados: `text-xs font-medium uppercase tracking-wide` muted.
