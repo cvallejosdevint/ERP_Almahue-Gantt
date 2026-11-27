@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "p10User": "bmolina@almservices.cl",
+    "p10Empresa": "ALM SERVICES",
+    "p10BodegaCod": "BOD-NEG-INF",
+    "p10BodegaId": "cmwyhnnjt0000l4tymgzmaqmf",
+    "p10InsumoCod": "QA-P10-INS",
+    "p24User": "qa-p24-sin-grupo@almahuexport.cl",
+    "p24Empresa": "ALMAHUE EXPORT"
+  },
+  "periodo": "2026-10",
+  "P10_movimiento_guardado": true,
+  "P10_saldo_negativo_ui": false,
+  "P10_PASS": false,
+  "P24_aviso_sin_grupo_ui": true,
+  "P24_borrador_habilitado": false,
+  "P24_enviar_deshabilitado": true,
+  "P24_enviar_sin_grupo": true,
+  "P24_PASS": true,
+  "P24_borrador_parcial": false
+}

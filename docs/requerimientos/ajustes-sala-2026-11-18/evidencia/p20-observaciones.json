@@ -1,0 +1,61 @@
+{
+  "fecha": "2026-11-25",
+  "empresa": "EMP-EXPORT",
+  "periodo": "2026-11",
+  "sinReabrirMes": true,
+  "health": {
+    "api": {
+      "status": "ok",
+      "service": "erp_back",
+      "version": "0.0.1",
+      "apiPrefix": "/api/v1",
+      "db": "ok",
+      "timestamp": "2026-11-25T13:14:38.938Z"
+    },
+    "front": {
+      "status": 200
+    }
+  },
+  "results": {
+    "P-20-03": {
+      "verdict": "PASS",
+      "user": "(lectura codigo)",
+      "evidence": "reabrirCierre sin notificaciones.upsert: false"
+    },
+    "P-20-04": {
+      "verdict": "PASS",
+      "user": "(lectura codigo)",
+      "evidence": "traspasoCierre menciones notificaciones=2; sin copy cierre contable"
+    },
+    "P-20-01": {
+      "verdict": "FAIL",
+      "user": "cvidal@almahuexport.cl",
+      "evidence": "Panel notif CU-14 copy=false; API tipos CU-14=false; periodo=2026-11; sin reabrir en corrida; snippet=ALMAHUE ERP Panel operativo Administración Organigrama & Aprobaciones Parametrización ! Monedas Unidades de medida Familias y subfamilias Temporadas Bancos Centros de costo Element"
+    },
+    "P-20-02": {
+      "verdict": "PASS",
+      "user": "cvidal@almahuexport.cl + blagos@almahuexport.cl",
+      "evidence": "Control: tipos Clara API=[\"NCB_PENDIENTE\",\"NCB_PENDIENTE\",\"NCB_PENDIENTE\",\"total\"]; Bruno campana=ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nB\n\nBruno Lagos\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMO; Bruno tipos=REAPERTURA_MODULO_PENDIENTE: Solicitud reapertura Contratistas · 2026-08 | REAPERTURA_MODULO_PENDIENTE: Solicitud reapertura Contratistas · 2026-10 | INFO: Solicitud enviada · 2026-08 | PROFORMA_PENDIENTE: Proforma PF-00006 pendiente | PROFORMA_PENDIENTE: Proforma PF-00005 pendiente | PROFORMA_PENDIENTE: Proforma PF-00004 pendiente; CU-11 no cuenta CU-14 (confunde=true)"
+    },
+    "P-20-05": {
+      "verdict": "FAIL",
+      "user": "blagos@almahuexport.cl (API)",
+      "evidence": "GET traspaso-cierre/2026-11 HTTP 200; cerrado=n/a; modificacionesPostCierre len=0 (camino #16 SolicitudReversaEdicion, no pase CU-14)"
+    },
+    "P-20-06": {
+      "verdict": "FAIL",
+      "user": "blagos@almahuexport.cl",
+      "evidence": "url=http://localhost:5174/contratistas/traspaso; main->auditoria links=0; icono CU-14 cierre=0; cabecera iconos~4; periodo UI 2026-11"
+    }
+  },
+  "notes": [
+    "[env] {\"api\":{\"status\":\"ok\",\"service\":\"erp_back\",\"version\":\"0.0.1\",\"apiPrefix\":\"/api/v1\",\"db\":\"ok\",\"timestamp\":\"2026-11-25T13:14:38.938Z\"},\"front\":{\"status\":200}}",
+    "[P-20-03] {\"verdict\":\"PASS\",\"user\":\"(lectura codigo)\",\"evidence\":\"reabrirCierre sin notificaciones.upsert: false\"}",
+    "[P-20-04] {\"verdict\":\"PASS\",\"user\":\"(lectura codigo)\",\"evidence\":\"traspasoCierre menciones notificaciones=2; sin copy cierre contable\"}",
+    "[P-20-01] {\"verdict\":\"FAIL\",\"user\":\"cvidal@almahuexport.cl\",\"evidence\":\"Panel notif CU-14 copy=false; API tipos CU-14=false; periodo=2026-11; sin reabrir en corrida; snippet=ALMAHUE ERP Panel operativo Administración Organigrama & Aprobaciones Parametrización ! Monedas Unidades de medida Familias y subfamilias Temporadas Bancos Centros de costo Element\"}",
+    "[P-20-02] {\"verdict\":\"PASS\",\"user\":\"cvidal@almahuexport.cl + blagos@almahuexport.cl\",\"evidence\":\"Control: tipos Clara API=[\\\"NCB_PENDIENTE\\\",\\\"NCB_PENDIENTE\\\",\\\"NCB_PENDIENTE\\\",\\\"total\\\"]; Bruno campana=ALMAHUE ERP\\nPanel operativo\\nParametrización\\nContratista\\nContratistas\\nB\\n\\nBruno Lagos\\n\\nALMAHUE EXPORT SPA\\n\\nMis solicitudes\\nCerrar sesión\\n© Almahue ERP\\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\\nMO; Bruno tipos=REAPERTURA_MODULO_PENDIENTE: Solicitud reapertura Contratistas · 2026-08 | REAPERTURA_MODULO_PENDIENTE: Solicitud reapertura Contratistas · 2026-10 | INFO: Solicitud enviada · 2026-08 | PROFORMA_PENDIENTE: Proforma PF-00006 pendiente | PROFORMA_PENDIENTE: Proforma PF-00005 pendiente | PROFORMA_PENDIENTE: Proforma PF-00004 pendiente; CU-11 no cuenta CU-14 (confunde=true)\"}",
+    "[P-20-05] {\"verdict\":\"FAIL\",\"user\":\"blagos@almahuexport.cl (API)\",\"evidence\":\"GET traspaso-cierre/2026-11 HTTP 200; cerrado=n/a; modificacionesPostCierre len=0 (camino #16 SolicitudReversaEdicion, no pase CU-14)\"}",
+    "[P-20-06] {\"verdict\":\"FAIL\",\"user\":\"blagos@almahuexport.cl\",\"evidence\":\"url=http://localhost:5174/contratistas/traspaso; main->auditoria links=0; icono CU-14 cierre=0; cabecera iconos~4; periodo UI 2026-11\"}"
+  ],
+  "commitBack": "n/a"
+}

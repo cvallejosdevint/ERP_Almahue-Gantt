@@ -1,11 +1,12 @@
 # Índice de documentación — ERP Almahue
 
-Mapa vigente desde el 2026-09-28. El código de la app sigue en `ERP/erp_back` y `ERP/erp_front`. Arranque de agentes: `AGENTS.md`.
+Mapa vigente desde el 2026-11-23. El código de la app sigue en `ERP/erp_back` y `ERP/erp_front`. Arranque de agentes: `AGENTS.md`.
 
 ## Dónde está cada cosa
 
 | Qué | Dónde |
 |---|---|
+| Alcance funcional por módulos y submódulos (23/11) | [`docs/requerimientos/alcance-modulos-y-submodulos-2026-11-23.md`](requerimientos/alcance-modulos-y-submodulos-2026-11-23.md) · Drive https://docs.google.com/document/d/17nrX8-SZ45kD-_sAgY5nXcyu7i90KFpxxv7f0zlfg2U/edit |
 | Decisiones y diseño que el código sigue | `docs/canonico/` |
 | Transcripciones (fuente primaria) | `docs/reuniones/transcripciones/transcripcion*.md` |
 | Minutas y contrastes (índice, no evidencia) | `docs/reuniones/minutas/` |
@@ -31,6 +32,7 @@ Mapa vigente desde el 2026-09-28. El código de la app sigue en `ERP/erp_back` y
 | Reunion 13/11/2026 (screen recording, contratistas/insumos/compras) | Transcripcion [`transcripcion-2026-11-13-reunion.md`](reuniones/transcripciones/transcripcion-2026-11-13-reunion.md) · minuta [`reunion-2026-11-13-cliente.md`](reuniones/minutas/reunion-2026-11-13-cliente.md) |
 | Reunion GoSocket 17/11/2026 (representaciones, CAF, XML Acepta) | Transcripcion [`transcripcion-2026-11-17-reunion.md`](reuniones/transcripciones/transcripcion-2026-11-17-reunion.md) · minuta [`reunion-2026-11-17-gosocket.md`](reuniones/minutas/reunion-2026-11-17-gosocket.md) |
 | Reunion 18/11/2026 (screen recording, contratistas/OV export/COMEX/notas de cobro/OC) | Transcripcion [`transcripcion-2026-11-18-reunion.md`](reuniones/transcripciones/transcripcion-2026-11-18-reunion.md) · minuta [`reunion-2026-11-18-cliente.md`](reuniones/minutas/reunion-2026-11-18-cliente.md) · contraste Excel [`contraste-excel-2026-11-18.md`](reuniones/analisis/contraste-excel-2026-11-18.md) · informe [`informe-acuerdos-2026-11-18.md`](requerimientos/informe-acuerdos-2026-11-18.md) · Drive https://docs.google.com/document/d/1LBjDRTvkXwgnxruf6GWaDGsvX2aaNVGjMOC57fy6qOs/edit · paquete [`ajustes-sala-2026-11-18/`](requerimientos/ajustes-sala-2026-11-18/) |
+| Reunion 23/11/2026 (insumos, activos fijos, guias interempresa) | Transcripcion [`transcripcion-2026-11-23-reunion.md`](reuniones/transcripciones/transcripcion-2026-11-23-reunion.md) · minuta [`reunion-2026-11-23-cliente.md`](reuniones/minutas/reunion-2026-11-23-cliente.md) · Drive https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic/edit · contraste vs 18/11 [`contraste-informes-18-11-vs-23-11.md`](reuniones/analisis/contraste-informes-18-11-vs-23-11.md) · paquete [`reunion-cliente-2026-11-23/`](requerimientos/reunion-cliente-2026-11-23/) |
 | Notas de una fecha, con sus capturas | `docs/sesiones/` |
 | Planes de prueba | `docs/qa/planes/` |
 | QA Reu4 archivado | `docs/qa/historico-reu4/` |

@@ -23,7 +23,11 @@ Codeado para revision personal. No se emitio DTE ni se cerro el mes.
 - Gasto directo: Proveedor, Glosa, sin descripcion gemela, sin cantidad.
 - Gasto directo #13: moneda y TC por linea; TC BC informativo; IVA opcional en CLP; contabilizar con CLP + paralelo USD/CNY al TC del documento.
 - Embarcador: linea fija Debe proveedores / Haber embarcador.
-- Falta: bandeja y contabilizar al aprobar (#14).
+- #14 CU-19: BORRADOR > enviar aprobacion (cadena Compras) > visar con PIN > asiento automatico. POST contabilizar desde borrador bloqueado. Bandeja Compras (`/compras/aprobaciones`) mezcla OC COMPRAS + notas NCB-BANDEJA; Insumos sigue aparte.
+
+## Organigrama MJ 18/11 (Fase 2 codigo; Fase 3 datos pendiente)
+
+- Tope por modulo, area del documento, una fila OR, selector destinatario. Ver `docs/requerimientos/organigrama-escalas-2026-11-18/`.
 
 ## Ola 4 (listo para recorrer)
 

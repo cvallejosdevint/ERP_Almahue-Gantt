@@ -1,0 +1,14 @@
+{
+  "P05_seed_visible": true,
+  "P05_sin_editar": true,
+  "P05_anular_visible": true,
+  "P18_seed_v02": true,
+  "P18_dos_guias_seleccionables": true,
+  "P02_multi_url": "http://localhost:5174/comercial/emitir?tipo=FACTURA&origen=guia&guiaIds=doc-91d7ce70c91a851248318500%2Cdoc-9c2813539e85a435d506b862",
+  "P17_cantidad_bloqueada": true,
+  "P17_precio_input": false,
+  "P19_consolidar_texto": false,
+  "P19_checkbox_unir": false,
+  "P22_precio_default": "0",
+  "P22_simbolico": false
+}

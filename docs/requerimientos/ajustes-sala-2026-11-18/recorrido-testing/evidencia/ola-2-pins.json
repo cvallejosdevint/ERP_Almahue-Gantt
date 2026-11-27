@@ -1,0 +1,77 @@
+{
+  "ts": "2026-11-26T22:09:37.830Z",
+  "viewport": {
+    "width": 1536,
+    "height": 960
+  },
+  "pins": [
+    {
+      "step": "lista",
+      "img": "ola2-01-lista-notas-cobro.png",
+      "id": "14"
+    },
+    {
+      "step": "gasto-directo",
+      "img": "ola2-02-gasto-directo-form.png",
+      "ids": [
+        "12",
+        "17"
+      ],
+      "pins": [
+        {
+          "x": 33.96250406901042,
+          "y": 19.6875,
+          "label": "label:has-text(\"Proveedor\")"
+        },
+        {
+          "x": 25.944010416666668,
+          "y": 33.85416666666667,
+          "label": "label:has-text(\"Glosa\"), label:has-text(\"Observacion\"), label:has-text(\"Observación\")"
+        }
+      ],
+      "shot": {
+        "file": "E:\\source\\repos\\Almahue\\docs\\requerimientos\\ajustes-sala-2026-11-18\\recorrido-testing\\evidencia\\ola2-02-gasto-directo-form.png",
+        "w": 1536,
+        "h": 960,
+        "bytes": 116212
+      }
+    },
+    {
+      "step": "moneda-tc",
+      "img": "ola2-03-gasto-directo-moneda-tc.png",
+      "ids": [
+        "13"
+      ],
+      "pins": [
+        {
+          "x": 81.59688313802084,
+          "y": 66.04166666666667,
+          "label": "label:has-text(\"Moneda\"), th:has-text(\"Moneda\"), [data-testid*=\"moneda\"]"
+        }
+      ]
+    },
+    {
+      "step": "embarcador",
+      "img": "ola2-04-embarcador-totalizado.png",
+      "ids": [
+        "15",
+        "42"
+      ],
+      "pins": [
+        {
+          "x": 90.09246826171875,
+          "y": 16.708984375,
+          "label": "label:has-text(\"Totalizado\")"
+        }
+      ]
+    },
+    {
+      "step": "bandeja",
+      "img": "ola2-05-bandeja-aprobaciones.png",
+      "ids": [
+        "14",
+        "19"
+      ]
+    }
+  ]
+}

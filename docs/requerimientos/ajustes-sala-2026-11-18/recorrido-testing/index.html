@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Recorridos testing - sala 18/11/2026</title>
+  <style>
+    body { font: 16px/1.4 "Segoe UI", sans-serif; margin: 0; background: #f4f1ea; color: #1c1917; padding: 24px; }
+    h1 { margin: 0 0 8px; font-size: 1.35rem; }
+    .sub { color: #57534e; margin-bottom: 20px; max-width: 640px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; max-width: 1100px; }
+    a.ola { display: block; background: #fff; border: 1px solid #e7e5e4; border-radius: 12px; padding: 14px 16px;
+      text-decoration: none; color: inherit; }
+    a.ola:hover { border-color: #a8a29e; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    a.ola h2 { margin: 0 0 4px; font-size: 1.1rem; }
+    a.ola .count { font-size: 13px; color: #57534e; }
+    a.ola .script { font-size: 12px; color: #78716c; font-family: Consolas, monospace; margin-top: 8px; }
+    .links { margin-top: 24px; font-size: 14px; }
+    .links a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <h1>Recorridos de testing - reunion 18/11/2026</h1>
+  <p class="sub">Estados sincronizados con Google Drive (26/11/2026): 42 testeado y listo, 1 En QA (#13), 1 Pendiente de dato (#25).
+  Informe: <a href="../../informe-acuerdos-2026-11-18.md">informe-acuerdos-2026-11-18.md</a>.
+  Todas las olas incluyen capturas Playwright (pins sobre PNG 1536x960). Regenerar: <code>node ERP/qa-e2e/run-recorrido-olas-capturas.mjs</code> y <code>node tools/build-recorrido-olas-html.mjs</code>.</p>
+  <div class="grid">
+<a class="ola" href="recorrido-ola-1.html">
+  <h2>Ola 1</h2>
+  <p>Ola 1 - Bugs sala</p>
+  <p class="count">15 acuerdos · En QA: 0 · Pendiente dato: 0</p>
+  <p class="script">ERP/qa-e2e/run-ajustes-sala-2026-11-18.mjs</p>
+</a>
+<a class="ola" href="recorrido-ola-2.html">
+  <h2>Ola 2</h2>
+  <p>Ola 2 - Notas de cobro</p>
+  <p class="count">5 acuerdos · En QA: 1 · Pendiente dato: 0</p>
+  <p class="script">ERP/qa-e2e/run-ncb-cadena-aprobacion.playwright.mjs</p>
+</a>
+<a class="ola" href="recorrido-ola-3.html">
+  <h2>Ola 3</h2>
+  <p>Ola 3 - Cierre y reapertura</p>
+  <p class="count">6 acuerdos · En QA: 0 · Pendiente dato: 0</p>
+  <p class="script">ERP/qa-e2e/run-validacion-item-17-20-trazabilidad.mjs</p>
+</a>
+<a class="ola" href="recorrido-ola-4.html">
+  <h2>Ola 4</h2>
+  <p>Ola 4 - COMEX / inventario</p>
+  <p class="count">2 acuerdos · En QA: 0 · Pendiente dato: 1</p>
+  <p class="script">ERP/qa-e2e/run-ajustes-sala-2026-11-18.mjs (P-16, P-27 limite)</p>
+</a>
+<a class="ola" href="recorrido-ola-5.html">
+  <h2>Ola 5</h2>
+  <p>Ola 5 - Subcuentas y lineas OC</p>
+  <p class="count">3 acuerdos · En QA: 0 · Pendiente dato: 0</p>
+  <p class="script">ERP/qa-e2e/run-items-42-43-44.mjs</p>
+</a>
+<a class="ola" href="recorrido-ola-6.html">
+  <h2>Ola 6</h2>
+  <p>Ola 6 - Organigrama y escalas</p>
+  <p class="count">13 acuerdos · En QA: 0 · Pendiente dato: 0</p>
+  <p class="script">ERP/qa-e2e/run-p-org-01-13.playwright.mjs</p>
+</a>
+  </div>
+  <p class="links">
+    <a href="../RECORRIDO-TESTING-SALA-18-11.md">Checklist markdown (tablas por ola)</a> ·
+    <a href="../plan-pruebas.md">Plan P-01..P-28</a> ·
+    <a href="../../organigrama-escalas-2026-11-18/plan-pruebas.md">Plan P-ORG</a>
+  </p>
+</body>
+</html>

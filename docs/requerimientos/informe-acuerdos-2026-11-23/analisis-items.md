@@ -503,12 +503,12 @@ Ejemplos de desalineo del detalle:
 
 ## Item #24
 
-**Texto del informe:** Relacionado 18/11 #34: usuario en grupo de emision OC sin bandeja aprobacion Compras.
+**Texto del informe (legacy confuso):** "grupo de emision OC sin bandeja aprobacion". Lectura acordada con sala: **no** es saltar la cadena; el emisor (eslabon del area) **solicita** OC y **no** usa la bandeja Compras › Aprobaciones; **si** consulta estados (listado / Estado de OC). Relacionado 18/11 #34.
 
 **Citas:**
 
-- `[01:17:59]` sistema: no pertenece a grupo de aprobacion compras; enviar a aprobacion desmarcado.
-- `[01:18:13]` Fran: esta bien no estar en grupo de **aprobacion**, pero **si deberia estar en el grupo de emision**.
+- `[01:17:59]` sistema: no pertenece a grupo de aprobacion compras; enviar a aprobacion desmarcado (bug si el emisor no esta en organigrama).
+- `[01:18:13]` Fran: esta bien no estar en grupo de **aprobacion** (bandeja / visar), pero **si** en el de **emision** (poder enviar a la cadena desde su cargo).
 - `[01:20:20]` Fran: escala muestra a Cristian Medina (analista) como aprobador.
 - `[01:20:25]` Devint (hipotesis): no vale la pena arreglar escalas hasta actualizar organigrama.
 - `[01:20:49]` Fran: solicitante mal (sale ella como si enviara).

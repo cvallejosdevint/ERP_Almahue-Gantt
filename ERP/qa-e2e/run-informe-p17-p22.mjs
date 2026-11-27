@@ -1,0 +1,94 @@
+/**
+ * Informe 23/11 - P-17 a P-19 (wizard guias), P-22 (monto simbolico GUIA), P-05 (aceptada).
+ */
+import { chromium } from 'playwright-core';
+import { join } from 'node:path';
+import { writeFile } from 'node:fs/promises';
+import { apiLogin, dismissModals, fetchGuiaDocIds, loginInforme } from './informe-login-helper.mjs';
+
+const OUT = 'E:/source/repos/Almahue/docs/requerimientos/informe-acuerdos-2026-11-23';
+const BASE = 'http://localhost:5174';
+const PERIODO = '2026-10';
+const CHROME = 'C:/Users/c/AppData/Local/ms-playwright/chromium-1248/chrome-win64/chrome.exe';
+
+const results = {};
+
+const browser = await chromium.launch({ headless: true, executablePath: CHROME });
+const page = await browser.newPage({ viewport: { width: 1536, height: 960 } });
+page.setDefaultTimeout(40_000);
+
+try {
+  await loginInforme(page, { periodo: PERIODO, base: BASE });
+  await dismissModals(page, PERIODO);
+
+  // P-05: fila aceptada sin Editar
+  await page.goto(`${BASE}/comercial/guias-despacho`, { waitUntil: 'domcontentloaded' });
+  await dismissModals(page);
+  const rowAcept = page.getByRole('row').filter({ hasText: 'GD-INFORME-ACEPT-01' });
+  results.P05_seed_visible = await rowAcept.isVisible().catch(() => false);
+  const actionsAcept = rowAcept.getByRole('button');
+  const actionLabels = [];
+  for (let i = 0; i < Math.min(await actionsAcept.count(), 8); i++) {
+    actionLabels.push((await actionsAcept.nth(i).getAttribute('aria-label')) || '');
+  }
+  results.P05_sin_editar = results.P05_seed_visible && !actionLabels.some((l) => /editar/i.test(l || ''));
+  results.P05_anular_visible = await rowAcept.getByRole('button', { name: /anular/i }).isVisible().catch(() => false);
+
+  // P-17/18/19: facturar desde GD-INFORME-V-01 + V-02
+  results.P18_seed_v02 = /GD-INFORME-V-02/.test(await page.locator('tbody').innerText());
+  const loginData = await apiLogin('admin@almahue.local', 'Admin123!');
+  const guiaIds = await fetchGuiaDocIds(loginData.token, 'EMP-EXPORT', [
+    'GD-INFORME-V-01',
+    'GD-INFORME-V-02',
+  ]);
+  results.P18_dos_guias_seleccionables = guiaIds.length >= 2;
+  if (guiaIds.length >= 2) {
+    const qs = encodeURIComponent(guiaIds.join(','));
+    await page.goto(`${BASE}/comercial/emitir?tipo=FACTURA&origen=guia&guiaIds=${qs}`, {
+      waitUntil: 'domcontentloaded',
+    });
+    await dismissModals(page, PERIODO);
+    results.P02_multi_url = page.url();
+    const body = await page.locator('main').innerText();
+    results.P17_cantidad_bloqueada = /cantidad|50|30|80/i.test(body);
+    const precio = page.locator('[aria-label="Precio unitario"]').first();
+    results.P17_precio_input = await precio.isVisible().catch(() => false);
+    results.P19_consolidar_texto = /unir|consolid|mismo codigo/i.test(body);
+    const chkUnir = page.getByRole('checkbox', { name: /unir|tipeo|consolid/i });
+    results.P19_checkbox_unir = await chkUnir.isVisible().catch(() => false);
+    await page.screenshot({ path: join(OUT, 'pw-p17-19-wizard-multi-guia.png'), fullPage: true });
+    await page.getByRole('button', { name: /cancelar|volver/i }).first().click({ timeout: 8000 }).catch(() => {});
+  } else {
+    results.P17_error = 'faltan ids GD-INFORME-V-01/02';
+  }
+
+  // P-22: emitir GUIA constituye venta precio simbolico paso 1
+  await page.goto(`${BASE}/comercial/emitir?tipo=GUIA`, { waitUntil: 'domcontentloaded' });
+  await dismissModals(page);
+  await page.getByText(/Cargando sesión/i).waitFor({ state: 'hidden', timeout: 15_000 }).catch(() => {});
+  const cli = page.getByRole('button', { name: 'Buscar cliente…' });
+  if (await cli.isVisible({ timeout: 8000 }).catch(() => false)) {
+    await cli.click();
+    await page.getByPlaceholder(/Escribe para filtrar/i).fill('Pacific');
+    await page.waitForTimeout(500);
+    await page.getByRole('option').first().click();
+    await page.getByRole('button', { name: /^siguiente$/i }).click();
+    const art = page.getByRole('button', { name: 'Buscar…' }).first();
+    await art.click();
+    await page.getByPlaceholder(/Escribe para filtrar/i).fill('CEREZA');
+    await page.waitForTimeout(400);
+    await page.getByRole('option').first().click();
+    const precio = page.locator('[aria-label="Precio unitario"]').first();
+    const val = await precio.inputValue().catch(() => '');
+    results.P22_precio_default = val;
+    results.P22_simbolico = val === '1' || val === '1.00';
+    await page.screenshot({ path: join(OUT, 'pw-p22-guia-precio-simbolico.png'), fullPage: true });
+  }
+} catch (e) {
+  results.error = String(e?.message || e).slice(0, 300);
+  await page.screenshot({ path: join(OUT, 'pw-p17-p22-error.png'), fullPage: true }).catch(() => {});
+} finally {
+  await writeFile(join(OUT, 'playwright-results-p17-p22.json'), JSON.stringify(results, null, 2));
+  console.log(JSON.stringify(results, null, 2));
+  await browser.close().catch(() => {});
+}

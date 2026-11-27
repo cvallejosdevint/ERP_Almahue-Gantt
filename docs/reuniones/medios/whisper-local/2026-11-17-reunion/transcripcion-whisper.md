@@ -1,0 +1,165 @@
+# Reunion Almahue 2026-11-17 (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-11-17 122035.mp4 (00:16:15)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:00] Todo lo demás, porque tengo que ser nacional en este caso.
+- [00:03] Solo en los reuniones que lo rompí al tiro.
+- [00:06] Ya.
+- [00:07] Necesito este mismo documento como para, en este caso, generar los datos nuevos.
+- [00:13] Ya.
+- [00:18] ¿Qué más? Bueno, yo me mantengo trabajando aún en las representaciones gráficas.
+- [00:23] Quedamos a la espera aún del contrato, me imagino.
+- [00:27] Sí, aún estamos a la espera del contrato.
+- [00:31] O sea, hoy día se lo voy a dejar enviado a Cristian con algunas observaciones.
+- [00:35] Ya, y acá tengo una duda porque hay una sección de observaciones, pero no sé con qué nodo ustedes lo comunican.
+- [00:43] No, es un comentario.
+- [00:47] Sí, pero lo que pasa es que esos comentarios van con un personalizado.
+- [00:51] Entonces tenemos que definirlo con Carlos para ver qué es lo que va a traer acá.
+- [01:00] Carlos, ¿con qué lo podemos conectar? ¿Tú no tienes alguno ya construido o definimos uno?
+- [01:06] Con observaciones directamente no tenemos algún documento emitido.
+- [01:12] Ya, a ver, pero, ¿qué te parece si lo dejamos personalizado?
+- [01:17] Equivaler, por ejemplo, observaciones, tal cual.
+- [01:20] Perfecto.
+- [01:21] Tiene que ser con este mismo nombre, mira.
+- [01:25] Observaciones, con la O mayúscula.
+- [01:27] Perfecto.
+- [01:29] Ya, yo lo voy a dejar ahí, para después agregarlo.
+- [01:33] ¿Qué más? Acá en el mod pago, payment, aquí yo tengo la duda, María Jesús, ¿qué nodo es el que toman acá? ¿Si es la forma de pago exportación o la forma de pago normal?
+- [01:49] Lo que nos, nosotros elegimos la moneda de destino.
+- [02:00] ¿En mod pago?
+- [02:04] Sí. ¿O ahí te refieres a las condiciones de pago?
+- [02:09] No, no, no, creo que es el no en consignación libre. Esta es la forma de pago exportación.
+- [02:13] Aportación.
+- [02:14] Ya.
+- [02:16] Sí, eso se alimenta directamente del...
+- [02:18] Sí.
+- [02:22] Sí, sí, sí.
+- [02:23] Aquí la dirección, le dejé dos campos porque en la que me mandaron ustedes, como que se come parte de la línea, entonces se ve un poco feo, ¿cierto?
+- [02:35] Entonces yo le asigné dos líneas para que se vea de una manera más normal la caída de la segunda línea en caso que exista.
+- [02:44] Ya.
+- [02:45] Pero creería que todo lo demás está igual, está exactamente igual.
+- [02:50] Sí, nada más que se alimenta del formulario de exportación.
+- [02:55] Sí, y el país de destino también está asignado, pero creo que en este IKML no lo tengo. Ahí vamos a tener que hacer pruebas también con esas datas.
+- [03:02] Pero este mismo, en este caso, en este mismo set sería tanto para las dos empresas, o sea, cambiaría los datos del encabezado, los datos de la empresa, ¿cierto? Pero hacia abajo sería prácticamente lo mismo.
+- [03:18] Hacia abajo sería prácticamente lo mismo y arriba cambiaría lo que es, lo mismo que estábamos viendo, que era el puerto, que eso ALM no lo tiene.
+- [03:28] El puerto.
+- [03:30] El desembarque, el destino, exacto, eso no va con ALM porque eso son de la exportación.
+- [03:38] ¿Pero ALM, por ejemplo, emite 110 también? ¿Documentos 110?
+- [03:42] No, no, solo 33 y 34.
+- [03:45] ¿Y 52, por ejemplo, 61?
+- [03:48] 52, 61 y 56, pero solamente al ser nacional.
+- [03:53] Sí.
+- [03:55] Ya, ahí me queda más claro entonces, solamente entonces exportación en... perfecto.
+- [04:00] Ya, entonces, ¿y los otros documentos, por ejemplo, el set nacional, son iguales para AlmaWeb Export y ALM?
+- [04:11] Sí.
+- [04:11] Ah, perfecto, entonces hago una sola. Ya tenemos el set listo, el set de exportación listo. Entonces, me quedo a la espera de las muestras nacionales y yo con eso ya creo, en este caso, todos los sets y después prácticamente el proyecto.
+- [04:30] Ya.
+- [04:31] Tendríamos que juntarnos yo creo que la próxima semana como para definir en este caso los campos, si es que yo tengo alguna duda, porque acá por ejemplo se suele confundir, yo aquí por ejemplo el modo de pago, no sabía finalmente cuál estaba ocupando, entonces ahora leí bien y era el de exportación, porque en consignación libre es de forma de pago de exportación.
+- [04:52] Sí, eso, seis datos se saca de la exportación.
+- [04:57] Sí. No, no, no. Lo que pasa es que hay dos nodos de forma de pago. En nacional está la forma de pago que es el contado crédito sin pago y en exportación se abre otro nodo nuevo que es forma de pago exportación.
+- [05:14] Y ese tiene como nueve campos. En consignación, venta libre, hay varias cositas. Entonces yo no sabía cuál estaban ocupando acá. Pero ahora leí bien la glosa y está el de exportación. Ya con eso puedo asegurar.
+- [05:28] Bueno, seguimos a la espera entonces del contrato. María Jesús, yo creo que estamos casi casi, ya, estamos casi casi, lo único que nos tocaría en este caso hacer pruebas de, ya las pruebas de usuario, ¿cierto?
+- [05:47] Hacer una previsualización de lo que ya tenemos antes de unas pruebas de usuario, ya para que ustedes puedan definir si es que los documentos están saliendo correctamente como lo desean, ¿bien?
+- [05:58] Y si es que hay alguna cosita que cambiar.
+- [06:00] Y acá en la parte de abajo me noté con algunas cositas, por ejemplo, que ustedes mandan el tipo de bulto.
+- [06:07] Sí.
+- [06:09] El tipo de bulto lo mandan abajo.
+- [06:13] ¿Cierto? Y acá está la cantidad y la marca.
+- [06:16] Entonces, todas estas cositas las vamos a probar una vez que ya estemos con esto cargado.
+- [06:24] Sí.
+- [06:25] ¿Bien? Así que, bueno, eso por el momento.
+- [06:28] Nos toca aún esperar el tema del contrato y queda a la espera María Jesús de los datos de ALM.
+- [06:35] Consulta, Pablo, una vez que nosotros firmemos el contrato y cerramos el tema de la implementación,
+- [06:43] ¿vamos a tener la opción de, si acepta, nos manda los archivos, poder cargarlos posteriormente?
+- [06:48] Sí, sí, sí, también, también. Eso también está pendiente.
+- [06:52] Ya estamos con ese tema.
+- [06:54] Ya, igual eso es un tema que puede quedar pendiente realmente. Podemos salir a productivo y eso yo lo dejo en estado stand-by, ¿ya?
+- [07:05] Pero es importante que igual en lo posible lo tengamos antes del paso a productivo, cosa de que yo pueda hacer la carga de los documentos en lo posible con el paso a productivo,
+- [07:15] Porque lo importante para nosotros es que después de que hacemos el paso productivo, nosotros tenemos un periodo de tiempo que se llama el Hypercare, que son dos semanas en que yo estoy súper atento a la integración de ustedes, entonces eso me consume mucho tiempo.
+- [07:32] Entonces, este Hypercare, lo ideal es hacerlo completo, cosa de que si se hace el cierre del proyecto, finalicemos todos los asuntos pendientes.
+- [07:40] Entonces, eso es más que nada.
+- [07:46] Lo ideal es que eso, lo posible, estén los XML antes del paso productivo.
+- [07:52] Pero, ¿y tú consultaste en Conecta? ¿Te dijeron algo al respecto?
+- [07:57] O sea, ¿y un poco la negativa?
+- [08:00] No, están en la negativa y, de hecho, nosotros ya asumimos que vamos a trabajar un año más con ellos
+- [08:05] para el tema del término del contrato.
+- [08:07] Pero aún así no nos enviaron información.
+- [08:09] Entonces, para presionar.
+- [08:10] Bueno, supuestamente la chica que era nuestra comercial estaba con licencia, no sé qué pasó ahí, y me asignaron a otro ejecutivo. Pero, ¿para ver qué pasa con este ejecutivo?
+- [08:21] ¿Lo solicitaron por motivo de migración de facturador?
+- [08:25] Sí.
+- [08:27] Ahí pueden hacerlo, pueden solicitarlo para un motivo de guardar la información de ustedes. No es necesario que les digan que sea de migración.
+- [08:33] Mira, si al final, según el contrato, porque también nos dimos la lana de tener que leer el contrato con ellos, no deberían tener problemas para entregarles la información porque la información es nuestra. Entonces, para que le pongan tanta traba, es como ya de las mechas. Si al final ya nos han borrado un año más.
+- [08:52] Lo que yo sabía es que lo entregan, o sea, la mayoría de las empresas lo entregan sin problema en GoSocket. Usted puede sacar todo un reporte desde el mismo portal sin necesidad de pedirlo.
+- [09:04] Pero no sabía que los facturadores daban tanto problema para eso.
+- [09:08] No, de hecho nos mandaron a solicitar ticket y el ticket no lo han solucionado, así que ahora vamos a hacer un levantamiento ya por prácticamente incumplimiento de contrato.
+- [09:17] Y en el caso de que cuando salgamos productivos ustedes hagan el cambio de las casillas de intercambio con nosotros, ¿eso les puede traer problemas con esto?
+- [09:33] ¿Alteno a facturadores?
+- [09:35] Sí, lo que pasa es que las casillas de intercambio son las vías por las cuales viaja la información desde el servicio hasta los facturadores.
+- [09:45] Una de ellas es la de los estados de los documentos y la otra son los documentos recibidos.
+- [09:51] Entonces, nosotros para salida productiva, nosotros necesitamos la escasez de intercambio.
+- [09:56] Pero, por ejemplo, la escasez de intercambio, ¿tenemos que solicitarla a ellos o lo podemos hacer nosotros?
+- [10:00] No, lo realizan ustedes desde el Servicio Impuesto Interno.
+- [10:04] Ya, porque en realidad eso no obvia ningún problema, si lo que nos importa es que no se pierda la información de acepta.
+- [10:10] Ya, si no, no debería perderse, ellos la tienen que sí o sí entregar. Es información de ustedes.
+- [10:16] Es información de ustedes.
+- [10:17] Y si les dan muchas trabas, no les comenten que es una migración de facturador, díganle simplemente que necesitan todo el repositorio de XML porque ustedes están guardando una base de datos con esta información, motivos del ERP simplemente, porque, o sea, no es posible que le estén negando la información de ustedes.
+- [10:36] Entonces, o sea, está bien que por el tema de que ellas tienen que hacer un proceso, tienen que levantar un proceso para poder obtener todo este IML, les requieran un pago, eso está correcto, pero negarse no deberían hacerlo.
+- [10:54] Exacto.
+- [10:58] Bien, así que lo ideal es que esa información, en lo posible, esté antes del productivo María Jesús, porque...
+- [11:03] Sí, sí, hoy día vamos a ver todos los temas legales pendientes, tanto con ustedes como con Acepta, y ya para ver qué persigue.
+- [11:10] Sí, es complejo porque yo lo puedo dejar pendientes al momento de cerrar el proyecto. No puedo. Entonces, ahí se nos complejiza un poco el tema de dejar, en este caso, la carga de documentos.
+- [11:27] Entonces tendríamos que abrir otra nota de venta y es un poco más engorroso.
+- [11:32] Así que bueno, ¿qué hora le espera entonces María Jesús?
+- [11:39] Carlos, ¿alguna duda o consulta de tu parte?
+- [11:44] Tienes todo claro.
+- [11:45] Por mi parte tengo una duda porque se nos acabaron los CAF para poder realizar las pruebas
+- [11:51] y nos quedaban pendientes unos pequeños problemas que teníamos con las de exportación
+- [11:56] que nos estaba rechazando el sistema.
+- [11:58] Pero quedamos sin CAF para poder seguir haciendo pruebas.
+- [12:28] También lo puedo hacer, pero lo ideal, ahí María Jesús, es que igual intenta hacerlo tú, porque es un proceso súper sencillo, ¿cierto? Y le ayuda en el caso de que en el futuro tengan algún tema con los folios, ¿ya?
+- [12:44] En la sección de folios 3.0 tú descargas todos los XML del servicio, te van a dar los CAF, entras a la gestión de folios 3.0 y acá en rangos primarios tienes que arrastrar acá el documento. Eso es todo. Lo vas a cargar y el portal te genera esta lista de acá.
+- [13:04] Pero ahí Carlos te solicita, tú dijiste con exportación, tú tienes, tienes folio, porque yo veo disponible.
+- [13:09] Sí, tengo algunos de exportación que creo que nos estaban generando una falla, si no me equivoco.
+- [13:17] A ver, tengo folios disponibles de factura de exportación electrónica, no te debería dar problema. Los demás documentos no. Los demás documentos sí están ya completos.
+- [13:27] Ya. Ah, perfecto. Entonces vamos a terminar la cuota de los que nos quedan para revisar.
+- [13:32] Sí, en factura de exportación todavía tienen como 74 folios, tienen hartos aún. Entonces, ahí María Jesús, lo ideal sería cargar 33, 34, 52, 56, 61.
+- [13:45] Ya, ya, perfecto.
+- [13:48] Ya, y es solamente ingresar a gestión de folios, 3.0, y cargar el archivo desde ahí.
+- [13:54] Ya.
+- [13:55] Bien, así que ahí te van a cargar folios, Carlos.
+- [13:57] Perfecto.
+- [13:58] Bien, bueno, ¿alguna otra duda, consulta, por el momento?
+- [14:04] Por mi parte, no.
+- [14:05] Por mi lado, no.
+- [14:07] Ya, perfecto.
+- [14:07] Bien, igual como una nota propia mía, yo lo que veo en el estado del proyecto, yo lo veo ya casi finalizando, ya.
+- [14:16] Lo veo en buen estado, pero igual nos faltan las pruebas de usuario.
+- [14:20] Bien, así que ya una vez que tengamos todo listo con las representaciones gráficas, yo les voy a comentar para que hagamos pruebas de usuario.
+- [14:26] No sé si tienes algún otro usuario más, María, que quiera corroborar las pruebas, o si eres solo tú.
+- [14:32] Sí, de hecho, eso estaba viendo en el mismo contrato, que nos dice cuántos usuarios están disponibles para nosotros.
+- [14:39] No, ¿ustedes en el portal?
+- [14:41] ¿Eh?
+- [14:41] No, tienen los que ustedes gusten. Pueden entrar los que ustedes quieran.
+- [14:47] ¿Tú lo agregas desde acá en la configuración? Creo que también te lo comenté en algún momento.
+- [14:51] Ah, no, ya porque el contrato dice que tenemos un límite y que los adicionales se apagan aparte.
+- [14:56] ¿Los usuarios adicionales?
+- [14:59] Sí.
+- [15:01] ¿Y ahí queda con dudas? Porque nunca hablamos de cantidad.
+- [15:04] Me extraña porque no hay una manera en que el portal limite los usuarios que van a tener activos.
+- [15:13] Yo nunca he escuchado de eso, la verdad.
+- [15:16] Lo voy a mandar en las observaciones del contrato, porque quizás se refieren a empresas, no sé, pero dice usuarios.
+- [15:22] Y ahí me entra la duda.
+- [15:23] No, me parece extraño. Por lo menos los usuarios que van a ingresar al portal, no hay un límite. O sea, se registran, se registran y pueden, ustedes lo agregan acá y pueden ingresar. Como le comento, no hay como un limitante para eso. Que yo sepa, no...
+- [15:44] Ya.
+- [15:48] Ya. Así que bueno, eso, estimados, cualquier duda, consulta, María de Jesús, ahí también estoy por Teams, ¿ya? Lo mismo, Carlos.
+- [15:56] Ya, muchas gracias, Pablo.
+- [15:57] Me lo informan y quédate en toda la información, ¿ya? Voy a estar aquí a la espera para terminar las representaciones gráficas.
+- [16:03] Sí, saliendo te envío la información.
+- [16:06] Perfecto, bien, muy bien.
+- [16:08] Bien, estimados, que tengan muy buena tarde.
+- [16:11] Igualmente, cuídense, hasta luego.
+- [16:13] Que vayan muy bien, chau chau.

@@ -1,0 +1,407 @@
+# Reunion Almahue 2026-11-23 noche (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-11-23 205155.mp4 (01:27:11)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [04:01] Todo este sitio, ¿cierto? Sí, sí, recuerda que los otros lo levantamos.
+- [04:11] Ya, perfecto. Y aquí hay instrucciones, ataque de fuerza bruta, en realidad no hay como mucho que tengamos que hacer en esta parte.
+- [04:19] Ya, quería validar unas cosas. Ya, genial. A ver, ¿se ve ahí? ¿Se ve bien? ¿Le damos un zoom? Creo que sí.
+- [04:24] Todos tienen... Entiendo que todos tienen Docker instalado, ¿correcto? Para no pasar en esa parte.
+- [04:30] O hay alguno que no tenga Docker.
+- [04:33] Para no repetir esto.
+- [05:21] Ahora mismo, yo se las envié por chat, ya, estas son las máquinas, ya, tenemos máquinas vacaciones, tenemos obsesión y tenemos borasuragua, ya, son tres máquinas vulnerables, así que en la práctica, esto es lo primero que tienen que ustedes, bien, aquí se les llegaron, y si no, avísenme por favor, yo lo voy a enviar por todo lo que sea posible, lo envié por chat, ya.
+- [05:53] Un grupo masivo, un mensaje masivo a todos y lo estoy poniendo en el chat, ¿ya?
+- [05:59] Así que... eso.
+- [06:03] Así que eso es lo primero, perfecto.
+- [06:05] Y cuando tengan eso, vámonos de nuevo aquí y vamos a hacer una limpieza.
+- [06:12] Y vamos a generar... vamos a tener que apretar descarga, de manera normal, porque quiero descargar, quiero borrar esto.
+- [06:17] Yo lo había hecho en otra clase.
+- [06:19] Snake, habla conmigo!
+- [06:51] Bajo este entorno lo que nosotros vamos a hacer es que vamos a utilizar Docker para poder levantar una máquina vulnerable, ¿ya?
+- [06:57] Y esto de alguna forma acelera mucho el tema de levantar un sitio porque si ocupáramos otro método, otra forma, la verdad es que tomaría mucho tiempo.
+- [07:05] Entonces vamos a intentar hacerlo rapidito con Docker, ¿ok?
+- [07:14] Reinaldo, ¿qué haces?
+- [07:15] No sé, yo tengo Docker, tengo el notebook Docker, y ahí tengo Kali, pero entiendo que tengo que abrir Kali y instalar Docker también en Kali, para que lo tenga en el mismo notebook.
+- [07:28] Yo te sugiero que lo hagas en tu Kali, no lo hagas en tu computador, en Docker de escritorio, de Windows, no, hazlo en Kali, tú no vas a poder hacer los accesos, ¿ya?
+- [07:39] Por eso, me refiero a que entonces, yo tengo en el notebook instalado Docker, pero tengo que entrar acá y volver a instalar Docker, pero desde Cali, ¿no?
+- [07:47] Correcto.
+- [07:48] ¿Esto es?
+- [07:48] Sí.
+- [07:51] Ya va.
+- [07:52] Dale.
+- [07:53] Entonces, lo primero que vamos a hacer, adivinen qué es, actualizar el tema de lo que son los repos, ¿cierto?
+- [08:00] Instalamos los repositorios, se va a cargar un ratito, está ligeramente actualizado, así que debe ser bastante rápido, eso siempre es importante.
+- [08:11] Así que, bueno, ahí va a demorar un poquito, pero esperemos un ratito.
+- [08:18] Ahí ahorita va a terminar.
+- [08:44] Quedarle un tiempo.
+- [08:45] Según mi conexión puede demorar un poquito.
+- [08:47] En el caso de ustedes puede ser que demore mucho menos.
+- [08:50] Así que, eso es lo primero.
+- [08:55] Luego de eso tienen que poner sudo apt install menos idocker.io
+- [09:00] Eso es lo primero que van a tener que ejecutar.
+- [09:04] Y se va a empezar a instalar.
+- [09:07] En este caso, está bastante rápido, porque yo ya instalé Docker.
+- [09:12] Sin embargo, en el caso de ustedes, puede ser que demore unos segundos, unos minutos más, dependiendo de su conexión a internet.
+- [09:17] Sin embargo, hasta ahí, ustedes ya probablemente han...
+- [09:23] Si llegaron a esta parte, van a simplemente llegar sin errores.
+- [09:28] Si llegan sin errores a esta parte, no hay ningún problema.
+- [09:31] Ok, ahora bien, para habilitar Docker tienen que ejecutar un comando que se llama sudo systemctl enable docker now y lo que dice aquí es levantar y habilitar el servicio de Docker, por ende, ahí estaríamos, check.
+- [09:53] ¿Cómo nosotros validamos que se haya ejecutado correctamente? Bueno, hacemos un systemctl status docker y vamos a tener que está activo. Esto creo que ya lo saben, no sé si lo hemos visto, pero simplemente es un repaso bastante general con respecto a esto, ¿cierto?
+- [10:09] Y por último, como podemos saber, hacemos un docker version para poder saber, no, así no era, docker version, version, version, y me va a dar la versión del docker, entonces tengo el camera que está corriendo y me muestra la versión, por ende, de alguna forma, no está valido, recontravalido que el docker está totalmente instalado.
+- [10:36] Y si por eso no fuese suficiente, hacemos un docker round corriendo la aplicación Hello World para que de alguna manera validemos de que el docker funcione correctamente.
+- [10:47] Si hacemos un docker ps.menos a, me permite saber un poco la historia de cuáles han sido las últimas ejecuciones del docker.
+- [10:54] Y me voy a acá, ¿ven? Me voy a acá y se dan cuenta que hace 7 segundos yo corrí el docker, por ende está todo... está bien, todo está bien, así que no hay nada como se llama...
+- [11:06] Uy, se quedó pegado, se quedó pegado. No hay nada como se llama que... no hay nada nuevo, por decirlo así. Vamos a limpiar de nuevo la pantalla.
+- [11:20] Ok, y ahora lo que vamos a hacer es descargar las máquinas que hemos venido ejecutando, o sea, que tenemos, y las vamos a ejecutar aquí.
+- [11:31] Lo que tienen que hacer es copiar el link en el navegador, esperá un poquito, ok, y...
+- [11:47] Está medio lento esto, pero bueno, démosle un rato de chance para que funcione.
+- [11:57] Como que extraño. Me quedo medio pegado, pero bueno. Como que quedo pegado por arriba y no me responde.
+- [12:35] Sí quedo pegado.
+- [12:42] No, quedo pegado. Debe reiniciarlo de nuevo. Quedo pegado, ¿eh? Vamos a reiniciar.
+- [12:52] Vamos a apagar la máquina, a ver, cancelar. Ya quedo pegado. Vamos a reiniciar de nuevo la máquina para ver que funcione todo bien.
+- [13:32] Se quedó pegado y yo nunca más abrió.
+- [13:35] Está remisando.
+- [13:41] Demos una chance.
+- [14:09] Hay que tener paciencia que tengo un computador en medio lento.
+- [15:23] Ahí va a estar abriendo.
+- [15:25] Vamos a aprovechar y ver las máquinas que están vulnerables.
+- [15:31] Copiamos.
+- [15:34] Vamos a esperar a que cargue bien.
+- [15:38] Y entonces primero vamos a abrir el navegador.
+- [16:14] Aprovechando, y vamos a descargar al tiro las dos máquinas que tenemos aquí, ¿ok?
+- [16:31] ¿Cierto? Y le damos control, pegar, eso.
+- [16:35] Y va a llegar inicialmente en otra máquina, pero bueno, ahí vamos, chiquito.
+- [16:41] Así que, eso.
+- [16:43] Y lo que vamos a hacer ahora es que vamos a bajar estas dos máquinas que son las que vamos a ver el día de hoy.
+- [16:49] Descargar, obsesión, ¿cierto?
+- [16:51] Va a lanzar virus, va a preguntar si de alguna manera quieren que lo descarguemos, le damos descarga de todos modos y aplicamos lo mismo para el otro.
+- [17:02] La parte buena es que va a descargar bastante rápido, descarga de todos modos.
+- [17:12] Y ya está.
+- [17:28] Y lo vamos a... no, cerrar no, tiene que terminar de descargar, va a tomar unos segundos para que termine de descargar, no debe de tomar más de todo.
+- [17:59] La parte de Dockers la tienen clara, ¿cierto? No hay ninguno que tenga un problema con respecto a eso.
+- [18:05] Entendería que está claro.
+- [18:08] ¿Sí? Se escucha bajito.
+- [18:11] Ah, yo disculpo. Consulta, eh...
+- [18:15] O sea, las aplicaciones que está mostrando, ¿esas las va a subir también?
+- [18:19] ¿O ya están subidas dentro del... para hacer el ataque de fuerza bruta?
+- [18:28] No entendí. Las aplicaciones ya se las compartimos. Están en el driver.
+- [18:32] Ah, bien. Eso.
+- [18:34] Eso era, vale, gracias.
+- [19:06] Entonces, recuerden que tenemos una carpeta de descargas, vamos a ir a descargas, tenemos vacaciones, lo primero que vamos a hacer es descomprimir el archivo, entonces ponemos un zip, vacaciones, y le vamos a descomprimir, porque todos tienen un zip, ok, eso es lo primero, ahí estamos, vacaciones, punto tar y el autodeploy.
+- [19:42] ¿Qué tengo aquí? Por un lado tenemos el .tar, que es la aplicación, por el otro lado tenemos el autodeploy, que es el script de levantar y despegue de la aplicación.
+- [19:55] Así que lo que vamos a hacer para poder levantar la aplicación es un sudo bash autodeploy.sh vacaciones.tar.
+- [20:04] ¿Ya? Un punto interesante aquí es que ven que el autodeploy y el vacaciones está en negrita, eso es clave, porque de alguna manera si está en negrita es porque lo está reconociendo y porque de alguna manera identifica la carpeta del archivo en ejecutable, ¿ok?
+- [20:21] Si esto saldría en minúscula y no en negrita, probablemente va a tener algún tema de reacción, de sintaxis, entonces es importante que ustedes puedan tener esa consideración, ¿ok?
+- [20:34] Y aquí se va a levantar la maquina. Vamos a esperar un ratito, yo entendería que no debiese demorar mucho, ¿ya? Y quizás de repente como para poder ir avanzando, explicarle un poquito el tema de lo que es estas etapas o lo que vamos a ver hoy, ¿ya?
+- [20:57] En el sentido de que lo que vamos a ver hoy es un poquito como la forma o los métodos que un pentester realiza.
+- [21:08] En el sentido de que podemos encontrar distintos tipos de etapas.
+- [21:14] La parte de reconocimiento, la parte de numeración web, que lo habíamos visto,
+- [21:18] el tema de ataque de fuerza adulta, que es lo que dice un compañero.
+- [21:21] Poder hacer una especie de pivote con las cuentas, poder escalar privilegios.
+- [21:25] Y quizás de repente en esa parte de escalar privilegios ver cómo algunos lenguajes de programación y algunas configuraciones a nivel de la aplicación hacen que pueda de alguna manera ser mucho más vulnerable la aplicación.
+- [21:42] No sé si recuerdan que nosotros vimos, inicialmente, el primer módulo, que según cómo se llama el tipo de vulnerabilidad, uno podía escalar privilegios, uno podía de alguna manera acceder al grupo.
+- [22:02] Aquí vamos a ver algo parecido, y va a ser interesante.
+- [22:06] Tengo un segundo, vamos a encontrar, ha salido algo nuevo que me quedó medio ahí perdido.
+- [22:16] Ah, sí, eso.
+- [22:18] Ya, cuando lleguemos a esta parte, vemos que entregan una IP, que es la 172.17.02.
+- [22:28] Es la IP de la aplicación, ¿ok?
+- [22:29] No vamos a tocar nada más, porque si tocamos algo aquí, probablemente la aplicación se va a caer.
+- [22:34] Así que lo que vamos a hacer es irnos a otro terminal, ¿ok?
+- [22:42] Y en este caso, lo primero que vamos a hacer es un...
+- [22:47] ¿Alguien sabe probablemente qué tendríamos que hacer aquí?
+- [22:50] ¿Alguno de ustedes que de repente, no sé si tiene más curiosidad con respecto a los temas de la testa?
+- [22:57] ¿Alguien tiene alguna idea?
+- [23:01] ¿Alguien se le ocurre qué podríamos hacer si tenemos esta IP?
+- [23:03] Lo primero que podríamos hacer es un ping, quizás, para poder ver si está funcionando la máquina, ¿cierto? De manera local.
+- [23:11] Podría hacer un escaneo de puerto, para ver si la máquina, o qué puerto es el puerto para la conexión.
+- [23:17] ¿Cómo haríamos eso?
+- [23:19] Ponemos un NMAP hacia la máquina.
+- [23:22] Ya, ¿quién te enseñó eso?
+- [23:24] El aprendiz.
+- [23:26] Bueno, 172.000, ¿cierto? Vamos a hacer un NMAP.
+- [23:30] En este caso, lo que yo estoy haciendo, simplemente, ejecutando esta herramienta, y diciéndole, oye, compadre, pásame para el IP cualquier tipo de puerto, servicio y subversión.
+- [23:45] Eso como en sencillas palabras.
+- [23:47] ¿Hay NMAP más elaborados? Sí, hay NMAP mucho más elaborados, pero para efectos de esta práctica, yo creo que no es necesario.
+- [23:54] Y uno podría hacer un chorizo de código que me mostrará mucho más información.
+- [23:59] Sin embargo, para efectos de este ejercicio, ¿cierto?
+- [24:02] No es necesario tanto, pero sí uno pudiese hacer mucho más complejo, como por ejemplo, este de aquí.
+- [24:11] Yo lo tengo aquí anotadito, no lo voy a tocar todo porque en verdad me complica.
+- [24:19] Así que vamos a ponerle aquí este.
+- [24:21] Y este, por ejemplo, tiene mucha más información.
+- [24:24] ¿Cierto? Y básicamente me va a mostrar también muchos más datos, ¿ya? O sea, un poco más de detalle, por ejemplo, información sobre el cifrado, perdón, ILSCH, HOSKI, por ejemplo, me va a salir más información con respecto al puerto 80, me va a salir información con respecto a los puertos que están abiertos, al protocolo, al servicio, a la versión del servicio, ¿cierto? A la MAC también.
+- [24:48] Son cositas más, son cositas más, un poco más avanzadas que se dan cuenta en el comando de arriba no me mostró, ¿ya?
+- [24:54] ¿Uno pudiese jugar con este enmap? Sí, pudiese jugar con este enmap.
+- [25:01] Sin embargo, para efectos de este ejercicio, en realidad cualquiera de los dos sirve, pero si se dan cuenta, uno puede cambiar un poquito ahí el detalle de la información que le da.
+- [25:13] Ahora bien, vamos a ir jugando un poquito. Vamos a... vamos a botar el... ¿ya?
+- [25:22] La pregunta para ustedes, ¿qué cosa ven dentro de lo que es esta IP? ¿Qué ven? ¿Qué observan?
+- [25:31] Creo que se puede apreciar lo que es el cifrado del cifrado, también la MAC del sistema de servicios, el puerto que se está utilizando y está abierto, y tenemos dos puertos, tenemos el 22 y el 80.
+- [26:07] Perfecto, ¿del puerto 80 qué podemos sacar?
+- [26:10] La página web.
+- [26:11] Bueno, esto significa que el IP probablemente es una página web, ¿cierto?
+- [26:16] Ya, entonces vamos a hacer, bueno, hay dos caminos en realidad, pero vamos a ejecutar, vamos a hacer dos, vamos a hacer las dos, ¿ya?
+- [26:29] Para no complicarnos.
+- [26:31] El primero es hacer una numeración web, pero sabiendo que tenemos el puerto 80, ¿cierto?
+- [26:35] Y un servicio Apache, que es HTTP, vamos a hacer un pull, ¿ya?
+- [26:40] Y me va a decir que dice, interesante, dice, Juan, para Camilo, te he dejado un correo que es importante.
+- [26:49] O sea, Juan le ha mandado a Camilo, ¿cierto? Un correo que es importante.
+- [26:56] Ahora bien, como también es una web, vamos a ejecutar la página para ver cómo nos va.
+- [27:03] No hay nada. Pantalla blanca, pero es pantalla blanca, no es pantalla de error.
+- [27:07] ¿Qué significa? Que si vemos de repente el código fuente, vamos a poder ver exactamente el mismo mensaje que vimos allá.
+- [27:14] Entonces, ¿qué podemos deducir de esto?
+- [27:17] Podemos deducir que, no sé si era Francisco el que estaba hablando, pero podemos ver que efectivamente tenemos dos usuarios, que es Juan y Camilo.
+- [27:32] Ya. En este caso hasta aquí no hemos visto nada relacionado a una vulnerabilidad, pero lo que va a pasar más adelante va a ser interesante, porque a medida que vayamos explorando cada una de estas etapas, nos vamos a empezar a dar cuenta de las distintas vulnerabilidades que pudiese haber. Así que lo vamos a ir viendo paso a paso.
+- [27:51] ¿Dudas, preguntas que puedan tener? Por favor, meten la cuchara porque es importante. Pregúntenos, ¿ya? Entonces, tenemos esto y ya sabemos de que existen dos usuarios, que existe Juan y que existe Camilo.
+- [28:04] Así que vamos a llamar a nuestra nueva aplicación, a nuestra nueva herramienta que se llama Hydra.
+- [28:13] Y Hydra es una herramienta que de alguna forma permite poder ejecutar un ataque de fuerza bruta vía SSH para poder identificar una contraseña de un usuario en particular.
+- [28:24] Hidra es una herramienta que ya está en bebida dentro de Kali Linux, se puede instalar aparte y tiene una librería, un diccionario de contraseñas para ir probando y ir viendo con cuál puedas acceder.
+- [28:36] Entonces, en este caso, yo voy a ejecutar el siguiente comando, no lo voy a, obviamente, copiar todo porque es bastante largo, pero se los voy a explicar.
+- [28:43] Y lo que tenemos es Hydra, que estoy llamando a la herramienta, tenemos el "-l", que estoy indicando que quiero que sea Camilo, o también podría ser Juan, vamos a poner Camilo para ver cómo nos va.
+- [28:55] Y el "-p", indica un poco la ruta del diccionario, que debe estar instalado previamente dentro de Kali, y que me valide con el SSH, que es el vía de conexión SSH con la IP 172.17.0.2.
+- [29:11] ¿Ya? ¿En este caso estaría bien? ¿Estaría mal? ¿Está bien o está mal? Está mal porque es el 2, así que lo ejecutamos.
+- [29:23] ¿Ok? Y el "-t4", lo que sirve, básicamente es para poder decir que podemos hacer 4 consultas en paralelo.
+- [29:32] ¿Por qué es importante esto? ¿Alguien sabe por qué? ¿Alguien sabe por qué es importante configurar el IDRA para que hagan solamente 4 consultas en simultáneo y no más de 4?
+- [29:43] Porque la quinta consulta envía a otro sueldo, entonces eso hace que a otra persona, o si tienen un sistema monitoreado, pueden saltar la letra.
+- [29:54] Están escaneando el cuerpo.
+- [29:58] Francisco, ¿cierto?
+- [30:02] No separes modismos.
+- [30:32] ¿Es fácil? Pues es que no. Es relativo. Sin embargo, vamos viendo que ya con menos cuatro igual funcionó, no se bloqueó. Eso significa que también hay una medida de control. Porque de alguna manera si yo quise tener consultas, múltiples consultas, ¿cierto? De manera extensiva, igual sería bueno que lo detectara la aplicación de monitoreo.
+- [30:56] Así que eso.
+- [31:26] ¿Qué les dice por dónde ir?
+- [31:30] Probar, intentar entrar.
+- [31:32] Intentar entrar, correcto.
+- [31:33] Y lo que vamos a hacer para entrar es SH, ¿cierto?
+- [31:38] Vamos a poner Camilo, vamos a poner la IP, ¿cierto?
+- [31:41] Y probablemente me va a salir algún error, porque esto siempre pasa, correcto.
+- [31:47] Así que lo que vamos a hacer ahora...
+- [31:50] ¿Segundo tiempo se me olvida la...?
+- [31:53] Limpiar esta cosa.
+- [31:55] Así que vamos a poner aquí, vamos a poner aquí, quiero poner la query, porque aquí, aquí me está saliendo un error, o sea, un error entró con mi amistad, es que usted, su identificación ha cambiado, es por el tema de la llave, SSH, así que como me lo he guiado hartas veces, ya, este, ya estoy ya todo el rato con esto, así que voy a, voy a, hay un comando para poder limpiar eso.
+- [32:20] Yo lo tenía, pero se me olvidó guardarla.
+- [32:30] Pero es algo bien fácil, no es nada del otro mundo.
+- [32:32] Si esto les pasa es básicamente porque ustedes ya hicieron conexión SSH anteriormente y se guardó la llave,
+- [32:38] entonces por eso es importante que también puedan ejecutar este pequeño comando para poder eliminarlo.
+- [32:44] Ya, y se lo voy a compartir por chat.
+- [32:46] Este es un trucazo, sí, en el sentido de que lo voy a dejar aquí y aquí lo vamos a ejecutar para poder también limpiarlo.
+- [32:54] Y se van a dar cuenta que cuando haga el nuevo inicio de sesión va a funcionar.
+- [32:59] Me va a pedir, ¿estoy seguro? Sí, estoy seguro.
+- [33:02] Me pone la password, pone la password, password1.
+- [33:06] Y espero que se estén dando cuenta de que ya hemos identificado algunos problemas y vulnerabilidades con respecto al desarrollo.
+- [33:15] Lo vamos a ir viendo, les pido que ahí me lo vean anotando para poder repasarlo después.
+- [33:21] Ok, probablemente ahí nos conectamos, ¿cierto? ¿Cómo lo validamos? Hacemos un WAMI para validarlo y efectivamente estamos con Camilo.
+- [33:29] Ya, entonces vamos a seguir un poco la ruta.
+- [33:33] ¿Qué es lo que nosotros habíamos visto? Habíamos visto, ¿cierto? Que le había llegado un correo.
+- [33:43] Estamos en Home Camilo, ya, entonces, ¿qué podríamos hacer aquí? Estamos en Home Camilo, podríamos hacer un CD, otro SDS, no, otro PVD, tenemos un Home, un SEM, un BAR, funcionó.
+- [34:13] Entré a la carpeta bar, porque básicamente es como donde están todos los directores.
+- [34:19] Si se dan cuenta que tenemos más información, hacemos un LS y sale...
+- [34:22] Vamos a ponerlo para arriba para que no se...
+- [34:24] Ah, no, no, no, no, no, no, no.
+- [34:27] Ah, sí.
+- [34:29] Un LS, vemos backups, vemos caché, vemos mail, entremos en mail.
+- [34:37] Dice Camilo, entremos a Camilo, y hay un correo.
+- [34:46] Veamos, simplemente para ver.
+- [34:49] ¿Cómo vemos con correo?
+- [34:50] Correo.
+- [34:52] Y dice, hola Camilo, me voy de vacaciones y no he terminado el trabajo que me dio el jefe.
+- [34:59] Por si acaso lo pide, aquí tienes la contraseña.
+- [35:03] Estupendo.
+- [35:05] Pero dice, hola Camilo, esto significa que Juan le mandó ese mensaje a Camilo, ¿cierto?
+- [35:13] Y dice, por si acaso, entonces esta contraseña pudiese ser de Juan, ¿cierto?
+- [35:17] ¿Cómo lo den ustedes?
+- [35:18] Creo que sí.
+- [35:31] Vamos a chequear esto y lo que también voy a hacer, a ver, CAD, como que se dice así, pero voy a intentarlo.
+- [35:47] Tenemos RAD, tenemos Demon's Toast, tenemos Juan, Camilo y Pedro, ¿ok?
+- [35:55] A ver, ¿qué les puedo mencionar con respecto a esto? He ejecutado varias comandos, probablemente estén un poco confundidos,
+- [36:01] pero lo primero que hice fue explorar el directorio de las cosas que tiene Camilo.
+- [36:05] Y me pillé que, de alguna forma, había una ruta, había una carpeta mail, dentro de mail había Camilo, y dentro de Camilo estaba este correo TXT donde salía una contraseña.
+- [36:17] Posteriormente, como segunda validación, lo que hice fue un cat etc password, o passwd, en el cual es la ruta típica para poder saber los sistemas, perdón, los sistemas no, los usuarios, principalmente, del sistema.
+- [36:35] Y me arrojaron todos estos usuarios. No se saben, pero los no-logging son cuentas no-loggeables, probablemente son cuentas de sistema. Tenemos el Bash, que es el root, ¿cierto? El famoso. Y también tenemos dos que son de loggeo, que es el SH, que es Juan, Camilo y Pedro.
+- [36:53] ¿Ya? Lo que podemos ver de esto es que tenemos estos tres usuarios, ¿cierto? Y el resto son casi cuentas de sistema, cuentas de aplicación.
+- [37:04] ¿Ya? Esa es como básicamente la conclusión que podemos sacar con respecto a esta parte.
+- [37:09] ¿Ok? Ahora insisto, esto es un error garrafal, o sea, estamos hablando de que yo no debiese tener ningún tipo...
+- [37:18] Yo, como Camilo, no tendría por qué ejecutar un comando de este tipo y que me diera a todos los usuarios.
+- [37:25] Es un error garrafal, o sea, de configuración de diseño.
+- [37:28] De diseño de la aplicación, de diseño de configuración, que es lo que nosotros hemos venido hablando.
+- [37:34] No lo vamos a ver ahora, en el sentido de que ya hemos tocado este tema, pero ya saben que está ahí el primer índice.
+- [37:42] Entonces, ya tenemos la contraseña y lo que vamos a hacer es que nos vamos a desconectar.
+- [37:48] Y vamos a conectarnos vía SSH, adivinen con quién, con Juan, ¿cierto?
+- [37:55] Juan, 172.17.0.2, me va a salir la password, la password sería, ¿cuál sería la password?
+- [38:08] 2, K, 8, 4, D, B. Y ahí accedí. ¿Cómo valió que accedí? Hago un WAMI y accedí y estoy en un WAMI. Perfecto.
+- [38:26] Ahora bien, otro comando que es importante, y aquí de repente nos estamos pasando un poquito para lo que es, para si pen tester, es aplicar un sudo menos L.
+- [38:35] Eso me permite saber el tipo de permisos que tiene un usuario.
+- [38:40] Y en este caso vemos que Juan tiene la posibilidad de poder ejecutar un comando sin contraseña,
+- [38:50] que se llama BIM Ruby, que es un lenguaje de programación.
+- [38:54] Y eso es un grave error, porque si no permite poder ejecutar ese usuario,
+- [39:03] Puede ser que de alguna manera esa línea de acceso permita evadir y poder escalar privilegios a través de un comando que se llama sudo rubi-
+- [39:21] Bueno, ahí lo voy a copiar, pero este comando me permite de alguna manera escalar privilegios.
+- [39:26] Le doy un enter y, profe, ¿de dónde saco esto? Bueno, les voy a mostrar de dónde lo saco.
+- [39:34] Hay una página, denme un segundo, hay una página que me indica exactamente cuál es la vulnerabilidad en relación al lenguaje.
+- [39:54] Y esto mismo yo lo estoy ejecutando ahora. Ahí se lo voy a compartir también.
+- [40:01] Eso pasa con peor en internet y lo van a encontrar. Y lo ejecutan.
+- [40:08] Hago un whammy y me di cuenta que se quité amplios privilegios. Si hago un sudo-l probablemente estoy... Bueno, ¿ven? Todo es todo. Tengo permiso para todos. Y con eso, muneré la máquina.
+- [40:27] Ahora bien, los que aquí, con dentro del root, ya obviamente puedo hacer absolutamente todo, ¿qué cosas creen que se pudieron haber mejorado dentro de la etapa de desarrollo de esta aplicación?
+- [40:55] Puede, si ya ha accedido propio al, como root, puede verificar los datos que tiene dentro, o las carpetas.
+- [41:05] Sí, sí, también, sí, correcto.
+- [41:09] Ahí, revisando el directorio, puede verse que la página web tiene una base de SQL y eso es lo que ahí puede ver.
+- [41:21] Ahora bien, a ver, hay muchas cosas que están aquí erróneas, y son las que de alguna manera vamos a ver también en el próximo ejercicio, que es como el segundo que vamos a ver después de ese break, y con esto ya damos el acceso a la práctica parcial.
+- [41:33] ¿Cómo ustedes lo tienen que desarrollar en el examen? Aparte de llegar a este punto, que es importante que puedan llegar al RUT, ¿cierto?
+- [41:42] También tienen que utilizar una analogía enfocada a lo que es el desarrollo de la aplicación, porque esto es desarrollo seguro, ¿cierto?
+- [41:48] Y tenemos muchas cosas que mejorar. El funcionamiento de archivos sensibles, lo que hemos visto arriba, los usuarios, directorios, que también es sensible, ¿cierto?
+- [41:59] Tenemos también el tema del almacenamiento de credenciales en texto plano, que fue lo que dijo el compañero por el chat, que no debiese estar expuesto en ningún lado, ¿cierto?
+- [42:10] Contrasañas débiles, autenticación por contraseña en SSH, ¿cierto?
+- [42:15] Permiso excesivo de ejecución, ¿cierto? Por el tema de lo que era el Ruby, ¿cierto?
+- [42:21] Tema de, pues, yo poder ejecutar el sudo, no debiese haber yo podido tener que ejecutar el sudo, ¿ya?
+- [42:26] Entonces, es sumamente importante esas cositas que hemos ido viendo.
+- [42:31] Y eso es lo que yo espero que en el informe ustedes lo puedan identificar como las vulnerabilidades y también medidas de control.
+- [42:38] ¿Ya? Hasta aquí.
+- [42:40] ¿Dudas, preguntas, consultas?
+- [42:49] Arquitectura también, lo que dice Hugo.
+- [42:52] Perfecto.
+- [42:53] Ok, vamos a dar un break de 5 minutos y volvemos con la segunda máquina.
+- [42:59] ¿Vale?
+- [43:00] Volvemos.
+- [43:42] Atención, marca ubicada, uso de la máquina. Deja a los demás con nosotros.
+- [50:32] Mientras tanto voy entrando aquí a poder eliminar los archivitos que actualizamos y vamos a dejarla de Obsession.
+- [50:45] Y nos queda solamente Obsession.
+- [50:49] Ok, perfecto.
+- [50:51] Hacemos clic en el cable, hacemos un Clear y vamos a también copiar de nuevo, cerrar la sesión de SSH para limpiarla.
+- [51:03] Ok, tenemos así la máquina, ¿qué es lo que hacemos?
+- [51:04] Bueno, ya lo sabemos, así que vamos a un zip, descomprimir.
+- [51:15] Y tenemos los dos archivitos, ¿cierto? Perfecto.
+- [51:25] Y lo que vamos a hacer ahora es... ¿Qué hacemos ahora? El autodeploy.
+- [51:29] Entonces ponemos sudo bash autodeploy, ¿cierto?
+- [51:33] Pero obviamente vacaciones... ¿Se ven que vacaciones no sale con minúscula?
+- [51:37] O sea, con, perdón, con negrita es porque ya no existe el archivo, ya no lo reconoce, ya no lo encuentra.
+- [51:42] Entonces ponemos obsesión.
+- [51:45] Vamos a dar cuenta que sí va a funcionar.
+- [51:46] Y levantamos la máquina para pedir la diseño de Kali.
+- [51:50] Y va a desplegar la maquina, ¿ok?
+- [51:53] Le devuelve unos segunditos para que pueda pasar.
+- [52:05] Hasta el momento aquí le va apareciendo este laboratorio.
+- [52:07] No sé si recuerden, no sé si les había dicho que íbamos a hacer esto, pero bueno, no se preocupen ya que no queda casi nada de asignatura.
+- [52:15] De alguna manera tienen que...
+- [52:20] Bueno, ahí ve que Francisco también manejaba bastante estos conceptos, así que probablemente él lo debe tener también.
+- [52:26] Más claro que algunos, pero es un tema de práctica.
+- [52:29] Ahora bien, recuerden que estos pasos son de alguna forma sugeridos por esto, hay más formas de poder explotar estas máquinas, ¿ya?
+- [52:39] No solamente hay una sola guía, pero eso va a ser que las máquinas, que te digan lo que más gustan.
+- [53:03] Vi que funcionó, así que vamos a un poco avanzar y, ¿qué es lo primero que hacemos?
+- [53:12] Hacemos un... el mapa, o la del IP, como que es la misma, ¿no?
+- [53:19] Es la misma.
+- [53:22] Y para estos efectos vamos a hacer el mismo emap, el mismo código, pero insisto, pueden ejecutar una u otra, la verdad es que miren, ahí nos entregan más información.
+- [53:39] O pueden ejecutar el famoso, este es muy muy muy información, vamos a hacer un emap más y vamos a ver ahí como nos va, vale, ya, ahí está.
+- [53:57] Entonces la diferencia que tenemos en relación a la laboratoria anterior es que tenemos este que es un servicio FTP, entonces ya tenemos otro servicio que también es inseguro, tenemos el servicio HTTP, que por lo que veo aquí también es lo mismo,
+- [54:11] Y tenemos también lo que es el FTP.
+- [54:18] Lo que vamos a hacer ahora, y por qué es necesario hacerlo, porque aquí por lo que veo hay un servicio HTTP, es un FTP y vamos a hacer un CUR, simplemente porque quiero ver que haya, nada más.
+- [54:32] Ok, vemos que hay un montón de información, así que lo que vamos a hacer ahora, vamos a ir un poquito hacia arriba, cierto, que veo que hay una página, y vamos a entrar a la página.
+- [54:55] Probablemente el caché se debe mantener, pero no hay nada como ingresar en una ventana privada, poner lo mismo, y, ah, interesante, tenemos un sitio web, que es de asesoramiento garantizado para que uno se ponga robustito.
+- [55:10] Y vemos que dice que voy a comprar el Rusoski, hay un correo ahí, ¿cierto?
+- [55:15] Y hay... y hay ataques de aquí.
+- [55:18] Ya, bueno, ya menos que sé que es una parida.
+- [55:22] Creo que vamos a cerrar esto, y vamos a cerrar esto, y vamos a ver aquí cómo nos va con esto.
+- [55:32] Así que como es una página, vamos a hacerle... vamos a llamar a otra herramienta que se llama Godboxter.
+- [55:39] ¿Qué significa esto?
+- [55:40] Esto es una herramienta de reconocimiento de directorio. En este caso, nosotros estamos generando la herramienta y estamos diciendo, por favor, herramienta, encuéntrame todos los directorios de esta ruta.
+- [55:56] Y también funciona vía una biblioteca. Así que lo vamos a ejecutar para ver cómo nos va.
+- [56:01] Y aquí tenemos la ejecución, ¿cierto?, en relación a esta URL, y encontró, bueno, encontró ahí, digamos, 10 segundos de ejecutarse, y este es básicamente la ruta, la biblioteca, el diccionario, y encontramos todos los directorios en relación a esto.
+- [56:20] Tenemos ahí un status, el status de error, 301 que respondió, tenemos esto, el 301 también respondió, tenemos esto, un index que también respondió, ¿cierto? Y tenemos un server status que es este.
+- [56:34] Por lo que veo, hay dos cosas importantes, que es el backup y el importante. Vamos a abrir cada uno. Abrimos este y abrimos este. A ver cómo nos va. Tenemos el backup y tenemos el importante.
+- [56:46] ¿Cierto? Ya, ahora muy importante, SigoMD, habla sobre el manifiesto del hacker, uno o más hace que otro de hoy están en el chat, bueno es un mensaje que por ahora no explico mucho, y el segundo, que es el backup, dice, usuario para todos mis servicios, Rusoski, mmm, interesante, interesante, entonces, mmm, dice que es Rusoski,
+- [57:21] Y creo que ya identificamos el usuario, ¿cierto?
+- [57:26] ¿Qué es lo que vamos a hacer ahora, chicos?
+- [57:30] ¿Qué es lo que tendríamos que hacer?
+- [57:39] Un IDRA.
+- [57:44] Y lo que vamos a comprobar ahora es en base al nombre.
+- [57:49] Rusos, ¿sí?
+- [57:51] Rusos.
+- [57:57] Para ver cómo nos va.
+- [58:00] ¿Vale?
+- [58:00] Y aquí hemos ejecutado la misma herramienta, hemos ejecutado...
+- [58:04] En realidad, si se dan cuenta, son los mismos pasos.
+- [58:07] Como tal.
+- [58:08] Lo que varía un poquito quizás es alguna forma de estructura de cómo se presenta el comando, pero con esto en verdad lo vamos a utilizar sin ningún problema.
+- [58:20] Aquí, de momento, sigue ejecutando el ataque de fuerza bruta.
+- [58:25] Ya, por lo que veo, este probablemente va a demorar un poquito más, porque estoy viendo que todavía no termina.
+- [58:31] Ya, pero hasta aquí, en cierta forma, es como, de alguna manera, vemos que existen muchas brechas de seguridad con respecto al tema de directorios, ¿cierto? El tema de las contraseñas también, que son muy débiles, así que es sumamente importante que ustedes lo puedan tener mapeado.
+- [58:51] Ok, así que eso, todavía no termina, está cargando, así que vamos a esperar que esto funcione, todavía está cargando, todavía no carga, ahí está, ¿vieron que terminó?
+- [59:50] Buena pregunta, Reinaldo. No, no siempre. Depende mucho de la máquina que pueda tener la IP, pero la IP siempre.
+- [01:00:00] Se les da la herramienta, cuando ustedes ejecutan tal imagen, les va a dar el IP.
+- [01:00:05] Entonces, ustedes tienen que trabajar con ese IP básicamente.
+- [01:00:08] Para que lo tengan mapeado, no es que sea aleatorio.
+- [01:00:13] La IP que está aquí.
+- [01:00:17] Ahí sale el IP. Máquina de desplegadas, su versión de IP es esta.
+- [01:00:21] Así que ahí lo van a poder ver.
+- [01:00:23] Entonces, me voy para acá, me voy para acá.
+- [01:00:28] Y podemos ver que tenemos lo mismo con un Rusoski, así que ¿qué hacemos? Un SSH rápidamente, ponemos un Yes, la contraseña que en verdad está muy fácil de poder craquear.
+- [01:00:50] Y ahí estamos conectados con Rusoski, hacemos un click para levantar, hacemos un whammy para validar, estamos con el usuario Rusoski.
+- [01:00:59] ¿Qué es lo que tenemos que hacer? Adivinen.
+- [01:01:00] Sudo menos R para poder ver los permisos y aquí es cuando encontramos nuevamente algunas vulnerabilidades con respecto a lo que es el BIM.
+- [01:01:14] El BIM de alguna manera permite poder nuevamente ejecutar root sin necesidad de contraseña.
+- [01:01:21] Esta vulnerabilidad también es muy clásica y también la podemos encontrar dentro de lo que es GTFobins.
+- [01:01:31] Vamos a buscar de nuevo, un segundo que lo estoy buscando.
+- [01:01:38] Aquí también tenemos otra vulnerabilidad.
+- [01:01:41] Ejecutamos todo este comando y de alguna manera con eso, bueno, escalamos privilegios, básicamente.
+- [01:01:49] Entonces vamos a ejecutar este comando de aquí, que es este, y probablemente ya nos olvidamos y somos señores de todo, ¿cierto?
+- [01:02:11] Estamos en root y podemos ver los documentos, podemos ver los proyectos, ¿cierto?
+- [01:02:16] Y podemos hacer lo que queramos, como tal, tenemos credenciales, ¿cierto?
+- [01:02:23] Podemos saber, CAD, a ver, a ver, CAD.
+- [01:02:27] Real, DMD, salen más cositas ahí, a ver que están aquí en el cat, cat, strong, credentials.py, salen más de tres variables, salen un poquito más de cositas pero en verdad nada relevante.
+- [01:02:56] Y hasta aquí hemos escalado a privilegios también.
+- [01:03:41] Hace algo de... algo que se pueda mostrar en un segundo.
+- [01:03:47] A ver, a ver, ¿qué es esto?
+- [01:03:58] Bueno, básicamente salió una chica en inteligencia artificial, es un race de YouTube, ya, pero ahí ustedes lo podrán ver, si ustedes llegan a esa parte pueden verlo en sus casas, es un secreto.
+- [01:04:09] Pero, con este ejercicio ya básicamente sabemos que podemos escalar privilegios bajo una vulnerabilidad que también está dentro de las bibliotecas de vulnerabilidad, de todo esto que les compartí, y lo que sabemos también son muchas cosas.
+- [01:04:22] El acceso de FTP, que es inseguro, obviamente, porque sabemos que es un protocolo no cifrado, configuraciones por defecto, débiles, podemos extraer nuevamente el tema de los directorios, podemos también saber ejecutar ciertos permisos con sudo,
+- [01:04:43] Directorio sin ocultar absolutamente nada, ¿cierto? Tenemos muchas cosas, muchas cosas que se pueden ocultar. A ver, ¿no? Por ejemplo, aquí sí podemos ocultar. Bueno, aquí estamos con sudo, con sudo ya podemos hacer todo en barba.
+- [01:04:58] Hmm, interesante. Ya, pero bueno, nos gustamos sudo. Entonces, es eso. Aquí deberíamos poder hacerlo, de repente es parte de lo que, de la configuración que ya está... Eso sería. ¿Dudas, consultas, chicos? Se ve un poco fácil, ¿no?
+- [01:05:31] Profe, y usted mandó un link, y en ese link es donde aparece el nombre de las vulnerabilidades que estamos identificando, ¿no? O las vulnerabilidades...
+- [01:05:40] Ah, sí, sí, correcto, sí, sí, correcto.
+- [01:05:42] Es que venía escuchando más que viendo porque el cero no lo graba en nada, la verdad.
+- [01:05:47] Ya, no, tranqui. Ahí me da la gracia de nuevo.
+- [01:05:50] Tengo que pasar varios días para hacer el trabajo, pero sí, está en el link.
+- [01:05:54] Entonces, chicos, nos vamos a el parcial.
+- [01:05:57] ¿De qué trata el parcial?
+- [01:05:59] La verdad que está bien facilito, pero tiene algunas consideraciones importantes para lo que es la prueba.
+- [01:06:08] Así que denme un segundo y voy a alinearme con esto.
+- [01:06:11] Tenemos la página, tenemos la máquina, la vamos a cerrar, apagar la máquina, vamos a habilitar la parte del parcial,
+- [01:06:33] Y dijimos que íbamos a dar hasta el día jueves, así que hasta el día jueves está disponible.
+- [01:06:47] Evaluación parcial número 3, ¿ok? Número 3.
+- [01:07:08] Llevo un segundo, llevo un segundo que estoy tratando de...
+- [01:07:35] Y vamos a configurar para que sea para el día jueves.
+- [01:07:38] Por favor, fíjense si este es jueves 26, perfecto, no permitir entrega atrasada, guardar, excelente, ya, desarrollo del formato, no, esto tampoco, ya, un segundito, listo, me dicen si pueden abrir el parcial 3, entonces, listo, listo, ya, entonces tenemos, tenemos, tenemos, tenemos, tenemos, tenemos, tenemos, tenemos, ya.
+- [01:08:31] A ver, les voy a explicar el parcial, así que mucha atención.
+- [01:09:03] Levantaron la máquina y posteriormente la explotaron.
+- [01:09:09] Una identificación de las vulnerabilidades con respecto a la aplicación y cómo mejorarían esas vulnerabilidades.
+- [01:09:19] Y una breve conclusión.
+- [01:09:22] Eso es lo que tiene que venir en la prueba.
+- [01:09:25] Una estructura de informe, una estructura sobre los criterios, pero tiene que ser una estructura del informe.
+- [01:09:33] Bien, ustedes deben decir, profe, ¿hay una pauta? No, no hay una pauta.
+- [01:09:38] Ustedes tienen que hacerlo y tienen que entregarlo por el AVA.
+- [01:09:43] Si ven en la parte del AVA, ya está disponible la cajita para que puedan subir, ¿cómo se llama?, el examen.
+- [01:09:53] Número uno, si me lo entregan en una estructura que no sea uniforme, tienen un uno.
+- [01:09:57] Si me entregan una captura de pantalla que esté cortada, tienen un uno.
+- [01:10:03] Si no me explican cada una de las imágenes que ustedes me evidencien de que efectivamente hayan hecho la actividad, tienen un 1.
+- [01:10:10] Y si les falta alguna recomendación, o sea, perdón, si se olvidan de la recomendación, si se olvidan del punto de las vulnerabilidades,
+- [01:10:17] o si se olvidan del punto de la conclusión, les voy a bajar un punto por cada una de esas cosas que de alguna manera no estén.
+- [01:10:25] Y esto con el propósito de que de alguna manera podamos trabajar y puedan ir desarrollando el tema de seguir instrucciones.
+- [01:10:34] Creo que durante todo el semestre hemos tratado de reforzar el tema de seguir instrucciones, captura de pantallas completas, pero sobre todo la parte de seguir instrucciones.
+- [01:10:44] Y en esta última etapa vamos a simular, entre comillas, un poquito que estamos en un entorno laboral y que de alguna manera yo soy su jefe y le estoy pidiendo hacer este análisis.
+- [01:10:54] ¿Ok? Así que es básicamente eso. ¿Pueden preguntarme consultas o dudas? Sí, ningún problema, tienen hoy día, tienen mañana, tienen pasado, ¿cierto? Pero si me escriben el día jueves a las 10 de la noche, ¿cómo se llama? Eso tampoco va a valer porque entiendo que están haciendo el trabajo a última hora.
+- [01:11:11] Sé que todos tenemos, ¿cómo se llama?, trabajo, mucha pega, compromisos, sin embargo, esta prueba está pensada para hacer durante clase, o sea, cerca de tres horas aproximadamente, pero en este caso yo lo estoy dando cuatro días, por ende no debí entender ningún problema.
+- [01:11:27] Si te dan el trabajo con retraso, tienen un 1 y si tienen que justificarlo, tienen que de alguna manera, ¿cómo se llama? Justificarlo en coordinación y posteriormente si me llega la confirmación a mí, les puedo aceptar la prueba.
+- [01:11:45] Pero en este caso, creo que todos somos adultos, ¿cierto?, responsables y de alguna manera no debéis tener ningún contratiempo en poder ejecutar la actividad, ¿ya?
+- [01:11:56] Que en verdad es muy sencilla, yo creo que si hacen estas primeras dos prácticas de estas dos máquinas, la verdad es que la tercera la van a hacer literalmente en 15 minutos y en un informe les va a tomar quizás media hora.
+- [01:12:10] En una hora como máximo tienen todo el trabajo hecho, ¿ok?
+- [01:12:13] Entonces, bien, hagamos otro repaso. Tienen que vulnerar la máquina vorazubara y plasmarlo en un informe con una introducción. La estructura y el diseño de ustedes pueden hacerlo como ustedes quieran, sin embargo, la estructura del informe es una introducción, una carátula, una introducción, el desarrollo de levantar la máquina, el desarrollo de vulnerarlo, pantallas completas, explicaciones por cada una de las imágenes,
+- [01:12:42] Y finalmente, que ustedes me tengan que demostrar a mí que efectivamente hicieron el trabajo. Capturas entrecortadas, no las voy a hacer valer, van a tener, ¿cómo se llama? Los voy a descontar, porque no me evidencia que efectivamente ustedes hicieron el trabajo.
+- [01:12:58] Posterior a el desarrollo, tienen que identificar las vulnerabilidades y de ahí cuáles serían las recomendaciones y controles de mejora que quieran tener.
+- [01:13:08] Si cumplen, y una conclusión, si cumplen todos esos hitos, la verdad es que no van a tener ningún problema y el trabajo es hasta el día jueves 26 hasta las 23 y... 23, 50 y... no, sí, 59.
+- [01:13:22] Así que eso, ¿ok? Para que lo tengan mapeado. ¿Alguna duda? ¿Alguna consulta?
+- [01:13:36] Profesor, entonces la prueba solo es cañar la última máquina. ¿Bora su guarda?
+- [01:13:41] Sí. Bueno, por lo que veo quedó bastante claro. Así que, da, lo dejamos hasta aquí. Y nada, que tengan muy buen fin de semana.
+- [01:13:58] Exito en la prueba, yo creo que está bastante sencillito, no debes entender ningún problema, y otra parte también importante es que ya terminamos las clases, sin embargo, la próxima clase, que es el 31, si no me equivoco, 30, nos juntamos para poder explicarles el examen, ¿ok? Así que, no vemos el próximo, no es igual.
+- [01:14:19] Y si eso es todo, que estén bien y exitos en la prueba, que la verdad es que está bien sencillito.
+- [01:14:27] Igualmente, profe, muchas gracias.
+- [01:14:28] Gracias.
+- [01:14:29] Vale, cuídense, que estén bien.
+- [01:14:35] Chao, profe, gracias.

@@ -1,0 +1,11 @@
+{
+  "cabecera": "#5D6D7E",
+  "columnaN": "#F4F6F7",
+  "estados": {
+    "En QA": "#D4E6F1",
+    "testeado y listo": "#D5F5E3",
+    "Codeado sin revision": "#FCF3CF",
+    "Pendiente de codigo": "#FADBD8",
+    "Pendiente de dato": "#E8DAEF"
+  }
+}

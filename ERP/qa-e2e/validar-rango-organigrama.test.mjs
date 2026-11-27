@@ -18,7 +18,36 @@ function getRangoCargo(c) {
   return 3;
 }
 
-function validarRangoAlGuardar(cargo, todos, nivelRama) {
+function ramaIdDeCargo(cargo, ramas) {
+  if (cargo.ramaId) return cargo.ramaId;
+  const hit = ramas.find((r) => r.codigo === cargo.rama || r.id === cargo.rama);
+  return hit?.id ?? null;
+}
+
+function esRamaAncestroDe(ancestroId, hijoId, ramas) {
+  if (!ancestroId || !hijoId) return false;
+  if (ancestroId === hijoId) return true;
+  let cur = ramas.find((r) => r.id === hijoId);
+  const seen = new Set();
+  while (cur?.padreRamaId) {
+    if (cur.padreRamaId === ancestroId) return true;
+    if (seen.has(cur.padreRamaId)) break;
+    seen.add(cur.padreRamaId);
+    cur = ramas.find((r) => r.id === cur.padreRamaId);
+  }
+  return false;
+}
+
+function padreCargoEnAreaPermitida(cargo, padre, ramas) {
+  if (cargo.rama && padre.rama && cargo.rama === padre.rama) return true;
+  if (cargo.ramaNombre && padre.ramaNombre && cargo.ramaNombre === padre.ramaNombre) return true;
+  const cargoRamaId = ramaIdDeCargo(cargo, ramas);
+  const padreRamaId = ramaIdDeCargo(padre, ramas);
+  if (cargoRamaId && padreRamaId) return esRamaAncestroDe(padreRamaId, cargoRamaId, ramas);
+  return false;
+}
+
+function validarRangoAlGuardar(cargo, todos, nivelRama, ramas = []) {
   const raw = cargo.rango ?? cargo.nivel;
   const r = typeof raw === 'number' ? raw : parseFloat(String(raw ?? ''));
   if (raw === '' || raw == null || Number.isNaN(r)) {
@@ -28,11 +57,15 @@ function validarRangoAlGuardar(cargo, todos, nivelRama) {
   if (nivelRama > 1 && r < 2) {
     return 'Fuera de Dirección General no se usa Rango 1. Use 2 o superior.';
   }
-  const mismaRama = (c) => c.rama === cargo.rama || (!!cargo.ramaNombre && c.ramaNombre === cargo.ramaNombre);
+  const mismaRama = (c) =>
+    (cargo.rama && c.rama === cargo.rama) ||
+    (!!cargo.ramaNombre && c.ramaNombre === cargo.ramaNombre);
   if (cargo.padreCargoId) {
     const padre = todos.find((c) => c.id === cargo.padreCargoId);
     if (!padre) return 'El superior (padre) indicado no existe.';
-    if (!mismaRama(padre)) return 'El superior (padre) debe pertenecer a la misma rama.';
+    const padreOk =
+      ramas.length > 0 ? padreCargoEnAreaPermitida(cargo, padre, ramas) : mismaRama(padre);
+    if (!padreOk) return 'El superior (padre) debe pertenecer a la misma area o a un area superior.';
     const rPadre = getRangoCargo(padre);
     if (!(r > rPadre)) {
       return `El rango (${r}) debe ser mayor que el del superior «${padre.nombre}» (Rango ${rPadre}).`;
@@ -122,16 +155,57 @@ const todos = [ger, jef];
   console.log('PASS: subrango 3.1 bajo gerencia OK');
 }
 
-// 6) Padre de otra rama: FAIL
+// 6) Padre de otra rama paralela: FAIL
 {
-  const packingGer = { id: 'PG', nombre: 'Ger Packing', rama: 'PACKING', rango: 2, codigo: 'PCK-GER' };
+  const ramasEmp = [
+    { id: 'DIR', codigo: 'DIRECCION', nombre: 'Dirección', nivel: 1, padreRamaId: null },
+    { id: 'AGR', codigo: 'AGRICOLA', nombre: 'Agrícola', nivel: 2, padreRamaId: 'DIR' },
+    { id: 'PCK', codigo: 'PACKING', nombre: 'Packing', nivel: 2, padreRamaId: 'DIR' },
+  ];
+  const packingGer = {
+    id: 'PG',
+    nombre: 'Ger Packing',
+    rama: 'PACKING',
+    ramaId: 'PCK',
+    rango: 2,
+    codigo: 'PCK-GER',
+  };
   const err = validarRangoAlGuardar(
-    { ...jef, padreCargoId: 'PG', rango: 3 },
+    { ...jef, ramaId: 'AGR', padreCargoId: 'PG', rango: 3 },
     [...todos, packingGer],
     2,
+    ramasEmp,
   );
-  assert.ok(err && err.includes('misma rama'), err);
-  console.log('PASS: padre de otra rama bloqueado');
+  assert.ok(err && err.includes('misma area'), err);
+  console.log('PASS: padre de otra rama paralela bloqueado');
+}
+
+// 6b) Gerente de area con padre GG en Direccion (canon MJ): OK
+{
+  const ramasEmp = [
+    { id: 'DIR', codigo: 'DIRECCION', nombre: 'Dirección', nivel: 1, padreRamaId: null },
+    { id: 'GAF', codigo: 'GAF', nombre: 'Administración y Finanzas', nivel: 2, padreRamaId: 'DIR' },
+  ];
+  const gg = {
+    id: 'GG',
+    nombre: 'Gerencia General',
+    rama: 'DIRECCION',
+    ramaId: 'DIR',
+    rango: 1,
+    codigo: 'GG-01',
+  };
+  const gafGer = {
+    id: 'GAF-GER',
+    nombre: 'Gerente Administración y Finanzas',
+    rama: 'GAF',
+    ramaId: 'GAF',
+    rango: 2,
+    padreCargoId: 'GG',
+    codigo: 'GAF-GER',
+  };
+  const err = validarRangoAlGuardar(gafGer, [gg, gafGer], 2, ramasEmp);
+  assert.equal(err, null);
+  console.log('PASS: GAF-GER con padre GG en Direccion OK');
 }
 
 // 7) Labels solo número

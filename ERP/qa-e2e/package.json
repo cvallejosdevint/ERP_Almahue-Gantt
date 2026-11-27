@@ -5,7 +5,13 @@
     "scripts": {
       "test": "node run-e2e-manual.mjs",
       "testrim:ventas": "node run-e2e-ventas.mjs",
-      "testrim:cartola-nomina": "node run-e2e-cartola-nomina.mjs"
+      "testrim:cartola-nomina": "node run-e2e-cartola-nomina.mjs",
+      "test:ncb-cadena": "node run-ncb-cadena-aprobacion.playwright.mjs",
+      "test:p-org-01-13": "node run-p-org-01-13.playwright.mjs",
+      "test:p-org-cadena": "node run-p-org-cadena-flujo.playwright.mjs",
+      "test:p-org-all": "node run-p-org-01-13.playwright.mjs && node run-p-org-cadena-flujo.playwright.mjs",
+      "test:suplencia": "node run-suplencia-usuario-vacaciones.playwright.mjs",
+      "test:ncb-cadena:bundle-mcp": "node bundle-ncb-playwright-mcp.mjs"
     },
   "keywords": [],
   "author": "",

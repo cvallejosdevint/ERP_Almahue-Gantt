@@ -1,0 +1,24 @@
+{
+  "ts": "2026-11-26T21:12:40.150Z",
+  "items": {
+    "42": {
+      "ok": true,
+      "msg": "Total read-only; suma pie=$0 cabecera=$0 cambio=false",
+      "nRows": 25,
+      "primeraVisibleArriba": true
+    },
+    "44": {
+      "ok": false,
+      "msg": "No aparece campo Subcuenta en wizard insumos paso 2"
+    },
+    "44b": {
+      "ok": true,
+      "msg": "OC servicio sin subcuenta (solo insumos)"
+    },
+    "44c": {
+      "ok": false,
+      "msg": "Contratistas: falta Labor/Actividad en ingreso"
+    }
+  },
+  "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: /Siguiente/i })\n    - locator resolved to <button type=\"button\" class=\"inline-flex items-center justify-center gap-2 font-medium transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]/30 bg-[var(--color-accent)] text-white shadow-sm hover:bg-[var(--color-accent-2)] h-10 px-5 text-sm rounded-full\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"fixed inset-0 flex items-center justify-center bg-black/60 p-3 sm:p-4\">…</div> intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"fixed inset-0 flex items-center justify-center bg-black/60 p-3 sm:p-4\">…</div> intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"fixed inset-0 flex items-center justify-center bg-black/60 p-3 sm:p-4\">…</div> intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n"
+}

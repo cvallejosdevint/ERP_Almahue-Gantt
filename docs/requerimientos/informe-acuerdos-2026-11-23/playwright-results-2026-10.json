@@ -1,0 +1,18 @@
+{
+  "P02_seed_v01": true,
+  "P02_seed_nv": true,
+  "P05_seed_acept": true,
+  "P02_facturar_habilitado": true,
+  "P04_facturar_btn_label": "Facturar (solo constituye venta)",
+  "P04_facturar_deshabilitado_nv": true,
+  "P02_wizard_url": "http://localhost:5174/comercial/emitir?tipo=FACTURA&origen=guia&guiaIds=doc-9c2813539e85a435d506b862",
+  "P03_recibidas_filas": 19,
+  "P03_sin_403": true,
+  "P04_tipo_traslado": false,
+  "P04_error": "locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByLabel('Tipo de traslado') to be visible\n",
+  "P06_modal": true,
+  "P06_desde": "",
+  "P06_hasta": "",
+  "P14_stock_en_opcion": true,
+  "P20_columna_tipo": true
+}

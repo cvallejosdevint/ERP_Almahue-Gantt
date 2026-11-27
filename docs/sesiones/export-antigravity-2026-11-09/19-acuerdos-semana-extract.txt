@@ -1,0 +1,72 @@
+En QA: Implementados a nivel integral y listos para validacion funcional en ciclo de pruebas.
+Total: 39 acuerdos con respaldo de reunion cliente (8 En QA, 31 Codeados sin revision)
+03/11
+03/11
+03/11
+03/11
+03/11
+03/11
+05/11
+En QA
+05/11
+En QA
+05/11
+En QA
+05/11
+En QA
+05/11
+En QA
+05/11
+En QA
+05/11
+En QA
+05/11
+En QA
+05/11
+05/11
+05/11
+[#1 - Codeado sin revision] Registro de guias manuales de insumos sin obligatoriedad de factura inmediata.
+[#2 - Codeado sin revision] Hijas sin saldo: control de recepcion parcial sobre ordenes madre.
+[#3 - Codeado sin revision] Cierre operativo de contratistas al termino de la temporada agricola.
+[#4 - Codeado sin revision] Anulacion de comprobante contable sin emitir contra-asiento distorsionador; estado ANULADO con motivo registrado, visado por jefatura sin eliminacion fisica.
+Nota de consolidacion: Consolida items originales #11 (22/10) y #63 (05/11)
+[#5 - Codeado sin revision] Filtro del Libro Mayor excluyendo asientos anulados.
+[#6 - Codeado sin revision] Campo de comentario independiente en detalle del asiento (preservando la glosa).
+[#7 - Codeado sin revision] Exportacion a Excel y PDF con formato institucional en balances y presupuestos.
+[#8 - Codeado sin revision] Estado de Resultados mensual versus Estado de Situacion Financiera clasificado al 31/12.
+[#9 - Codeado sin revision] Carga masiva de asientos contables restrictiva tipo Agrosoft (transaccion atomica todo-o-nada).
+[#10 - Codeado sin revision] Presupuestos por departamento con semaforos porcentuales de ejecucion.
+[#11 - Codeado sin revision] Lineas de imputacion contable multiple en Orden de Compra.
+[#12 - Codeado sin revision] Alerta de dimensiones contables faltantes con solicitud directa al administrador.
+[#13 - Codeado sin revision] Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte.
+[#14 - Codeado sin revision] Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos.
+[#15 - Codeado sin revision] Carga masiva de notas de cobro con archivo Excel estructurado.
+[#16 - Codeado sin revision] Reversa de proformas en periodo cerrado condicionada a aprobacion previa; correccion directa sobre la linea del comprobante existente, sin reapertura de periodo mensual.
+Nota de consolidacion: Consolida items originales #26 (27/10) y #62 (05/11)
+[#17 - Codeado sin revision] Activo fijo originado estrictamente desde OC recepcionada, con aviso preventivo de factura pendiente (reemplazando criterio de alta libre).
+Nota de consolidacion: Consolida items originales #27 (27/10) y #61 (05/11). Requisito de Agustin ratificado por MJ el 05/11 [02:21:18]
+[#18 - Codeado sin revision] Cartola bancaria: no duplicar movimientos al reimportar archivos del mismo periodo.
+[#19 - Codeado sin revision] Ver cartola en moneda base (pesos chilenos) con tipo de cambio informado.
+[#20 - Codeado sin revision] Asiento de banco anclado a la cartola (CARTOLA:{id}): el pago no genera asiento PAGO:{id} redundante.
+[#21 - Codeado sin revision] Devolucion de insumos valorizada al precio exacto de la guia de origen sin rebajar stock fisico original.
+Nota de consolidacion: Consolida items originales #31 (28/10) y #59 (05/11)
+[#22 - Codeado sin revision] Estado de cuenta por RUT (anticipos y pagos) consolidado para cliente, proveedor y productor.
+[#23 - Codeado sin revision] No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma.
+[#24 - Codeado sin revision] Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos.
+[#25 - Codeado sin revision] Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos).
+[#26 - Codeado sin revision] Libro de Compras: no mostrar boton 'Contabilizar' si el documento no esta asociado a una OC o Proforma.
+[#27 - Codeado sin revision] Hijas de insumos: solo la ultima guia recepcionada ajusta el saldo de la orden madre.
+[#28 - Codeado sin revision] Calce de guias por codigo de articulo del maestro al recepcionar.
+[#29 - En QA] Estructura jerarquica unificada de 4 niveles acordada con Fran y MJ (Gerencia General, Gerencia de Area, Jefatura, Analista/Asistente).
+[#30 - En QA] Retiro definitivo del mantenedor 'Administradores por modulo'; control de acceso y operacion basado estrictamente en roles.
+[#31 - En QA] Administracion de usuarios ligada a la jerarquia: seleccion por area/rama y nivel con derivacion automatica de jefatura y topes.
+[#32 - En QA] Mantenimiento de grupos y ramas de aprobacion por area operativa (Agricola, Packing, Finanzas, Contratistas) con topes diferenciados.
+[#33 - En QA] Regla estricta de visacion: la orden de compra siempre pasa por la jefatura del area (sin saltarse a gerencia aunque el monto sea menor).
+[#34 - En QA] Tope maximo de visacion obligatorio en el ultimo aprobador de la escala (Gerencia General) para contencion de errores de tipeo.
+[#35 - En QA] Topes de visacion multimoneda (CLP, USD, Yuanes) con tipo de cambio oficial del Banco Central editable y persistido fijo.
+[#36 - En QA] Modalidades colegiadas multi-aprobador: Unanime (AND) para aprobaciones conjuntas y Paralelo (OR) para suplencia operativa en faena.
+[#37 - Codeado sin revision] Recetas de insumos asociadas al embalaje (no a un solo packing) y consumo repartido por packing con centro de costo.
+[#38 - Codeado sin revision] Consumo de insumos valorizado al precio promedio ponderado del stock mensual de bodega (sin FIFO rigido por guia).
+[#39 - Codeado sin revision] Stock de guias de insumos se incrementa exclusivamente al confirmar la recepcion fisica en faena con adjuntos y fotografias.
+CRITICAL C2: Auditado solicitante contra minuta real para cada fecha. Corregido: 21/10 no era Agustin sino MJ (Agustin no estuvo); 03/11 no era 'MJ y Agustin' sino voz cliente PM (Agustin no mencionado).
+ESTADO8 En QA - 31 Codeados

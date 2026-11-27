@@ -1,0 +1,266 @@
+ERP ALMAHUE · CONTROL EJECUTIVO Y AUDITORÍA DE REUNIONES
+Informe Unificado de Acuerdos con el Cliente por Semana
+Matriz de Cumplimiento tipo Checklist (Semana, Día, Acuerdos de Reunión, Solicitante, Módulo y Estado) y Detalle Técnico Pormenorizado con Evidencia en Código y Visores Interactivos
+
+1. Matriz de Cumplimiento y Checklist por Semana y Día
+A continuación se presenta la matriz general de control donde se auditan exclusivamente los acuerdos levantados en las sesiones con los clientes y contrapartes operativas de Agrícola Almahue (María Jesús Vial, Francisca [Fran], Lupe Montero, Agustín Vial y Mario Rodríguez). No se incluyen propuestas técnicas internas ni tareas que no hayan sido acordadas formalmente en reunión.
+
+Convención de Estados:
+• ⏳ En QA: Acuerdos acordados en la reunión del jueves 05/11 (Organigrama & Reglas unificadas, Administración de Usuarios con derivación, Topes multimoneda, Tope obligatorio en GG y Modalidades colegiadas AND/OR) implementados a nivel integral y listos para validación funcional en el ciclo de pruebas.
+• 💻 Codeados sin revisión: Acuerdos con el cliente implementados en código fuente (backend NestJS y frontend React), pendientes de contraste y validación operativa conjunta con el usuario.
+
+Nota de ordenamiento: Los acuerdos están organizados cronológicamente del más antiguo al más nuevo (19/10 al 05/11). Los 8 acuerdos de la reunión del 05/11 marcados como '⏳ En QA' se ubican en el bloque de dicha jornada (filas 49 a 56).
+
+2. Detalle Pormenorizado de Requerimientos con el Cliente por Semana y Día
+🌐 Portal General en Línea (GitHub Pages): https://cvallejosdevint.github.io/ERP_Almahue-Gantt/
+SEMANA 1: SEMANA 19–23 OCTUBRE (19/10 AL 23/10/2026)
+Semana de arquitectura base: unificación de fichas de contrapartes por RUT, robustecimiento de emisión DTE fail-closed con GoSocket, auditoría distribuida y anulación no distorsionadora de comprobantes contables.
+📅 Lunes 19 de Octubre de 2026 — Fichas de Contraparte y Modales de Edición
+Cliente / Solicitante(s) en Reunión: Agustín Vial, Mario Rodríguez y Lupe Montero
+Contexto y Decisión de Negocio: Definición operativa de contrapartes acordada con el cliente: la contraparte es una ficha única identificada por RUT (sin duplicar datos entre cliente y proveedor). El productor se mantiene con flag 'esProductor' sin crear maestro independiente.
+Acuerdos Formales de la Reunión:
+[#1 · 💻 Codeado sin revisión] Ficha única de contraparte compartida por RUT para clientes y proveedores.
+[#2 · 💻 Codeado sin revisión] Flag esProductor en contraparte (manteniendo el maestro Productor fuera como entidad independiente).
+[#3 · 💻 Codeado sin revisión] Separación de click de fila (detalle) versus botón explícito de edición.
+[#4 · 💻 Codeado sin revisión] Asociación de DTE a gastos generales y servicios sin obligar entrada a bodega.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/comercial/FichaContraparteModal.tsx
+• ERP/erp_front/src/features/proveedores/ProveedoresPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Martes 20 de Octubre de 2026 — Procesos de Bodega, Devolución y Cierres DTE
+Cliente / Solicitante(s) en Reunión: Agustín Vial y Lupe Montero
+Contexto y Decisión de Negocio: Reglas de inventario en bodega central y frigorífico: la devolución valorizada no debe alterar el documento físico original de la recepción.
+Acuerdos Formales de la Reunión:
+[#5 · 💻 Codeado sin revisión] Emisión DTE con GoSocket en modalidad fail-closed (bloqueo ante caída del proveedor).
+[#6 · 💻 Codeado sin revisión] Devolución de mercadería sin rebajar el documento físico original.
+[#7 · 💻 Codeado sin revisión] Cierre mensual de bodegas bloqueando movimientos extemporáneos.
+Impacto e Implementación en Código:
+• ERP/erp_back/src/modules/billing/billing-gateway.service.ts
+• ERP/erp_front/src/features/insumos/CierreBodegaPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Miércoles 21 de Octubre de 2026 — Guías Manuales, Hijas sin Saldo y Cierre de Contratistas
+Cliente / Solicitante(s) en Reunión: Agustín Vial y María Jesús Vial
+Contexto y Decisión de Negocio: Control en recepción de guías de campo y cierre formal de faenas de contratistas al final del ciclo agrícola.
+Acuerdos Formales de la Reunión:
+[#8 · 💻 Codeado sin revisión] Registro de guías manuales de insumos sin obligatoriedad de factura inmediata.
+[#9 · 💻 Codeado sin revisión] Hijas sin saldo: control de recepción parcial sobre órdenes madre.
+[#10 · 💻 Codeado sin revisión] Cierre operativo de contratistas al término de la temporada agrícola.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx
+• ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Jueves 22 de Octubre de 2026 — Auditoría Contable: Anulación de Asientos y Libro Mayor
+Cliente / Solicitante(s) en Reunión: María Jesús Vial y Mario Rodríguez
+Contexto y Decisión de Negocio: Integridad del libro mayor: la anulación no genera contra-asiento distorsionador; el comprobante pasa a estado ANULADO y queda fuera del libro oficial.
+Acuerdos Formales de la Reunión:
+[#11 · 💻 Codeado sin revisión] Anulación de comprobante contable sin emitir contra-asiento distorsionador; comprobante queda ANULADO.
+[#12 · 💻 Codeado sin revisión] Filtro del Libro Mayor excluyendo asientos anulados.
+[#13 · 💻 Codeado sin revisión] Campo de comentario independiente en detalle del asiento (preservando la glosa).
+[#14 · 💻 Codeado sin revisión] Exportación a Excel y PDF con formato institucional en balances y presupuestos.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/contabilidad/AsientosPage.tsx
+• ERP/erp_front/src/features/contabilidad/LibroMayorPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Viernes 23 de Octubre de 2026 — Ciclo de Desactivación Segura y Parámetros de Empresa
+Cliente / Solicitante(s) en Reunión: Mario Rodríguez y María Jesús Vial
+Contexto y Decisión de Negocio: Protección de datos: política de eliminación segura en parametrización desactivando registros antes de permitir borrado definitivo.
+Acuerdos Formales de la Reunión:
+[#15 · 💻 Codeado sin revisión] Ciclo de vida seguro de registros: desactivar primero; borrar definitivo restringido.
+[#16 · 💻 Codeado sin revisión] Formulario de parámetros de empresa con validación de RUT y giro tributario.
+[#17 · 💻 Codeado sin revisión] Auditoría distribuida con historial de cambios accesible en cada tabla.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/parametrizacion/ParametrizacionPages.tsx
+• ERP/erp_front/src/features/admin/EmpresasAdminPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+SEMANA 2: SEMANA 26–30 OCTUBRE (26/10 AL 30/10/2026)
+Reportes financieros avanzados, cartola bancaria sin duplicidades, notas de cobro Asoex, protocolo de doble visto bueno en contratistas y activo fijo vinculado a OC.
+📅 Lunes 26 de Octubre de 2026 — Reportes Financieros y Carga Masiva Tipo Agrosoft
+Cliente / Solicitante(s) en Reunión: María Jesús Vial
+Contexto y Decisión de Negocio: Diferenciación contable estricta: Estado de Resultados mensual versus Estado de Situación Financiera clasificado al 31 de diciembre.
+Acuerdos Formales de la Reunión:
+[#18 · 💻 Codeado sin revisión] Estado de Resultados mensual versus Estado de Situación Financiera clasificado al 31/12.
+[#19 · 💻 Codeado sin revisión] Carga masiva de asientos contables restrictiva tipo Agrosoft (transacción atómica todo-o-nada).
+[#20 · 💻 Codeado sin revisión] Presupuestos por departamento con semáforos porcentuales de ejecución.
+[#21 · 💻 Codeado sin revisión] Líneas de imputación contable múltiple en Orden de Compra.
+[#22 · 💻 Codeado sin revisión] Alerta de dimensiones contables faltantes con solicitud directa al administrador.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/contabilidad/EstadoResultadosPage.tsx
+• ERP/erp_front/src/features/contabilidad/SituacionFinancieraPage.tsx
+• ERP/erp_front/src/features/contabilidad/CargaMasivaAsientosModal.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Martes 27 de Octubre de 2026 — Balance 8 Columnas, Notas de Cobro y Activo Fijo
+Cliente / Solicitante(s) en Reunión: María Jesús Vial y Agustín Vial
+Contexto y Decisión de Negocio: Consolidación de balance acumulativo desde inicio de año tributario y tratamiento de notas de cobro de exportación.
+Acuerdos Formales de la Reunión:
+[#23 · 💻 Codeado sin revisión] Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte.
+[#24 · 💻 Codeado sin revisión] Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos.
+[#25 · 💻 Codeado sin revisión] Carga masiva de notas de cobro con archivo Excel estructurado.
+[#26 · 💻 Codeado sin revisión] Reversa de proformas en periodo cerrado condicionada a aprobación previa.
+[#27 · 💻 Codeado sin revisión] Activo fijo originado en OC recepcionada (reemplazando criterio de alta libre).
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/contabilidad/BalanceOchoColumnasPage.tsx
+• ERP/erp_front/src/features/compras/NotasCobroPage.tsx
+• ERP/erp_front/src/features/activo-fijo/ActivoFijoPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Miércoles 28 de Octubre de 2026 — Tesorería: Cartola Bancaria, Moneda Base y Estado de Cuenta
+Cliente / Solicitante(s) en Reunión: Lupe Montero y María Jesús Vial
+Contexto y Decisión de Negocio: Conciliación bancaria exacta: el asiento de banco nace exclusivamente de la cartola (CARTOLA:{id}) para evitar duplicación con el pago.
+Acuerdos Formales de la Reunión:
+[#28 · 💻 Codeado sin revisión] Cartola bancaria: no duplicar movimientos al reimportar archivos del mismo periodo.
+[#29 · 💻 Codeado sin revisión] Ver cartola en moneda base (pesos chilenos) con tipo de cambio informado.
+[#30 · 💻 Codeado sin revisión] Asiento de banco anclado a la cartola (CARTOLA:{id}): el pago no genera asiento PAGO:{id} redundante.
+[#31 · 💻 Codeado sin revisión] Devolución de insumos valorizada al precio exacto de la guía o factura de compra.
+[#32 · 💻 Codeado sin revisión] Estado de cuenta por RUT (anticipos y pagos) consolidado para cliente, proveedor y productor.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/tesoreria/CartolaBancariaPage.tsx
+• ERP/erp_front/src/features/tesoreria/EstadoCuentaRutPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Jueves 29 de Octubre de 2026 — Contratistas: Doble Visto Bueno y Matriz de Cuadrillas
+Cliente / Solicitante(s) en Reunión: María Jesús Vial
+Contexto y Decisión de Negocio: Seguridad en faena agrícola: modificación de proformas confirmadas requiere autorización formal de 2 niveles y clave PIN.
+Acuerdos Formales de la Reunión:
+[#33 · 💻 Codeado sin revisión] Protocolo de Doble Visto Bueno para modificación de proformas confirmadas.
+[#34 · 💻 Codeado sin revisión] Matriz 2x2 para control de cuadrillas, jornales y tratos por faena.
+[#35 · 💻 Codeado sin revisión] Control de acceso con PIN de seguridad para supervisores de temporada.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx
+• ERP/erp_front/src/features/contratistas/MatrizCuadrillasModal.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Viernes 30 de Octubre de 2026 — Liquidaciones Comex, Proformas Parciales y Asociación OC
+Cliente / Solicitante(s) en Reunión: María Jesús Vial y Agustín Vial
+Contexto y Decisión de Negocio: Cierre operativo de compras y comercio exterior con soporte para pagos parciales de proformas.
+Acuerdos Formales de la Reunión:
+[#36 · 💻 Codeado sin revisión] Cobertura parcial de proformas por contratista y fecha de pago.
+[#37 · 💻 Codeado sin revisión] Compras Módulo 2: validación estricta de asociación factura-OC antes de pago.
+[#38 · 💻 Codeado sin revisión] Comex: soporte para liquidaciones y notas de cobro de embarcadores y Asoex.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx
+• ERP/erp_front/src/features/compras/LibroComprasPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+SEMANA 3: SEMANA 02–05 NOVIEMBRE (02/11 AL 05/11/2026)
+Reuniones de profundización técnica y sesión presencial con el cliente del jueves 05/11 (Francisca y María Jesús): unificación jerárquica de Organigrama y Aprobaciones, administración de usuarios derivada, topes multimoneda y reglas operativas de bodega.
+📅 Martes 03 de Noviembre de 2026 — Traspaso de Proformas, Reversa sin Apertura de Periodo y Calce de Guías
+Cliente / Solicitante(s) en Reunión: María Jesús Vial y Agustín Vial
+Contexto y Decisión de Negocio: Definición sobre integridad contable: un periodo cerrado no se reabre bajo ninguna circunstancia. Toda corrección de proforma requiere protocolo formal de 2 vistos buenos y genera ajuste directo.
+Acuerdos Formales de la Reunión:
+[#39 · 💻 Codeado sin revisión] No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma.
+[#40 · 💻 Codeado sin revisión] Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos.
+[#41 · 💻 Codeado sin revisión] Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos).
+[#42 · 💻 Codeado sin revisión] Libro de Compras: no mostrar botón 'Contabilizar' si el documento no está asociado a una OC o Proforma.
+[#43 · 💻 Codeado sin revisión] Hijas de insumos: solo la última guía recepcionada ajusta el saldo de la orden madre.
+[#44 · 💻 Codeado sin revisión] Calce de guías por código de artículo del maestro al recepcionar.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/contratistas/ProformasContratistaNivel1Page.tsx
+• ERP/erp_front/src/features/compras/LibroComprasPage.tsx
+• ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Miércoles 04 de Noviembre de 2026 — Normalización Visual Integral (almahue-diseno) y Unificación Detalle/Edición
+Cliente / Solicitante(s) en Reunión: María Jesús Vial, Mario Rodríguez y Lupe Montero
+Contexto y Decisión de Negocio: Revisión de usabilidad pactada con la administración: tarjetas de totales plegables arriba de cada libro, unificación de formularios de edición y esquema seguro de desactivación.
+Acuerdos Formales de la Reunión:
+[#45 · 💻 Codeado sin revisión] Normalización visual de totales en tarjetas plegables según diseño acordado.
+[#46 · 💻 Codeado sin revisión] Unificación de vistas de detalle y edición en tablas para evitar clicks sin respuesta.
+[#47 · 💻 Codeado sin revisión] Esquema de eliminación seguro en Parametrización: desactivar primero; borrar definitivo solo admin.
+[#48 · 💻 Codeado sin revisión] Revisión y ajuste contable de reversa en Tesorería.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/components/common/CollapsibleLibroSection.tsx
+• ERP/erp_front/src/features/compras/LibroComprasPage.tsx
+• ERP/erp_front/src/features/parametrizacion/ParametrizacionPages.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+📅 Jueves 05 de Noviembre de 2026 — Reunión Sala Cliente: Organigrama Jerárquico, Aprobaciones por Área, Topes Multimoneda y Reglas de Negocio
+Cliente / Solicitante(s) en Reunión: Francisca (Fran) y María Jesús Vial (MJ)
+Contexto y Decisión de Negocio: Sesión principal con las clientes Fran y MJ (Screen Recording 2026-11-05 124610.mp4 / transcripcion-2026-11-05-reunion.md). Se acordaron los 4 niveles jerárquicos del organigrama (Gerencia General, Gerencia de Área, Jefatura, Analista), el retiro de 'Administradores por módulo', la derivación automática de jefaturas y topes al gestionar usuarios, el mantenimiento de cadenas de visación por área operativa, la obligatoriedad de firma de la jefatura, tope supremo en Gerencia General para evitar errores de tipeo, topes multimoneda (CLP/USD/Yuan) con tipo de cambio fijo del Banco Central, y reglas colegiadas multi-aprobador (unánime AND vs suplencia operativa OR).
+Acuerdos Formales de la Reunión:
+[#49 · ⏳ En QA] Estructura jerárquica unificada de 4 niveles acordada con Fran y MJ (Gerencia General, Gerencia de Área, Jefatura, Analista/Asistente).
+[#50 · ⏳ En QA] Retiro definitivo del mantenedor 'Administradores por módulo'; control de acceso y operación basado estrictamente en roles.
+[#51 · ⏳ En QA] Administración de usuarios ligada a la jerarquía: selección por área/rama y nivel con derivación automática de jefatura y topes.
+[#52 · ⏳ En QA] Mantenimiento de grupos y ramas de aprobación por área operativa (Agrícola, Packing, Finanzas, Contratistas) con topes diferenciados.
+[#53 · ⏳ En QA] Regla estricta de visación: la orden de compra siempre pasa por la jefatura del área (sin saltarse a gerencia aunque el monto sea menor).
+[#54 · ⏳ En QA] Tope máximo de visación obligatorio en el último aprobador de la escala (Gerencia General) para contención de errores de tipeo.
+[#55 · ⏳ En QA] Topes de visación multimoneda (CLP, USD, Yuanes) con tipo de cambio oficial del Banco Central editable y persistido fijo.
+[#56 · ⏳ En QA] Modalidades colegiadas multi-aprobador: Unánime (AND) para aprobaciones conjuntas y Paralelo (OR) para suplencia operativa en faena.
+[#57 · 💻 Codeado sin revisión] Recetas de insumos asociadas al embalaje (no a un solo packing) y consumo repartido por packing con centro de costo.
+[#58 · 💻 Codeado sin revisión] Consumo de insumos valorizado al precio promedio ponderado del stock mensual de bodega (sin FIFO rígido por guía).
+[#59 · 💻 Codeado sin revisión] Devolución de insumos a proveedor valorizada al precio de la guía de origen sin rebajar stock físico original.
+[#60 · 💻 Codeado sin revisión] Stock de guías de insumos se incrementa exclusivamente al confirmar la recepción física en faena con adjuntos y fotografías.
+[#61 · 💻 Codeado sin revisión] Activo fijo originado estrictamente desde OC recepcionada con aviso preventivo de factura pendiente.
+[#62 · 💻 Codeado sin revisión] Reversa de proformas sin reapertura de periodo mensual: corrección directa sobre la línea del comprobante existente.
+[#63 · 💻 Codeado sin revisión] Anulación de comprobantes contables: estado ANULADO con motivo registrado, visado por jefatura sin eliminación física.
+Impacto e Implementación en Código:
+• ERP/erp_front/src/features/admin/OrganigramaPage.tsx
+• ERP/erp_front/src/components/aprobaciones/EsquemaRamasAprobacion.tsx
+• ERP/erp_front/src/pages/parametrizacion/UsuariosPage.tsx
+• ERP/erp_front/src/features/compras/OrdenCompraWizardPage.tsx
+• ERP/erp_front/src/features/insumos/OrdenesAplicacionPage.tsx
+• ERP/erp_front/src/features/insumos/GuiasInsumosRecibidasPage.tsx
+• ERP/erp_front/src/features/contabilidad/AsientosPage.tsx
+• ERP/erp_front/src/features/activo-fijo/ActivoFijoPage.tsx
+Visores en Línea (GitHub Pages 1536×960): 🧭 Ver Recorrido Interactivo   |   🔍 Ver Comparación Antes/Después
+FECHA DE EMISIÓN | 10 de Noviembre de 2026 | ALCANCE AUDITADO | 3 Semanas de Reuniones (19/10 al 05/11/2026)
+TOTAL ACUERDOS CLIENTE | 63 Requerimientos Formales | ESTADO GENERAL | 8 En QA · 55 Codeados sin revisión
+---
+N° | SEMANA | DÍA | ACUERDO / REQUERIMIENTO AUDITADO | SOLICITANTE | MÓDULO | ESTADO
+1 | Semana 19–23 Oct | 19/10 | Ficha única de contraparte compartida por RUT para clientes y proveedores. | Agustín / Mario | Contrapartes | 💻 Codeado sin revisión
+2 | Semana 19–23 Oct | 19/10 | Flag esProductor en contraparte (manteniendo el maestro Productor fuera como entidad independiente). | Agustín Vial | Contrapartes | 💻 Codeado sin revisión
+3 | Semana 19–23 Oct | 19/10 | Separación de click de fila (detalle) versus botón explícito de edición. | Mario Rodríguez | Front / UI | 💻 Codeado sin revisión
+4 | Semana 19–23 Oct | 19/10 | Asociación de DTE a gastos generales y servicios sin obligar entrada a bodega. | Lupe Montero | Compras / DTE | 💻 Codeado sin revisión
+5 | Semana 19–23 Oct | 20/10 | Emisión DTE con GoSocket en modalidad fail-closed (bloqueo ante caída del proveedor). | Agustín Vial | Facturación / DTE | 💻 Codeado sin revisión
+6 | Semana 19–23 Oct | 20/10 | Devolución de mercadería sin rebajar el documento físico original. | Lupe Montero | Insumos / Bodega | 💻 Codeado sin revisión
+7 | Semana 19–23 Oct | 20/10 | Cierre mensual de bodegas bloqueando movimientos extemporáneos. | Lupe Montero | Insumos / Bodega | 💻 Codeado sin revisión
+8 | Semana 19–23 Oct | 21/10 | Registro de guías manuales de insumos sin obligatoriedad de factura inmediata. | Agustín Vial | Insumos | 💻 Codeado sin revisión
+9 | Semana 19–23 Oct | 21/10 | Hijas sin saldo: control de recepción parcial sobre órdenes madre. | Agustín Vial | Compras / Insumos | 💻 Codeado sin revisión
+10 | Semana 19–23 Oct | 21/10 | Cierre operativo de contratistas al término de la temporada agrícola. | María Jesús Vial | Contratistas | 💻 Codeado sin revisión
+11 | Semana 19–23 Oct | 22/10 | Anulación de comprobante contable sin emitir contra-asiento distorsionador; comprobante queda ANULADO. | María Jesús Vial | Contabilidad | 💻 Codeado sin revisión
+12 | Semana 19–23 Oct | 22/10 | Filtro del Libro Mayor excluyendo asientos anulados. | María Jesús Vial | Contabilidad | 💻 Codeado sin revisión
+13 | Semana 19–23 Oct | 22/10 | Campo de comentario independiente en detalle del asiento (preservando la glosa). | María Jesús Vial | Contabilidad | 💻 Codeado sin revisión
+14 | Semana 19–23 Oct | 22/10 | Exportación a Excel y PDF con formato institucional en balances y presupuestos. | Mario Rodríguez | Contabilidad | 💻 Codeado sin revisión
+15 | Semana 19–23 Oct | 23/10 | Ciclo de vida seguro de registros: desactivar primero; borrar definitivo restringido. | Mario Rodríguez | Parametrización | 💻 Codeado sin revisión
+16 | Semana 19–23 Oct | 23/10 | Formulario de parámetros de empresa con validación de RUT y giro tributario. | Mario Rodríguez | Parametrización | 💻 Codeado sin revisión
+17 | Semana 19–23 Oct | 23/10 | Auditoría distribuida con historial de cambios accesible en cada tabla. | María Jesús Vial | Auditoría | 💻 Codeado sin revisión
+18 | Semana 26–30 Oct | 26/10 | Estado de Resultados mensual versus Estado de Situación Financiera clasificado al 31/12. | María Jesús Vial | Contabilidad | 💻 Codeado sin revisión
+19 | Semana 26–30 Oct | 26/10 | Carga masiva de asientos contables restrictiva tipo Agrosoft (transacción atómica todo-o-nada). | María Jesús Vial | Contabilidad | 💻 Codeado sin revisión
+20 | Semana 26–30 Oct | 26/10 | Presupuestos por departamento con semáforos porcentuales de ejecución. | María Jesús Vial | Presupuestos | 💻 Codeado sin revisión
+21 | Semana 26–30 Oct | 26/10 | Líneas de imputación contable múltiple en Orden de Compra. | María Jesús Vial | Compras | 💻 Codeado sin revisión
+22 | Semana 26–30 Oct | 26/10 | Alerta de dimensiones contables faltantes con solicitud directa al administrador. | María Jesús Vial | Compras / Contabilidad | 💻 Codeado sin revisión
+23 | Semana 26–30 Oct | 27/10 | Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte. | María Jesús Vial | Contabilidad | 💻 Codeado sin revisión
+24 | Semana 26–30 Oct | 27/10 | Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos. | María Jesús Vial | Compras / Facturas | 💻 Codeado sin revisión
+25 | Semana 26–30 Oct | 27/10 | Carga masiva de notas de cobro con archivo Excel estructurado. | Mario Rodríguez | Compras | 💻 Codeado sin revisión
+26 | Semana 26–30 Oct | 27/10 | Reversa de proformas en periodo cerrado condicionada a aprobación previa. | María Jesús Vial | Contratistas / Contabilidad | 💻 Codeado sin revisión
+27 | Semana 26–30 Oct | 27/10 | Activo fijo originado en OC recepcionada (reemplazando criterio de alta libre). | Agustín Vial | Activo Fijo | 💻 Codeado sin revisión
+28 | Semana 26–30 Oct | 28/10 | Cartola bancaria: no duplicar movimientos al reimportar archivos del mismo periodo. | Lupe Montero | Tesorería | 💻 Codeado sin revisión
+29 | Semana 26–30 Oct | 28/10 | Ver cartola en moneda base (pesos chilenos) con tipo de cambio informado. | Lupe Montero | Tesorería | 💻 Codeado sin revisión
+30 | Semana 26–30 Oct | 28/10 | Asiento de banco anclado a la cartola (CARTOLA:{id}): el pago no genera asiento PAGO:{id} redundante. | María Jesús Vial | Tesorería / Contabilidad | 💻 Codeado sin revisión
+31 | Semana 26–30 Oct | 28/10 | Devolución de insumos valorizada al precio exacto de la guía o factura de compra. | Lupe Montero | Insumos / Bodega | 💻 Codeado sin revisión
+32 | Semana 26–30 Oct | 28/10 | Estado de cuenta por RUT (anticipos y pagos) consolidado para cliente, proveedor y productor. | Lupe / María Jesús | Tesorería / Contrapartes | 💻 Codeado sin revisión
+33 | Semana 26–30 Oct | 29/10 | Protocolo de Doble Visto Bueno para modificación de proformas confirmadas. | María Jesús Vial | Contratistas | 💻 Codeado sin revisión
+34 | Semana 26–30 Oct | 29/10 | Matriz 2x2 para control de cuadrillas, jornales y tratos por faena. | María Jesús Vial | Contratistas | 💻 Codeado sin revisión
+35 | Semana 26–30 Oct | 29/10 | Control de acceso con PIN de seguridad para supervisores de temporada. | María Jesús Vial | Seguridad / PIN | 💻 Codeado sin revisión
+36 | Semana 26–30 Oct | 30/10 | Cobertura parcial de proformas por contratista y fecha de pago. | María Jesús Vial | Contratistas | 💻 Codeado sin revisión
+37 | Semana 26–30 Oct | 30/10 | Compras Módulo 2: validación estricta de asociación factura-OC antes de pago. | María Jesús Vial | Compras | 💻 Codeado sin revisión
+38 | Semana 26–30 Oct | 30/10 | Comex: soporte para liquidaciones y notas de cobro de embarcadores y Asoex. | Agustín Vial | Compras / Comex | 💻 Codeado sin revisión
+39 | Semana 02–05 Nov | 03/11 | No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma. | María Jesús Vial | Contratistas / Traspaso | 💻 Codeado sin revisión
+40 | Semana 02–05 Nov | 03/11 | Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos. | María Jesús Vial | Contratistas / Proformas | 💻 Codeado sin revisión
+41 | Semana 02–05 Nov | 03/11 | Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos). | María Jesús Vial | Contratistas / Proformas | 💻 Codeado sin revisión
+42 | Semana 02–05 Nov | 03/11 | Libro de Compras: no mostrar botón 'Contabilizar' si el documento no está asociado a una OC o Proforma. | María Jesús Vial | Compras / Libro Compras | 💻 Codeado sin revisión
+43 | Semana 02–05 Nov | 03/11 | Hijas de insumos: solo la última guía recepcionada ajusta el saldo de la orden madre. | Agustín Vial | Insumos / Compras | 💻 Codeado sin revisión
+44 | Semana 02–05 Nov | 03/11 | Calce de guías por código de artículo del maestro al recepcionar. | Agustín Vial | Insumos / Guías | 💻 Codeado sin revisión
+45 | Semana 02–05 Nov | 04/11 | Normalización visual de totales en tarjetas plegables según diseño acordado. | María Jesús Vial | Front / UI | 💻 Codeado sin revisión
+46 | Semana 02–05 Nov | 04/11 | Unificación de vistas de detalle y edición en tablas para evitar clicks sin respuesta. | María Jesús Vial | Front / UI | 💻 Codeado sin revisión
+47 | Semana 02–05 Nov | 04/11 | Esquema de eliminación seguro en Parametrización: desactivar primero; borrar definitivo solo admin. | Mario Rodríguez | Parametrización | 💻 Codeado sin revisión
+48 | Semana 02–05 Nov | 04/11 | Revisión y ajuste contable de reversa en Tesorería. | Lupe Montero | Tesorería / Contabilidad | 💻 Codeado sin revisión
+49 | Semana 02–05 Nov | 05/11 | Estructura jerárquica unificada de 4 niveles acordada con Fran y MJ (Gerencia General, Gerencia de Área, Jefatura, Analista/Asistente). | Fran / MJ | Admin / Organigrama | ⏳ En QA
+50 | Semana 02–05 Nov | 05/11 | Retiro definitivo del mantenedor 'Administradores por módulo'; control de acceso y operación basado estrictamente en roles. | Fran / MJ | Admin / Seguridad | ⏳ En QA
+51 | Semana 02–05 Nov | 05/11 | Administración de usuarios ligada a la jerarquía: selección por área/rama y nivel con derivación automática de jefatura y topes. | Fran / MJ | Admin / Usuarios | ⏳ En QA
+52 | Semana 02–05 Nov | 05/11 | Mantenimiento de grupos y ramas de aprobación por área operativa (Agrícola, Packing, Finanzas, Contratistas) con topes diferenciados. | María Jesús Vial | Compras / Aprobaciones | ⏳ En QA
+53 | Semana 02–05 Nov | 05/11 | Regla estricta de visación: la orden de compra siempre pasa por la jefatura del área (sin saltarse a gerencia aunque el monto sea menor). | María Jesús Vial | Compras / Aprobaciones | ⏳ En QA
+54 | Semana 02–05 Nov | 05/11 | Tope máximo de visación obligatorio en el último aprobador de la escala (Gerencia General) para contención de errores de tipeo. | Fran / MJ | Compras / Aprobaciones | ⏳ En QA
+55 | Semana 02–05 Nov | 05/11 | Topes de visación multimoneda (CLP, USD, Yuanes) con tipo de cambio oficial del Banco Central editable y persistido fijo. | Fran / MJ | Parametrización / Monedas | ⏳ En QA
+56 | Semana 02–05 Nov | 05/11 | Modalidades colegiadas multi-aprobador: Unánime (AND) para aprobaciones conjuntas y Paralelo (OR) para suplencia operativa en faena. | Fran / MJ | Admin / Aprobaciones | ⏳ En QA
+57 | Semana 02–05 Nov | 05/11 | Recetas de insumos asociadas al embalaje (no a un solo packing) y consumo repartido por packing con centro de costo. | MJ / Agustín | Insumos / Recetas | 💻 Codeado sin revisión
+58 | Semana 02–05 Nov | 05/11 | Consumo de insumos valorizado al precio promedio ponderado del stock mensual de bodega (sin FIFO rígido por guía). | María Jesús Vial | Insumos / Bodega | 💻 Codeado sin revisión
+59 | Semana 02–05 Nov | 05/11 | Devolución de insumos a proveedor valorizada al precio de la guía de origen sin rebajar stock físico original. | María Jesús Vial | Insumos / Bodega | 💻 Codeado sin revisión
+60 | Semana 02–05 Nov | 05/11 | Stock de guías de insumos se incrementa exclusivamente al confirmar la recepción física en faena con adjuntos y fotografías. | María Jesús Vial | Insumos / Guías | 💻 Codeado sin revisión
+61 | Semana 02–05 Nov | 05/11 | Activo fijo originado estrictamente desde OC recepcionada con aviso preventivo de factura pendiente. | María Jesús Vial | Activo Fijo | 💻 Codeado sin revisión
+62 | Semana 02–05 Nov | 05/11 | Reversa de proformas sin reapertura de periodo mensual: corrección directa sobre la línea del comprobante existente. | María Jesús Vial | Contabilidad / Proformas | 💻 Codeado sin revisión
+63 | Semana 02–05 Nov | 05/11 | Anulación de comprobantes contables: estado ANULADO con motivo registrado, visado por jefatura sin eliminación física. | María Jesús Vial | Contabilidad / Asientos | 💻 Codeado sin revisión
+---

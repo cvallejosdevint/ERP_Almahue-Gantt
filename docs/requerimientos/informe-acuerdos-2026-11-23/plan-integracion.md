@@ -28,7 +28,7 @@ Numeracion = **matriz HTML** (igual que el analisis). No usar el detalle pormeno
 
 **Entra hoy:** alta de maestros con `resolveOperationalEmpresa` + `empresaId` del header `X-Empresa-Id`. Import CSV acotado a indicadores BC (`parametrizacion/indicadores-bc`). Admin tiene import de roles/pendientes, no de catalogos entre tenants.
 
-**Deja el codigo:** cada `Insumo`, `CentroCosto`, `Cliente`, `Bodega` vive en su tenant. No hay endpoint `duplicar` ni export/import de maestros hacia la otra empresa.
+**Deja el codigo (26/11):** cada maestro sigue con `empresaId`. `POST admin/maestros/traspasar` copia en un paso (clientes, CC, articulos). UI: boton **Traspasar otra empresa** en submodulos de Parametrizacion (wizard: tipos > empresa destino). Sin sync automatico. Export/import JSON separados siguen en API pero no es el flujo de sala.
 
 **Pide la sala:** accion explicita copiar (MJ acepta duplicar/importar `[03:20]`). No espejo vivo. Fran: un articulo creado en una empresa **no** debe aparecer en la otra `[03:56]`. Visualizar bodegas de la otra = futuro, sin pantalla.
 
@@ -37,8 +37,8 @@ Numeracion = **matriz HTML** (igual que el analisis). No usar el detalle pormeno
 **Maqueta:**
 
 1. Conservar aislamiento. No tocar el filtro `empresaId`.
-2. Superficie: Admin (pantallas actuales de empresas / catalogos). Boton **Duplicar hacia...** o **Exportar / Importar JSON** por familia de maestro. No submenu nuevo.
-3. Back: `admin.service.ts` (o `parametrizacion`) `POST /admin/maestros/export` y `POST /admin/maestros/import` con `empresaOrigenId` / `empresaDestinoId` y lista de tipos. Primera tanda: clientes, centros de costo, articulos (`Insumo`) - lo dicho en sala. Resto queda fuera hasta que el cliente liste.
+2. Superficie: cada pantalla bajo **Parametrizacion** (y Admin > Empresas) con **Traspasar otra empresa**. Modal en dos pasos: marcar tipos, elegir empresa destino, confirmar. No submenu nuevo. No sync en vivo.
+3. Back: `POST /admin/maestros/traspasar` (`traspasarMaestrosIo`) con origen = empresa activa, destino, tipos. Primera tanda: clientes, centros de costo, articulos (`Insumo`). Resto de catalogos queda fuera hasta lista del cliente.
 4. Politica: alta nueva por codigo; **no** overwrite silencioso; correlativos y IDs se regeneran en destino. Permiso `admin:write`.
 5. Bodegas cruzadas y sync automatico: **no codear**.
 
@@ -470,13 +470,13 @@ Numeracion = **matriz HTML** (igual que el analisis). No usar el detalle pormeno
 
 ---
 
-## Item #24 - Usuario en grupo de emision OC sin bandeja aprobacion Compras
+## Item #24 - Emisor OC: sin bandeja Aprobaciones; con seguimiento de estados
 
-**Entra hoy:** `resolveCadenaAprobacion` lanza `sin_grupo` si el usuario no esta en grupo de aprobacion del modulo (`compras.service.ts` ~2733). Emitir OC exige esa membresia para armar cadena al enviar. Permiso `compras:write` es otro eje (`RequirePermissions`). Mensaje de sala: enviar a aprobacion desmarcado.
+**Entra hoy:** `resolveCadenaAprobacion` lanza `sin_grupo` si el usuario no tiene cargo en organigrama Compras al enviar. Sidebar: `/compras/aprobaciones` segun `canAccessBandejaModulo` (puede mostrarse con `compras:read`). Listado y `reporte-oc-pendientes` existen.
 
-**Deja el codigo:** emision y aprobacion acoplados al mismo grupo de organigrama. No existe "grupo de emision".
+**Deja el codigo:** sin #16, demo Fran queda bloqueada; no confundir con requisito "OC sin aprobacion".
 
-**Pide la sala:** puede no estar en grupo de **aprobacion** y si en **emision** `[01:18:13]`. Escala Cristian Medina = hipotesis + organigrama #16.
+**Pide la sala:** emisor en eslabon del area, **enviar** a cadena; **no** submenu Aprobaciones; **si** ver pendientes/estados `[01:18:13]`. Escala Cristian = dato #16.
 
 **Depende de:** #9, #16. 18/11 #34 no re-leido.
 
@@ -485,9 +485,9 @@ Numeracion = **matriz HTML** (igual que el analisis). No usar el detalle pormeno
 1. Guardar borrador OC (`BORRADOR`) con solo `compras:write` / `insumos:write`, **sin** exigir grupo de aprobacion (si el codigo hoy lo pide al guardar, aflojar solo el save, no el envio).
 2. **Enviar a aprobacion:** sigue exigiendo cadena; si el emisor no esta en grupo, AdminConcepto / primer grupo activo (regla ROL-1 ya documentada en AGENTS) arma la cadena **sin** poner al emisor como aprobador. No crear entidad "GrupoEmision".
 3. Bug solicitante = Fran / Cristian en escala: **no codear** hasta tabla #16.
-4. No tocar bandeja Compras (Fran: dejarlas).
+4. **Validar (prioritario con #16):** emisor sin rol aprobador no ve submenu **Aprobaciones**; si **Ordenes de compra** y **Estado de OC** para pendientes. Solo parche UX si con organigrama correcto la bandeja sigue visible por `compras:read`.
 
-**Bloqueo:** modelo de "grupo emision" distinto de `compras:write` no esta cerrado. No inventar tabla nueva.
+**Bloqueo:** sin organigrama #16 no hay pase P-24. No inventar tabla "GrupoEmision".
 
 ---
 
@@ -503,7 +503,7 @@ Numeracion = **matriz HTML** (igual que el analisis). No usar el detalle pormeno
 8. #14 (OV export + bug 33).
 9. #15 (AF exige OC; sin auto-alta).
 10. #9 + #24 (parametrizacion escalas + aflojar save OC) cuando llegue #16.
-11. #1 export/import de los tres maestros dichos.
+11. #1 traspaso one-shot de los tres maestros dichos (sin sync).
 12. #10 solo con flag de bodega nombrada.
 13. **No entrar:** #16, #23 modulo nuevo, fusion #13, espejo #1, bodegas cruzadas.
 

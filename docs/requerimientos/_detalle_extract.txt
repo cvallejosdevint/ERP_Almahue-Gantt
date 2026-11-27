@@ -1,0 +1,132 @@
+H|2. Detalle Pormenorizado por Dia de Reunion con el Cliente
+H|SEMANA 1: 21-22 OCTUBRE (Reuniones con cliente verificadas)
+H|Miercoles 21 de Octubre de 2026 - Guias Manuales, Hijas sin Saldo y Cierre de Contratistas
+P|Cliente / Solicitante(s) en Reunion: Maria Jesus Vial (MJ), Francisca (Fran) y Lupe Montero
+P|Fuente: Transcripcion y minuta reunion-2026-10-21-cliente.md
+P|Contexto y Decision de Negocio: Control en recepcion de guias de campo y cierre formal de faenas de contratistas al final del ciclo agricola.
+P|Acuerdos Formales de la Reunion:
+P|[#1 - Codeado sin revision] Registro de guias manuales de insumos sin obligatoriedad de factura inmediata.
+P|[#2 - Codeado sin revision] Hijas sin saldo: control de recepcion parcial sobre ordenes madre.
+P|[#3 - Codeado sin revision] Cierre operativo de contratistas al termino de la temporada agricola.
+H|Jueves 22 de Octubre de 2026 - Auditoria Contable: Anulacion de Asientos y Libro Mayor
+P|Cliente / Solicitante(s) en Reunion: Maria Jesus Vial (MJ), Lupe, Fran, Mario
+P|Fuente: Transcripcion y minuta reunion-2026-10-22-cliente.md
+P|Contexto y Decision de Negocio: Integridad del libro mayor: la anulacion no genera contra-asiento distorsionador; el comprobante pasa a estado ANULADO con motivo y queda fuera del libro oficial.
+P|Acuerdos Formales de la Reunion:
+P|[#4 - Codeado sin revision] Anulacion de comprobante contable sin emitir contra-asiento distorsionador; estado ANULADO con motivo registrado, visado por jefatura sin eliminacion fisica.
+P|Nota de consolidacion: Consolida items originales #11 (22/10) y #63 (05/11)
+P|[#5 - Codeado sin revision] Filtro del Libro Mayor excluyendo asientos anulados.
+P|[#6 - Codeado sin revision] Campo de comentario independiente en detalle del asiento (preservando la glosa).
+P|[#7 - Codeado sin revision] Exportacion a Excel y PDF con formato institucional en balances y presupuestos.
+H|SEMANA 2: 26-28 OCTUBRE (Reuniones con cliente verificadas)
+H|Lunes 26 de Octubre de 2026 - Reportes Financieros y Carga Masiva Tipo Agrosoft
+P|Cliente / Solicitante(s) en Reunion: Maria Jesus Vial (MJ) - presencial
+P|Fuente: Transcripcion y minuta reunion-2026-10-26-presencial.md
+P|Contexto y Decision de Negocio: Diferenciacion contable estricta: Estado de Resultados mensual versus Estado de Situacion Financiera clasificado al 31 de diciembre.
+P|Acuerdos Formales de la Reunion:
+P|[#8 - Codeado sin revision] Estado de Resultados mensual versus Estado de Situacion Financiera clasificado al 31/12.
+P|[#9 - Codeado sin revision] Carga masiva de asientos contables restrictiva tipo Agrosoft (transaccion atomica todo-o-nada).
+P|[#10 - Codeado sin revision] Presupuestos por departamento con semaforos porcentuales de ejecucion.
+P|[#11 - Codeado sin revision] Lineas de imputacion contable multiple en Orden de Compra.
+P|[#12 - Codeado sin revision] Alerta de dimensiones contables faltantes con solicitud directa al administrador.
+H|Martes 27 de Octubre de 2026 - Balance 8 Columnas, Notas de Cobro, Activo Fijo y Contratistas
+P|Cliente / Solicitante(s) en Reunion: Maria Jesus Vial (MJ), Francisca (Fran), Lupe, Mario, Jose Tomas
+P|Fuente: Minutas reunion-2026-10-27-am-cliente.md y reunion-2026-10-27-pm-cliente.md
+P|Contexto y Decision de Negocio: Balance acumulativo 1-ene a corte, notas de cobro (Asoex y OPB), reversa de proformas sin reapertura, activo fijo desde OC, cierre de contratistas, auditoria por modulo, honorarios y TAF. Fuente: transcripciones 27/10 manana y tarde, contrastado con 28/10 y 05/11.
+P|Acuerdos Formales de la Reunion:
+P|[#13 - Codeado sin revision] Balance de 8 columnas acumulativo anual desde el 1 de enero hasta el mes de corte.
+P|[#14 - Codeado sin revision] Notas de cobro: modalidad de gasto directo para Asoex y proveedores exentos.
+P|[#15 - Pendiente de codigo] Notas de cobro: calce por seleccion de facturas (filtro proveedor); Excel de entrada opcional, no unico camino; exportar detalle a Excel y PDF.
+P|[#16 - Pendiente de codigo] Reversa de proformas con solicitud previa. Mes cerrado: no reabrir el periodo; correccion sobre la linea del comprobante, sin asiento de ajuste.
+P|Nota de consolidacion: 27/10 [48:10] y [01:06:16]; el 05/11 [06:14] deja correccion sobre la linea, sin asiento de ajuste ni reapertura.
+P|[#17 - Pendiente de codigo] Activo fijo solo desde OC tipo Activo Fijo recepcionada; sin alta libre. Aviso si la OC no tiene factura asociada.
+P|Nota de consolidacion: Consolida items originales #27 (27/10) y #61 (05/11). Requisito de Agustin ratificado por MJ el 05/11 [02:21:18]
+P|[#62 - Pendiente de codigo] Notas de cobro OPB/embarcador: calzar N facturas, asiento Debe proveedores originales / Haber embarcador, y esas facturas no van a pago. MJ 27/10 [15:23] [22:10].
+P|[#63 - Pendiente de codigo] Asiento de cierre de contratistas: gasto agrupado por centro de costo; en Facturas por recibir el auxiliar (RUT) es obligatorio. MJ 27/10 [01:11:29]. Confirmado el desglose el 10/11 [01:29:18].
+P|[#64 - Pendiente de codigo] Auditoria por modulo (contratistas, insumos, activo fijo, contabilidad), no un modulo unico. La jefatura ve solo el suyo. MJ 27/10 [02:21]; permisos 05/11 [21:20].
+P|[#65 - Pendiente de codigo] Tipo documento boletas de honorarios 1001, 1002 y 1003 (con y sin retencion). 27/10 [54:13].
+P|[#66 - Pendiente de codigo] Boletas de notaria/exentas: se ingresan solo con rendicion; si no hay rendicion, no se cargan. Fran 27/10 [01:03:30].
+P|[#67 - Pendiente de codigo] Cuentas TAF (activo, depreciacion, gasto) en la parametrizacion de activo fijo, no como pestana del plan de cuentas. 27/10 [01:08:56]; 05/11 [02:18:38].
+P|[#68 - Pendiente de codigo] Omitir tipo de contrato en contratistas. MJ 27/10 [33:04].
+P|[#69 - Pendiente de codigo] Grafico de depreciacion lineal consolidada mensual, no por activo. 27/10 [24:36]; MJ 05/11 [02:18:10].
+H|Miercoles 28 de Octubre de 2026 - Tesoreria: Cartola Bancaria, Moneda Base y Estado de Cuenta
+P|Cliente / Solicitante(s) en Reunion: Lupe Montero y Maria Jesus Vial (MJ) (verificable por transcripcion)
+P|Fuente: Transcripcion transcripcion-2026-10-28-reunion.md
+P|Contexto y Decision de Negocio: Al contabilizar cada linea de la cartola se genera el asiento de banco y el numero queda en la linea. Tesoreria Pagos no arma otro asiento de banco. MJ lo pidio el 28/08; el 28/10 [02:30:57] es la demo del numero de asiento.
+P|Acuerdos Formales de la Reunion:
+P|[#18 - Codeado sin revision] Cartola bancaria: no duplicar movimientos al reimportar el archivo semanal del mismo periodo; se omiten las lineas ya cargadas y se avisa cuantas. [02:18:21]
+P|[#19 - Codeado sin revision] Flujo de caja: check Ver en pesos con tipo de cambio del Banco Central de hoy (informativo, no cambia saldos nativos). No es la cartola. [02:37:40] [02:39:10]
+P|[#20 - testeado y listo] Al contabilizar cada movimiento de la cartola se genera el asiento de banco y el numero queda en la linea. Tesoreria Pagos no arma otro asiento de banco. MJ 28/08; demo 28/10 [02:30:57]
+P|[#21 - testeado y listo] Devolucion a proveedor: precio comercial de la guia (o digitado); el stock baja al costo promedio; la guia de llegada no se desarma. [01:38:17]
+P|Nota de consolidacion: Consolida items originales #31 (28/10) y #59 (05/11). Cierre 12/11: documento nuevo Insumos > Devoluciones a proveedor; precio de guia o digitado; guia de llegada sin rebaja; DTE 52 IndTraslado 7 una por bodega; stock al CPP; NC 61 vinculada. Tests de servicio, canónico 52/7 y wizard local 12/11. Sin asiento de varianza (CU-65 espera listado). Sin emision SII live.
+P|[#22 - Codeado sin revision] Estado de cuenta por RUT (cliente, proveedor y productor). Folio de factura: visor PDF, no el libro. Pago o cartola: modal del movimiento. Historico exige rango Desde/Hasta. MJ Reu4 y 28/08; Lupe 22/10 y 28/10 [02:57:46]
+H|SEMANA 3: 03-05 NOVIEMBRE (Reuniones con cliente verificadas)
+H|Martes 03 de Noviembre de 2026 - Traspaso de Proformas, Reversa sin Apertura de Periodo y Calce de Guias
+P|Cliente / Solicitante(s) en Reunion: Devint (Carlos, Sergio) en AM; voz cliente en PM (sin nombre identificado)
+P|Fuente: Transcripcion y minuta reunion-2026-11-03-cliente.md
+P|Contexto y Decision de Negocio: Definicion sobre integridad contable: un periodo cerrado no se reabre bajo ninguna circunstancia. Toda correccion de proforma requiere protocolo formal de 2 vistos buenos y genera ajuste directo.
+P|Acuerdos Formales de la Reunion:
+P|[#23 - testeado y listo] No reabrir periodo contable desde Traspaso: las correcciones deben nacer directamente desde la proforma.
+P|Nota de consolidacion: AM=Carlos/Sergio; concepto ratificado en sesion PM con voz cliente
+P|[#24 - testeado y listo] Wizard de reversa: en periodo cerrado no ofrecer ingreso directo de clave; exigir motivo y 2 vistos buenos.
+P|Nota de consolidacion: AM=Carlos/Sergio; concepto ratificado en sesion PM con voz cliente
+P|[#25 - testeado y listo] Grilla de proformas filtrada por mes exacto (no arrastrar meses previos en rangos).
+P|[#26 - testeado y listo] Libro de Compras: no mostrar boton 'Contabilizar' si el documento no esta asociado a una OC o Proforma.
+P|[#27 - testeado y listo] Hijas de insumos: solo la ultima guia recepcionada ajusta el saldo de la orden madre.
+P|[#28 - testeado y listo] Calce de guias por codigo de articulo del maestro al recepcionar.
+H|Jueves 05 de Noviembre de 2026 - Reunion Sala Cliente: Organigrama Jerarquico, Aprobaciones por Area, Topes Multimoneda y Reglas de Negocio
+P|Cliente / Solicitante(s) en Reunion: Francisca (Fran) y Maria Jesus Vial (MJ)
+P|Fuente: Transcripcion y minuta reunion-2026-11-05-cliente.md (Screen Recording 2026-11-05 124610.mp4)
+P|Contexto y Decision de Negocio: Sesion principal con las clientes Fran y MJ. Se acordaron los 4 niveles jerarquicos del organigrama, el retiro de Administradores por modulo, la derivacion automatica de jefaturas y topes, topes multimoneda (CLP/USD/Yuan) y reglas colegiadas AND/OR.
+P|Acuerdos Formales de la Reunion:
+P|[#29 - testeado y listo] Estructura jerarquica unificada de 4 niveles acordada con Fran y MJ (Gerencia General, Gerencia de Area, Jefatura, Analista/Asistente).
+P|[#30 - testeado y listo] Retiro definitivo del mantenedor 'Administradores por modulo'; control de acceso y operacion basado estrictamente en roles.
+P|[#31 - testeado y listo] Administracion de usuarios ligada a la jerarquia: seleccion por area/rama y nivel con derivacion automatica de jefatura y topes.
+P|[#32 - testeado y listo] Mantenimiento de grupos y ramas de aprobacion por area operativa (Agricola, Packing, Finanzas, Contratistas) con topes diferenciados.
+P|[#33 - testeado y listo] Regla estricta de visacion: la orden de compra siempre pasa por la jefatura del area
+P|[#34 - testeado y listo] Tope maximo de visacion obligatorio en el ultimo aprobador de la escala (Gerencia General) para contencion de errores de tipeo.
+P|[#35 - testeado y listo] Topes de visacion multimoneda (CLP, USD, Yuanes) con tipo de cambio oficial del Banco Central editable y persistido fijo.
+P|[#36 - testeado y listo] Modalidades colegiadas multi-aprobador: Unanime (AND) para aprobaciones conjuntas y Paralelo (OR) para suplencia operativa en faena.
+P|[#37 - testeado y listo] Recetas de insumos asociadas al embalaje (no a un solo packing) y consumo repartido por packing con centro de costo.
+P|[#38 - testeado y listo] Consumo de insumos valorizado al precio promedio ponderado del stock mensual de bodega (sin FIFO rigido por guia).
+P|[#39 - testeado y listo] Stock de guias de insumos se incrementa exclusivamente al confirmar la recepcion fisica en faena con adjuntos y fotografias.
+P|SEMANA 4: 10 NOVIEMBRE 2026 (Reunion sala cliente - organigrama, reversa y compras servicio)
+P|Cliente / Solicitante(s) en Reunion: Maria Jesus Vial (MJ), Francisca (Fran), Jose Tomas; Devint (Carlos)
+P|Fuente: Transcripcion transcripcion-2026-11-10-reunion.md y minuta reunion-2026-11-10-cliente.md
+P|Acuerdos Formales de la Reunion (cierre codigo 11/11):
+P|[#40 - testeado y listo] Reversa automatica al completar el 2o VB Contabilidad: no se pide PIN ni clic Ejecutar al solicitante. Si la auto-ejecucion falla, queda habilitada la ejecucion manual sin PIN. Touch: aprobarVbContabilidadSolicitud > reversarProforma; toast en Contabilidad > Reversas.
+P|[#41 - testeado y listo] OC de servicio fuera de centralizacion mensual: la recepcion confirma el mes contable y arma asiento gasto vs Facturas por recibir; la factura solo se vincula con estado RECEPCIONADA. Centralizan contratistas (traspaso) e insumos (cierre bodega). Touch: oc-estado.util, planAsientoRecepcion, omit SERVICIO/ACTIVO_FIJO en centralizacion.
+P|[E7 - testeado y listo - cierre 16/11/2026] Confirmaciones y avisos del sistema quedan visibles encima del modal de edicion (sin cancelar el padre). En sala organigrama 10/11 [17:06] y reaparicion insumos 13/11 [37:18] el mensaje quedaba detras de la ventana. Touch: modal.tsx (portal a body) + modal-stack.ts; E2E test-modal-avisos-sistema.mjs. Detalle: docs/requerimientos/cierre-2026-11-16-organigrama-modales-escala.md y docs/sesiones/reunion-2026-11-10-validacion-errores/README.md.
+P|Nota de cierre 11/11/2026: deploy prod + migrate; detalle local en docs/sesiones/reunion-2026-11-10-validacion-errores/README.md (E1-E7). E7 modales apilados corregido 16/11/2026.
+P|SEMANA 5: 13 NOVIEMBRE 2026 (Reunion sala cliente - proforma, insumos y recepcion de OC)
+P|Cliente / Solicitante(s) en Reunion: Maria Jesus Vial (MJ), Francisca (Fran). Sergio entra al cierre. Se despiden de Mario. Devint (Carlos) en la sala.
+P|Fuente: Transcripcion transcripcion-2026-11-13-reunion.md y minuta reunion-2026-11-13-cliente.md
+P|Sala 13/11: lo pedido en esa reunion queda testeado y listo en codigo local (sin deploy de produccion en este cierre).
+P|[#42 - testeado y listo] Orden de aplicacion con bodega por linea. El cliente prefiere elegir la bodega primero.
+P|[#43 - testeado y listo] Familias y subfamilias de insumos separadas de activo fijo y de contratistas. El articulo se elige en la OC sin pedir depreciacion.
+P|[#44 - testeado y listo] Movimiento de bodega: primero el tipo. La bodega de destino solo si es un traslado.
+P|[#45 - testeado y listo] Quien solicita y tambien puede aprobar igual envia a aprobacion y recibe el aviso. No queda aprobada sola.
+P|[#46 - testeado y listo] La cadena que se muestra corta en el tope del monto. No mostrar el eslabon siguiente.
+P|[#47 - testeado y listo] La receta de embalaje va en parametrizacion, no dentro de la pantalla de consumo.
+P|[#48 - testeado y listo] Al declarar el consumo por packing, la existencia de cada material es la suma de todas las bodegas (no el stock de una sola). [53:27] [53:47].
+P|[#49 - testeado y listo] La orden de aplicacion es solo de insumos agricolas. Cajas y materiales van por receta o por consumo manual.
+P|[#50 - testeado y listo] La orden de aplicacion muestra 8 a 10 lineas de insumo en la vista (no recortar a 5). [21:49] [22:10] [22:21] no es un modulo de horas.
+P|[#51 - testeado y listo] Alerta si la fecha no cae en el periodo abierto, en todo ingreso. Hoy el aviso esta solo en la orden de aplicacion (#55).
+P|Misma sala 13/11, ya revisado en local:
+P|[#52 - testeado y listo] Al aprobar la proforma se ve el detalle de los ingresos diarios: fecha, contratista, labor o trato y monto. Visto en QA local el 14/11.
+P|[#53 - testeado y listo] El asiento de cierre y su PDF muestran el tipo de cambio USD del dia del asiento, o del habil anterior. No se recalcula el debe ni el haber. Visto en el cierre de octubre (asiento 20260013).
+P|[#54 - testeado y listo] En un comprobante contabilizado o anulado no se ofrece Editar glosa. El comentario se guarda aparte (#6). Visto en QA local el 14/11.
+P|[#55 - testeado y listo] Si la fecha de la orden de aplicacion no cae en el periodo abierto, se muestra un aviso y se puede guardar igual. Visto en QA local el 14/11.
+P|[#56 - testeado y listo] Auditoria de insumos: solo solicitudes, aprobaciones y rechazos, con el nombre de la persona. No el movimiento diario de bodega.
+P|[#57 - testeado y listo] Consumo por packing: lo declara el analista y lo aprueba la jefatura. El stock baja al aprobar.
+P|[#58 - testeado y listo] Consumo manual: un item suelto, sin receta y sin dosis por hectarea.
+P|[#59 - testeado y listo] Recepcion de la OC antes de asociar la factura. La fecha de recepcion es la fecha contable. El menu queda entre Aprobaciones y Libro de compras. La grilla local no cargo: faltan columnas en la base.
+P|[#60 - testeado y listo] Fotos y comentarios de la recepcion son opcionales.
+P|Notas de la sala que no suman un acuerdo nuevo:
+P|El stock de la orden de aplicacion baja al aprobar y no mientras esta pendiente. Se probo en la sala y se mantiene.
+P|Con el periodo de contratistas cerrado, pedir la modificacion abre la solicitud de reversa (motivo y dos vistos buenos) y no reabre el periodo. Cierra el hueco visto el 13/11 sobre #16 y #24.
+P|El numero de proforma en la referencia de auditoria lo anoto Carlos en la sala. No lo pidio el cliente. Quedo codeado, fuera de esta matriz.
+P|El divisor del consumo (/100 o /1000) lo cierra el encargado de bodega. No es un acuerdo cerrado.
+P|El costo del insumo en la lista de stock por bodega esta en la planilla de Carlos y no esta en el audio. No entra en la matriz.
+P|Acuerdo operativo, sin cambio de codigo: las facturas del ambiente de prueba rechazadas por el SII no se usan; valen las aceptadas. Hasta que el ERP pase a produccion, la factura operativa sale del portal GoSocket. Un documento de ese portal no sirve para probar el ERP: son ambientes distintos.
+P|Nota de cierre 14/11/2026: el codigo de #52 a #60 esta en local. No hay deploy ni migrate de produccion en este cierre.

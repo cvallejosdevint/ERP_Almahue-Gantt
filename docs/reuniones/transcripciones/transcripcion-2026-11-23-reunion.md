@@ -1,0 +1,917 @@
+# Reunion Almahue 2026-11-23 tarde (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-11-23 171925.mp4 (02:17:10)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:13] Hola, buenas tardes. ¿Me escuchan? Bien. Mari y Fran, ¿cierto?
+- [00:33] Sí.
+- [00:34] Sí.
+- [00:35] ¿Cómo está el inicio de la semana?
+- [00:37] ¿Cómo estuvo el fin de semana corto?
+- [00:41] ¡Ah! Un pestañeo.
+- [00:44] Sí, un pestañeo.
+- [00:46] Revisando el documento con las correcciones que nos mandaste...
+- [01:03] Y hay una duda que me quedó... era una frase, voy a aprovechar el tiro de preguntar.
+- [01:10] Que en una parte dice que el punto 3 de la primera página dice que la creación de toda la parametrización va a ser transversal, si creo un artículo en AlmaWeb y que se refleje en ALM.
+- [01:24] Que por ejemplo, si yo creo, no sé, un centro de costo que sea Cereza, que esté en ALM y en AlmaWeb, que se vea reflejado en las dos empresas.
+- [01:41] Ok, yo creo que eso tenemos que verlo bien, porque AC, eso yo creo que tardaría en poder desarrollarse, ya que todo lo que se realizó como de la integración de este ERP, fue hecho desde un principio pensando que no se iban a cruzar, como la información de ALM con AlmaWeb.
+- [02:06] Del punto de atrás de las mejoras, ¿cierto?
+- [02:09] Sí.
+- [02:19] Ya, lo que pasa es que la idea de que la parametrización sea transversal es porque si no vamos a tener que crear todos los clientes en una empresa, todos los clientes en la otra.
+- [02:32] Ahí, en ese caso, lo que se podría utilizar, porque todo lo que es parametrización tiene la posibilidad de exportar e importar.
+- [02:39] Yo creo que esa es como la opción que se podría utilizar para... porque si no, ahí la lógica igual se nos podrían cruzar los cambios que se pueden realizar de una empresa a la otra, yo creo que eso es como lo más delicado.
+- [02:53] Ya, entonces habría que ver la idea, la opción de copiarlo en la otra empresa.
+- [02:57] Sí, yo creo que eso podríamos hacer porque...
+- [02:59] ¿O que era la opción, por ejemplo, de crearlo en otra empresa?
+- [03:04] Claro, también podría ser esa opción.
+- [03:06] Sí, yo creo que eso a nivel de parametrización podríamos hacer de que haya un botón de duplicar, para que cada una pueda obtener los datos de la otra, pero a nivel de que como que queden como cruzados, ahí sí, porque por cada una de las empresas se genera como una base de datos independiente.
+- [03:20] No, no hay problema.
+- [03:31] Pero si por ejemplo, lo que es artículo y lo que es centro de costo, como decías, por ejemplo, cuando la gente lo crea en ALM, igual se ve reflejado en Almago.
+- [03:42] Como que lo crean en una pura empresa y se refleja en Almago.
+- [03:46] Ah, como que está pasando eso erróneamente, ¿o no?
+- [03:52] No sé si será raro o no, pero funciona.
+- [03:56] Mmm, porque al menos como debería funcionar es que si uno crea un artículo que en una empresa, no en las dos.
+- [04:03] Ya, ahí se podría hacer como con un botón así como también en ALM o una cosa así.
+- [04:09] Sí, yo creo que quizás lo que sería conveniente es que puedan visualizarse quizás las bodegas de una u otra.
+- [04:21] Ay, no sé si ahora va a incluir algo.
+- [04:25] Hay que buscar como la forma de que tengan como interacción igual.
+- [04:29] No sé, dijo algo de la bodega, ¿cierto?
+- [05:08] Y después la quería facturar con la referencia de la guía, ya que trae toda la información prácticamente de la factura y no me da la opción de elegirla.
+- [05:18] ¿Así como de asociar la factura a la guía?
+- [05:20] Sí.
+- [05:23] Y de hecho lo intenté por AlmaWeb cuando recibí la guía, la recepcioné en bodega, hice los consumos, todo el tema, y después quería asociarla a la factura y no me salió la opción.
+- [05:33] Miren, podríamos realizar la prueba en vivo, aprovechando de que justo lo que íbamos a revisar hoy día era insumos y activos fijos, partiendo con insumos para que veamos el caso. ¿Les parece? Ahí se ve. Perfecto.
+- [05:58] Y acá estoy en mi sesión, en septiembre.
+- [06:02] Perfecto.
+- [06:02] Entonces acá creo que tenía la sesión de la AFRAN.
+- [06:18] Y por ejemplo, ¿acá viste que abrí el usuario de la AFRAN?
+- [06:20] Sí.
+- [06:21] ¿Y no le preguntó en qué mes estaba trabajando?
+- [06:25] Toda la razón.
+- [06:26] Pero antes le he preguntado a la Fran y a mí no, y ahora me pregunta a mí y no a la Fran.
+- [06:34] Podríamos hacer el tema de la limpieza de temporales porque creo que esa vez la hicimos solamente en el Edge y nos faltó acá en el Chrome.
+- [06:42] Eso podría ser.
+- [06:43] ¿Dónde era aquí?
+- [06:44] Ahí era en más herramientas, abajito, abajito.
+- [06:51] Y ahí abajito dice herramientas para desarrolladores.
+- [06:57] Perfecto, ahora expandamos a visto.
+- [06:58] Y donde dice, dame un segundo que lo estoy haciendo acá porque se me olvida, es en Application, de los que están un poquitito más arriba, eso, ahora hay que ir donde dicen de la izquierda Storage, el que está más arribita, eso, y darle a Clear Selected, ahora recarguemos la página, cerremos esa ventanita de arriba así que se te abre a la derecha,
+- [07:32] ¿Ahí?
+- [07:33] La otra, esa.
+- [07:35] Recarguemos y probemos ahora.
+- [07:46] Ahí sí.
+- [07:47] Sí, me desconozco por qué las actualizaciones no están aplicándose al momento de ingresar también.
+- [07:54] Lo voy a averiguar para que no vaya a ocurrir que queden como estos de fácil mientras estamos en este proceso de...
+- [08:00] De prueba.
+- [08:00] Sí.
+- [08:01] Ya, mira, ahí está y en el M.
+- [08:03] Perfecto.
+- [08:04] Ya, acá voy a emitir un documento y voy a hacer una guía de despacho.
+- [08:13] Perfecto.
+- [08:14] Acá en septiembre, septiembre, para que no me tire ninguna.
+- [08:26] Y el producto, ya, va a ser un producto este que creo que tengo 10.
+- [08:37] Acá igual podría decir cuánto hay en stock.
+- [08:41] Ya.
+- [08:42] Pero creo que me quedan 10, según mi memoria.
+- [08:46] Esto es ventas, generar orden de venta.
+- [08:49] Por ejemplo, acá en tipo de referencia, no hace ninguna referencia porque no estoy haciendo una orden de venta.
+- [08:54] Entonces acá no voy a poner nada y acá nada.
+- [09:49] Hora de salida a las 15.12 y la fecha de llegada a la misma vía.
+- [10:07] Y ahí dice que se hizo a las 67.
+- [10:09] Perfecto.
+- [10:10] Ya, bueno, a ver el PDF, no sé si lo va a mostrar.
+- [10:14] Ya, ahí está el PDF.
+- [10:16] Y ya me voy a AlmaWeb.
+- [10:21] Entonces acá yo me voy a Compras y veo el libro de compras.
+- [10:28] Exacto.
+- [10:28] O sea, acá sincronizo. Ya, acá una mejora también era que si yo estoy en septiembre, me salga como actualizar septiembre nomás.
+- [10:35] Perfecto. Esto es el sincronizar de los libros.
+- [10:46] Si tú lo que haces es sincronizar, que sea en el mes.
+- [10:51] Ya. Y acá yo veo los pendientes. Ya, ¿cómo los veo?
+- [10:55] Ya, en... Me sale libro de guías. Acá está la 67.
+- [11:06] Perfecto.
+- [11:07] Ya, entonces como me llegó la guía, yo voy a hacer un ingreso en la bodega.
+- [11:12] ¿Cierto?
+- [11:13] Exacto.
+- [11:13] Ya, entonces, entrada de proveedor, la fecha es septiembre, estado confirmado, bodega de origen, debería ser a qué bodega yo lo voy a destinar, no bodega de origen.
+- [11:26] Ah, claro, bodega de destino sería.
+- [11:27] Vamos a centrar. El artículo es este, la cantidad son 10 y el precio creo que eran 5.000. Sin factura, pero acá debería... ya, no importa. Sin factura. Y acá guía de despacho recibido original dice no aplica. Y si yo veo todas las guías...
+- [11:48] Eso. Y ahí lo asocia a la entrada. Sí. Ya. Entonces, yo... Bueno, pero aquí terminamos. Pero si yo quiero emitir la factura, yo quiero emitir un DTE, no me sale la opción de la guía de despacho para emitir una factura.
+- [12:17] ¿Cómo? ¿Tomarse de esa guía que se creó para crear los datos de la factura?
+- [12:21] Claro, o sea, por ejemplo, acá yo sé que las órdenes de venta yo las puedo facturar, pero la idea es que las guías de despacho también las pueda facturar.
+- [12:30] Ah, perfecto, perfecto.
+- [12:34] Porque si no tendría que ser una orden de venta referenciada a la guía de despacho y después la factura referenciada a la orden de venta.
+- [12:41] Entonces acá en esta lista también te debería aparecer la guía de despacho con el botón de facturar y que ahí te levante como los datos ya para realizar la factura y darle siguiente prácticamente.
+- [12:51] Claro, por ejemplo acá, si yo pongo guía de despacho me sale para emitir una guía, pero no para facturar la guía.
+- [12:57] En ese caso, por ejemplo, sería bueno que te salga como abajito la guía que generaste con el botón facturar, así como está esa factura que está ahí abajo.
+- [13:05] Claro, pero por ejemplo acá, yo esta nota de venta yo la había hecho en septiembre, igual me la emitió en noviembre.
+- [13:14] Sí, de hecho está como...
+- [13:15] Bueno, de hecho lo puse como una observación porque si yo veo el historial y todo, me sale con fecha septiembre.
+- [13:22] Sí, sí.
+- [13:24] O sea, si pudiera ver el borrador, no sé si puedo ver el borrador. Acá parece que me salía.
+- [13:29] Que acá están los datos y yo le puse septiembre en fecha de emisión y fecha de vencimiento septiembre.
+- [13:35] Y después fui avanzando y no le cambié nunca la fecha en otra parte. Y aún así me la emitió en noviembre.
+- [13:41] Sí, ahí tengo que revisarla. Eso efectivamente es un error del sistema, me imagino que a lo mejor tiene que ver, porque cuando la ves afuera también te aparece como... parece 23 del 11.
+- [13:52] De hecho me aparece la fecha de día y la hora que estaba haciéndola.
+- [13:55] Sí, sí, eso mismo me había fijado.
+- [13:57] Porque se quedó con la fecha de emisión.
+- [14:00] Sí.
+- [14:01] Real.
+- [14:03] Ahí en ese caso tendría que mostrarte la fecha en la que se digitó el documento.
+- [14:08] O sea, lo ideal es que muestre la fecha que yo estoy tabulando en la orden de venta, porque nos va a pasar quizás que no sepamos estar en diciembre y todavía estamos cerrando el libro en noviembre y ingresando órdenes de venta.
+- [14:21] Entonces, la idea es poder trabajar con el mes anterior.
+- [14:24] Un segundo, que estoy aprovechando de tomar nota.
+- [15:00] Con respecto a la generación de la factura, en base a la guía de despacho, se tiene que levantar igual.
+- [15:08] Por ejemplo, cuando uno le da el botón facturar, como el mismo visualizador ese que uno le da al siguiente, pero con los datos ya cargados de la guía, ¿verdad?
+- [15:16] O sea, si se puede, por ejemplo, tener la guía y poner facturar, sería ideal, porque al final se supone que si la guía la aceptaron es porque está bien emitida.
+- [15:26] Ya. ¿Existirá como la posibilidad de que en algún momento se tenga que corregir la guía para tener como la acción de...
+- [15:37] Bueno, en ese caso con la guía, no sé si es que hay una mala, la guía se modifica o se anula y se genera otra.
+- [15:44] O sea, se supone que cuando la guía la recepciona el cliente, se da como por chequeada que está bien emitida.
+- [15:52] Por ejemplo, en este caso, si al M le hace una guía de despacho al MAUE y al MAUE la recepciona, se da por hecho de que está buena.
+- [16:05] Y no deberían haber modificaciones.
+- [16:07] Se supone que la guía es para que nosotros podamos recibir el producto. Entonces, si viene en diferencia el producto o el precio, ya hay que rechazar la guía y anularla.
+- [16:18] Y, por ejemplo, cuando te rechazan una guía, ¿la generas de nuevo? ¿Cómo para corregirla?
+- [16:28] Sí, como que la guía no tiene... Es como una factura emitida a la guía. Al final habría que anularla y hacer una guía de nuevo.
+- [16:43] Perfecto. Más que nada pensaba en caso de que, por ejemplo, porque acá esto te va a decir igual el estado de las guías, y pensando en que cuando te llegue un rechazo, como tener la opción de...
+- [16:54] ¿De editarla?
+- [16:55] De emitir, de hacer como editarla y que te permita generar como con un nuevo número.
+- [17:00] Ah, eso se puede hacer, pero al final no sería la misma guía.
+- [17:04] Exacto.
+- [17:04] Sí.
+- [17:05] Eso lo podríamos implementar, ¿verdad?
+- [17:07] Claro.
+- [17:07] Ya, claro, porque si te aceptan la guía, como tú dices, se toma por hecho que está bien y no deberías modificarla en ese caso.
+- [17:20] Exacto. Por eso sería bueno que no podamos emitir una factura en base a una guía. Ahora quizás van a haber casos en que se emitan tres guías y esas tres guías van a ser una factura. Pero a ver si se pueden asociar o algo así.
+- [17:32] Claro, sí, acá nos falta entonces como tener el listado de las emisiones, independiente tipo, porque por lo que veo aquí te está saliendo solamente la... como eso de ahí abajo son las órdenes de venta, si mal no me equivoco.
+- [17:46] Sí, acá me salen solamente las órdenes de venta y si me voy a insumos tengo el libro de guías.
+- [17:51] Claro, acá nos faltaría entonces. Y en ese caso, por ejemplo, porque igual las guías de despacho se tienen que emitir también desde insumos, no solamente desde acá de ventas, ¿verdad?
+- [18:02] La guía de despacho, sí.
+- [18:06] Y no creo que no tenemos un emitir DTE en insumos, ¿verdad?
+- [18:11] No.
+- [18:12] Solamente es de acá.
+- [18:14] Ya, mira, entonces, en ese caso tendríamos que tener acá listado, en compras, por ejemplo, también, o sea, perdón, en ventas también van a, está bien que esté la posibilidad de emitir guías, ¿verdad?
+- [18:26] Corresponde que esté también en ventas.
+- [18:30] Oye, mira, aquí estoy en el libro de guía y no me aparece.
+- [18:32] ¿Qué será?
+- [18:37] Porque creo que estamos en la otra empresa.
+- [18:40] No, en ALM.
+- [18:44] Si le pones traer de GoSocket.
+- [19:00] Qué raro.
+- [19:01] Si le pones el filtro de todos.
+- [19:03] O quizá aquí está parametrizado para que sean las guías recibidas nomás.
+- [19:07] No las emitidas.
+- [19:08] Sí, sí, yo creo que eso tiene que ser.
+- [19:10] Solamente tengo que estar en la emitida.
+- [19:11] Si me voy al Magweb aparece el libro de guía y me van a aparecer las dos.
+- [19:15] Sí, están solamente para las recibidas.
+- [19:18] ¿Faltaría un detalle de las emitidas?
+- [19:22] Claro, porque aquí te deja guías recibidas, guías emitidas, y en la guía de emitidas te deja emitir.
+- [19:32] No, acá en la emisión de DTE no tengo el detalle, no tengo de las guías emitidas.
+- [19:39] Ya, si voy a tener que ordenarlo, yo cacho que voy a dejar así como el libro, más que como emitir DTE,
+- [19:48] Voy a pasar el botoncito de emitir las guías de despacho al libro de ventas.
+- [19:52] Mira, por ejemplo, acá están las guías en el libro de ventas, pero ninguna opción me da facturar.
+- [20:04] Te sale la opción de contabilizar, ¿verdad?
+- [20:06] Estas dos son guías de despacho. Yo las dejaría aparte del libro de ventas.
+- [20:17] ¿Lo sacamos de venta la recepción?
+- [20:19] Sí, yo el libro de ventas dejaría efectivamente las facturas de ventas.
+- [20:23] Ya. Y quizás tendría otro ítem dentro de mis moventas que sea guía emitida o algo así. Sí, yo creo que lo mejor es separarlo, separarlo bien. Sí, y que la opción de guía emitida me dé la opción de facturar. Entonces yo creo que va a quedar como un libro de guía. Una cosa así. La opción de ver las dos listas. Igual que el de insumo de recibidas, tendría que ser uno de emitidas. Sí, exactamente, exactamente. Y ahí manejar todo lo que es guía de despacho.
+- [20:55] Sí, y quizás ahí tendríamos que ver, porque quizás en el de insumo igual podrían ser las guías emitidas, porque si la bodega se va a mover con ingresos y salidas, igual sería bueno que la persona de abastecimiento tenga como ese detalle.
+- [21:11] Y en ese caso, por ejemplo, ¿va a ocurrir en algún momento de que una orden que se generó en, por ejemplo, en ventas e insumos tenga que así como asociarle una guía de despacho?
+- [21:27] O sea, por ejemplo, la de insumos, todo lo que es bodega de material o de agroquímicos debería siempre estar con guía para entrar y para salir. Siempre. Y la facturación viene después. ¿Por qué? Porque actualmente se hacen guías para el traslado que no constituyen venta.
+- [21:50] Entonces, ¿cuál va a ser la diferencia? Que si nosotros nos tomamos una guía para emitir una venta, esa guía debería tener la opción de poder modificar monto.
+- [22:06] Ok. Y las modificaciones de monto, ¿por qué se generarían por negociación?
+- [22:14] No, porque, por ejemplo, hoy en día ya se trasladan X material, por ejemplo, en los mismos páginas.
+- [22:22] Supongamos que en cantidad es exacta, pero siempre lo llevan a un precio de un peso, porque es solamente para el traslado.
+- [22:32] Entonces, después de que termina la temporada, ellos liquidan los materiales y ven cuánto me devolviste y cuánto es lo que me tienes que pagar.
+- [22:39] Ya puede ser que nosotros tengamos que pagar materiales o ellos no tengan que pagar a nosotros.
+- [22:44] Entonces, ahí ya viene un precio de venta. El precio de venta viene como con un fee de ganancia.
+- [22:49] Ok. Por ejemplo, si vamos a tener la posibilidad de generar guías de despacho en ventas y en insumos, ¿si tendrían que cruzarse? Así como, por ejemplo, en ventas yo puedo ver las guías de despacho de insumos y viceversa, ¿o se mantiene como mundo aparte?
+- [23:18] Mira, yo lo mantendría como mundos apartes, porque, por ejemplo, en la exportadora, las ventas van a venir de la orden de venta, pero si yo pienso en una agrícola, la venta va a venir del movimiento de bodega, de abajo.
+- [23:45] No sé si, por ejemplo, es que no le veo la utilidad de que puedan ver, por ejemplo, las cosas de venta en insumo al menos, ¿no? No sé si es que eso suma o no.
+- [24:09] O sea, es que igual para la persona de abastecimiento sería bueno ver la guía de despacho y que salen y que entran para un control de ello.
+- [24:15] Ya, en ese caso, si por ejemplo sirve que vea las de, así como la empresa en general, podríamos tener como un check de ese como el todos, pero que sea mostrar guías de despacho, no sé, pues si estoy en insumos, que muestre las de ventas.
+- [24:36] Como que, por ejemplo, ese check que aparece, el que estamos viendo en la pantalla todos, limita que solamente, si no está marcado, muestra solo los del periodo de ahora, ¿verdad?
+- [24:47] ¿Ya?
+- [24:47] Podríamos hacer lo mismo, pero con las guías de despacho que muestre o no muestre las guías de despacho en general.
+- [24:55] O que muestre solamente las del módulo, por así decirlo.
+- [24:57] Como las que se emiten en el módulo.
+- [25:01] Exacto.
+- [25:02] Solamente el insumo que se muestra las que se emiten en el módulo.
+- [25:06] Exacto.
+- [25:07] Y ahí en venta que aparezcan todas, como el libro completo.
+- [25:10] Claro, y ahí podrías, en caso de que necesites ver la otra visualización donde están todos, lo desmarques o lo marques.
+- [25:17] Ya.
+- [25:18] Y así igual se podrían consultar las guías de que se generaron tanto de ventas o de insumos.
+- [25:27] En ventas.
+- [25:28] Exacto.
+- [25:30] O sea, tendríamos como un libro de guía al final, ahí arriba.
+- [25:34] Exacto.
+- [25:34] Pero es el abajo del libro de ventas, el libro de guías.
+- [25:37] Exacto.
+- [25:38] Y ahí ves, o arriba, cosa de poder ir viendo al tiro si hay que facturarlo o no.
+- [25:46] Exacto.
+- [25:46] Y por ejemplo también podríamos dejar, eso ya teniendo como la implementación un poco más lista, podríamos como discutirlo, de dejar por ejemplo la guía de despacho recepcionadas, que venga como con una marca de que no está asociada a nada, así como que sea fácil de identificar.
+- [26:01] Porque supuestamente cuando uno recibe la guía de despacho te la tiene que listar y uno tiene que marcar como, al menos con GoSocket, una como marca de que uno recibió el documento, que no es la aceptación, es como un previo a la aceptación que tiene.
+- [26:20] Ya. Consulta a Carlos, ¿tú sabes, por ejemplo, si se puede hacer una segregación entre las que son constituye 20 y las que son solo traslado?
+- [26:27] ¿De las guías de despacho? Si, por ejemplo, porque al momento de realizar como un traslado interno sería como el mismo route, por así decirlo, ¿verdad?
+- [26:41] Sí, ahí lo que sería, también sería como el destino, ¿no?
+- [26:46] Si no, lo otro sería que nos antepongamos un poco a la situación y, por ejemplo, en el formulario de que se generan las guías de despacho,
+- [26:53] Sí, marcarlo si es que, tener como la opción de marcarlo si es que es interno o si es que es externo y ahí podríamos como ir clasificándola.
+- [27:06] Sí, porque acá no lo veo como, sale como guía de despacho nada más, pero no sale si es cuantitud de venta, no cuantitud de venta, no sale esa información.
+- [27:20] Nosotros podemos cambiar, por ejemplo, acá algún detalle que se pueda ingresar.
+- [27:27] ¿Las columnas?
+- [27:28] ¿Eh?
+- [27:29] Sí, sí, se pueden agregar más columnas.
+- [27:31] Pero ustedes no tienen de dónde sacar si constituye o no venta, porque esa es condición de venta.
+- [27:36] Por eso te decía que teníamos que como que cuando se genera la guía de despacho, agregarle como un ítem nuevo para identificarlo.
+- [27:43] Que sería como a nivel interno nomás, que no sea como un ítem que vaya a salir en la misma guía.
+- [27:50] Porque igual cuando yo emito la guía de despacho, aparece.
+- [28:02] Ya sepa...
+- [28:08] Pucha, el sistema pesado.
+- [28:10] Está bien, está bien.
+- [28:15] Acá ya producto.
+- [28:16] Y acá, en el tipo de traslado, tendría que ser como la condición, que es o constituye venta o es otro traslado no venta.
+- [28:32] ¿El otro traslado no venta se ocupa cuando es un traslado interno?
+- [28:35] Sí, el otro traslado no venta es como el que más se ocupa para la guía, porque nosotros igual trasladamos hartos bins, totes, que son internos.
+- [28:43] Pero eso sería como la... bueno, la idea es que aparezca cualquiera de estos seleccionables en el detalle principal, en el libro de guía.
+- [28:54] ¿Podríamos tener esa columna que sea el tipo de traslado?
+- [28:58] Eso, tipo de traslado.
+- [29:00] ¿Te parece?
+- [29:00] Sí.
+- [29:02] Perfecto. Por ejemplo, ahí en las guías recepcionadas te aparece la opción de ver el EGML, ¿verdad?
+- [29:09] Deja cambiar la...
+- [29:12] ¿Sí?
+- [29:13] Ver PDF.
+- [29:14] El de al ladito, que dice... Ah, sí, perfecto. Y en aquí, bueno, sí, sí, ya no, pero teniendo ya esta confirmación de que llega la data, nosotros podemos generar la columna del tipo, y ahí podrías tener el filtro más dinámico y no tendríamos que agregar nada nuevo.
+- [29:53] Sí.
+- [29:54] Así que sí, está fácil de agregarlo, así lo agregaríamos como un filtro rápido, que sea...
+- [30:00] ¿Qué tipo de destino?
+- [30:02] Por ejemplo, las que constituyen venta deberían poder facturarse, las que son trasladados no venta, no.
+- [30:12] Voy a tomar nota de eso entonces para que en las acciones, dependiendo de eso, te muestre el facturar o no.
+- [30:18] Sí, sería bueno.
+- [30:20] Y bueno, dentro, por lo que me dijiste ya estaban probando lo que eran insumos, ¿verdad?
+- [31:07] Sí, ahí estuvimos en algunas pruebas.
+- [31:37] A ver si es que, por ejemplo, lo que hicimos la otra vez es que nos falta algún ítem, alguna relación con alguna otra pantalla.
+- [31:43] ¿Pero en Insumo o en general?
+- [31:45] En Insumo, vamos página por página en Insumo.
+- [31:47] Ya.
+- [31:49] Por ejemplo, acá, en la generación de nuevo artículo, no sé si es que la han visto, han podido generar nuevo artículo.
+- [31:57] Sí, de hecho, materiales, materiales de armado y caja, la que les creé yo.
+- [32:02] De hecho, se nota que están con mayúsculas.
+- [32:04] Sí, y eso es un tema. ¿Podemos dejar que todo sea mayúscula?
+- [32:09] Voy a anotarlo.
+- [32:10] Sí, tenemos un tema con las minúsculas.
+- [32:15] Sí, sí, a mí también me da tos cuando uno está con mayúsculas.
+- [32:20] Sí, y lo otro que me pareció raro es que, bueno, no me acuerdo en qué módulo fue, pero, por ejemplo, salía ya creadora y salía mi nombre o mi correo.
+- [32:29] Ah, creo que lo habíamos visto también la reunión pasada, que también pasó en un módulo, de que a veces aparecía con el correo y a veces aparecía con el nombre.
+- [32:40] Sí.
+- [32:41] Sí, sí, ahí lo tengo anotado en el otro documento donde nos pasó, pero bueno, voy a revisar acá lo que vendría a ser insumos.
+- [32:53] Todos los campos hasta el nombre tienen que ser con mayúscula, ¿verdad?
+- [32:56] Sí. Y lo otro, ver si el código te lo puedes ir dando automático.
+- [33:07] En este caso, por ejemplo, ¿ustedes tienen códigos parametrizados por los artículos?
+- [33:19] O sea, es que el código lo da automático el sistema.
+- [33:22] Ah, ok, un correlativo.
+- [33:24] Sí.
+- [33:26] Entonces, mira, dale un...
+- [33:27] Si no me equivoco, depende de la subfamilia.
+- [33:32] Dale un nuevo artículo.
+- [33:36] Es que acá, si no me equivoco, tengo que ir a parametrización y hacer las familias y subfamilias.
+- [33:42] Creo que las agregantes de la reunión.
+- [33:45] ¿Todos?
+- [33:47] Agregué unas debo, porque faltaban.
+- [33:50] A ver si es que aparece.
+- [33:51] Y aquí está el nuevo artículo, a ver, pongámoslo...
+- [33:53] Ah, entonces el código debería tomar el último que es el género más uno, ¿verdad?
+- [33:57] Sí.
+- [33:58] Ya.
+- [33:58] Voy a botarlo acá.
+- [34:21] ¿Ocurrirá en algún momento de que, por ejemplo, el código tenga que tener como algún carácter especial, alguna cifra, que tengan que editarlo?
+- [34:30] ¿Cómo?
+- [34:30] ¿Cómo? El código del artículo en algún momento, no sé si es que existirá como que tengan que parametrizarlo o algo, porque pensaban que fuera como escalable, pero que de todas formas te dejara como editarlo al momento de agregarlo.
+- [34:45] ¿El código? Sí. Es que no deberíamos poder editarlo porque podemos generar duplicidad.
+- [34:55] Pero al momento de crearlo, ¿no? Así como después de creado.
+- [34:59] Por eso, al momento de crearlo, no creo que la persona vaya a ver en qué código va.
+- [35:04] Ah, ya.
+- [35:06] Ya, perfecto.
+- [35:56] La subfamilia.
+- [36:32] Este rubro me tiene psicoseado.
+- [36:35] Pero vas a quedar experto.
+- [36:39] ¿A qué costo?
+- [36:41] Igual prefiero las reuniones en la mañana porque estas cosas me pasan más en la mañana.
+- [36:50] Me cuesta ahora celebrar.
+- [36:52] No, de hecho, hoy día teníamos...
+- [36:54] Dije, voy a hacer la reunión en la mañana para correrla.
+- [36:56] No, si habíamos dicho que en la tarde o que los lunes estaban...
+- [36:59] Estaban ajetreados en la mañana.
+- [37:01] Sí, vos teníamos el pesaje en la mañana.
+- [37:04] No, ¿y cómo les fue?
+- [37:05] Bien. ¿Quién ganó? ¿Quién ganó? Es que no han entregado todos los papeles, solamente. Están haciendo trampas, están pasándolo por chat GPT. No lo sé, creo que se dieron por vencido. Falta espíritu de competencia. Sí, acaso ahora sí espíritu de competencia.
+- [37:33] Me gusta, me gusta.
+- [37:39] Ya, entonces, de maestro de artículos, por lo que veo, ya caché cómo se relaciona el código que se va generando en el otro, así que eso igual lo vamos a replicar.
+- [37:48] Ahí sí valdría la pena que, por ejemplo, en el maestro de artículos, la familia, la subfamilia tengan su numerito, que también se auto-genera automático y que vaya correlativo, para que se vaya heredando aquí en el maestro de artículos.
+- [38:00] Ya.
+- [38:02] Perfecto, pasemos entonces.
+- [38:03] Mirá, en el código quedaron todos distintos.
+- [38:07] Sí, pero yo lo único que veo ahí es test Carlos.
+- [38:12] No, si yo fui la demás.
+- [38:15] No, pero mira, en este caso nos perdonamos todos porque como estamos en proceso de prueba, sabemos que no tiene que dejar ingresar eso, eran pruebas de uso.
+- [38:25] Sí, pero igual es bueno eso de... Mira, por ejemplo, a mí me gusta que el detalle sea que me ingrese con una guía, ¿cachái?
+- [38:31] Claro.
+- [38:32] Entonces se supone que al final todos los ingresos de bodega van a ser con guía.
+- [38:40] Ahora, si me pasa que por ejemplo Abastecimiento me manda a crear artículos sin aún tener la guía.
+- [38:47] Ya, en ese caso me imagino que realmente no cambiaría nada que genere el artículo antes.
+- [39:00] No.
+- [39:01] Porque si por ejemplo llega la guía después, y eso tendríamos que ver, porque cuando se recepcionan las guías, tendríamos que tener como, así como al momento de aceptarla, debería preguntarte si es que incluye o no incluye los artículos en bodega, y ahí nos salvaríamos de esa situación.
+- [39:20] ¿Sabes lo que hay que tener ojo, Walt? Que por ejemplo, no sé, pues van a llegar cinco guías que sean pallet.
+- [39:28] Entonces, al final, ¿cómo voy a asociar el artículo a la guía? ¿Qué va a estar creado el artículo?
+- [39:39] Lo único que voy a cambiar son las cantidades y el precio de compra, quizás.
+- [39:46] En ese caso tendrían que ser dos conceptos aparte.
+- [39:50] El generar el artículo no te debería dar la opción de hacer ingresos de existencia, sería como solamente registrarlo y con la guía de despacho que haga el ingreso de existencias.
+- [40:02] O sea, al final en el maestro de artículos debería quedar solamente el uno a uno, si es cereza, si es caja, si es camisa, si es paleta, y en el detalle del informe ver todas las guías asociadas a ese artículo.
+- [40:17] Ya.
+- [40:17] ¿Pero no sería como un detalle que debería estar acá la guía? Porque no va a pasar mucho, que vamos a tener el artículo creado y en realidad la guía solamente va a adicionar a la bodega.
+- [40:28] ¿Y necesitas, por ejemplo, saber a ciencia cierta, por artículo, cuántas son las guías de despacho asociadas a ese artículo, verdad?
+- [40:44] Sí, porque ahí nosotros hacemos como trazabilidad del movimiento que tiene el artículo.
+- [40:49] Creo que nos falta entonces ese reporte.
+- [41:24] La bodega, porque aquí yo voy a crear el artículo, o sea, ingresarlo, acá voy a ver las bodegas, que estas bodegas, en realidad es solamente informativo.
+- [41:35] Claro.
+- [41:36] Porque esto no nos va a aparecer en la lista, le va a aparecer al jefe del área nomás.
+- [41:41] Los páginas lo mismo, estos tres son netamente del jefe.
+- [41:47] Perfecto.
+- [41:48] Y ya lo he stock por bodega y empieza como la información.
+- [41:51] Yo voy a seleccionar la bodega y me va a salir qué detalles tengo en cada bodega.
+- [41:56] Y acá empieza el movimiento del analista, que es entrar, salir, traslado, lo que sea.
+- [42:02] ¿Y esos movimientos también se generan con guía de despacho?
+- [42:06] Porque actualmente están hechos para que se puedan generar acá sin guía de despacho.
+- [42:15] Yo creo que es mejor dejarlo así.
+- [42:18] Porque quizás no todos los movimientos se van a hacer con guía.
+- [42:21] Revolución a proveedor, órdenes de aplicación, que esto ya es agrícola, consumo por packing y consumo manual y receta, también son de consumo, al final estas cuatro son de consumo, en distintas formas nomás.
+- [42:48] Acá el cierre de bodega, que también es del jefe, órdenes de insumo.
+- [42:59] Sí, que esto es para generar una orden de compra de acá del módulo de insumo.
+- [43:03] Ah, la orden de compra es saber el módulo de insumos.
+- [43:36] ¿Y las recepciones? ¿Hay que marcar la recepción de la orden de compra de insumos para que pueda después liberarse?
+- [43:46] Ya, aquí tengo una duda, porque por ejemplo, la aprobación, en el caso de insumos, va a venir de gerencia.
+- [43:57] Entonces ahí lo que tendría que hacer es como desmarcarle al jefe del área nomás la opción de aprobar.
+- [44:03] Y solamente marcarle la opción de recepcionar.
+- [44:09] Y tendría que ser en el usuario, ya.
+- [44:12] Ahí me dejaste con dudas, porque entonces la recepción, o sea, perdón, la aprobación la tendría que dar gerencia.
+- [44:20] En este caso, sí.
+- [44:23] Y la recepción la marca el jefe.
+- [44:26] La puede hacer el jefe, claro.
+- [44:28] O el usuario también que la pide, pues, ¿verdad?
+- [44:29] Sí, en realidad el usuario es el que la pide.
+- [44:32] Ya, ah, ya, sí, sí.
+- [44:35] Perfecto.
+- [44:35] Bien, en ese caso, porque todavía estoy viendo cómo dejar bien configuradas las aprobaciones.
+- [44:42] Y como habíamos dicho que iba a quedar por área, a las finales, por ejemplo, la gente que tenga acceso al módulo de insumos va a tener una escala aparte de la gente que tenga acceso al módulo de compras.
+- [45:01] Sí, pero ahí la parametrización de usuarios la vamos a tener que ir como pinchando las pestañas.
+- [45:07] Exacto.
+- [45:10] Y después viene la recepción, el libro de guía y la auditoría.
+- [45:14] Exacto.
+- [45:15] El libro de guía actualmente son las recibidas.
+- [45:19] Exacto, aquí voy a hacer la integración para que tenga una pestañita de recepción y envío.
+- [45:24] Sí, me pasó que yo puse acusar DTE y no me aparece.
+- [45:29] Sí, esta es la lentitud que estábamos teniendo con GoSocket que todavía se está presentando.
+- [45:34] De hecho, la idea es que por ejemplo cuando tú le des acuse DTE recién te muestren las demás acciones.
+- [45:40] Pero como no estaba funcionando, por mientras los dejé que no fuera como un impedimento.
+- [45:46] Sí, pero eso de hecho mañana lo tengo que ver con Pablo, ahora aprovechando que estamos viendo ya el módulo directamente.
+- [45:57] Dentro de este mismo orden que estábamos definiendo, las aprobaciones también las dejo junto con las órdenes de insumo o las dejo donde están, porque eso igual al fin y al cabo la vería como la jefatura.
+- [46:11] El orden del menú, las aprobaciones y recepciones, ¿las dejo donde están o las muevo también?
+- [46:19] No, también donde están, porque ahí después, o sea, dependiendo del ticket, le van a aparecer o no le van a aparecer.
+- [46:25] Exacto, ya, perfecto.
+- [46:25] Pero sí también que sea abajo, porque al final primero hay que hacerlo de arriba para que aparezca un orden de compra.
+- [46:35] Perfecto. Entonces, dentro de lo que vendría a ser como el proceso de insumos, por lo que veo nos faltaría, bueno, también el tema de la generación de...
+- [46:43] Aquí debería estar entonces en el libro de guía la posibilidad de facturar desde la guía de despacho, ¿cierto?
+- [46:52] Sí.
+- [46:53] Ay, que me costó decirlo.
+- [46:55] Lo que pasa es que acá en el libro de guía estamos en AlmaWeb, entonces aparecen solamente las recibidas.
+- [47:00] Claro.
+- [47:00] Pero no aparecen las emitidas para facturar.
+- [47:03] Porque si yo me voy a LEM, en el libro de guía no me aparece nada.
+- [47:09] Y acá yo emití dos guías, creo que están en ventas.
+- [47:21] ¿En emitir DTE? No, en ventas deberían estar, sí.
+- [47:25] No, no me aparecen. Pero aquí deberían estar las... aquí aparecen antelante las...
+- [47:38] Ah, porque quizás no las emití yo, puede ser.
+- [47:43] Ah, verdad que no estamos con el usuario administrador, sí, tiene que ser eso.
+- [47:46] Ahí está la Fran. Claro, le aparecen a ella y la idea es que aparezcan como... esta información igual es transversal.
+- [47:54] Al menos lo que es libro de guía les debería aparecer a todos.
+- [47:57] Sí, o sea, el libro de ventas en sí es para todos.
+- [48:00] Ya, vale, vale.
+- [48:55] Y una vez ya se haya marcado la recepción por parte de la persona que recibió la guía, te debería habilitar la opción para generar la factura. ¿O no es necesario que sea marcada como recepcionada?
+- [49:12] ¿Cuál?
+- [49:13] Cuando uno emite, por ejemplo, una guía, ¿tiene que tener la aceptación de la otra persona para poder generar la factura o es independiente?
+- [49:21] ¿Puede quedar como de las dos formas?
+- [49:29] Sí, sí, yo creo que es lo mejor.
+- [49:30] Que quizá el receptor nunca nos dé la QC y nosotros estamos eternamente esperando que poder facturarla.
+- [49:36] Eso mismo.
+- [49:37] Sí.
+- [49:40] Ya, entonces independiente del estado de la guía, te debería poder permitir heredar esos datos para generar una factura.
+- [49:47] Sí.
+- [49:49] De los datos que se heredan, se respetan todos los ítems, las fechas, los precios, todo, ¿verdad?
+- [49:55] Los precios no.
+- [49:56] Ya, los precios deberían ser... bueno, todo realmente te va a aparecer en el mismo menú que hay que darle siguiente a los tres pasos y ahí va a poder editarse todo.
+- [50:06] Sí, ahí en la guía, en comparación con la factura, lo único que se puede editar es el monto, porque la cantidad debería siempre respetarse cuando hay un traslado.
+- [50:17] Por ejemplo, cuando generas una factura de una guía de despacho, ¿no se debería generar una orden de compra?
+- [50:25] Lo que pasa es que tú estás vendiendo, sería una orden de venta.
+- [51:03] La orden es más que nada para emitir documentos que no salgan de bodega. Por ejemplo, los servicios, y en este caso, por el lado de AlmaWeb, las facturas de venta, que se van a salir directamente de insumos.
+- [51:28] No sé si te había comentado que hablé con Agustín.
+- [51:30] Sí, me habías comentado que iban a hablar, que tenían algo que ver.
+- [51:34] Ya, ¿no ves que nosotros en AlmaWeb no manejamos esto?
+- [51:36] Sí, eso mismo, sí, sí.
+- [52:09] Entonces cuando yo vaya consumiéndolo, ir viendo como cuánto me va moviendo en el mes.
+- [52:20] Entonces ahí, en ese caso, por ejemplo, esa existencia también se va a mover con guía de despacho o quedaría como solamente interna?
+- [52:35] Lo correcto sería que fuera con guía de despacho.
+- [52:39] Porque eso igual se movería entre bodegas o porque es como una bodega ficticia por lo que entiendo.
+- [52:44] O sea, sería una bodega ficticia, pero igual la idea es que se venga alimentando de ALM, entonces ahí tendríamos que ver cómo hacerlo.
+- [52:55] ¿Por qué esos elementos que no se contabilizaban, qué eran, Maris, si me recuerdas?
+- [53:00] Era la caja, que nosotros no manejamos stock porque es como que nosotros compramos y vendemos.
+- [53:06] Pasa directo.
+- [53:07] Claro, pero ¿qué pasa? Las facturas de venta entre ALM y AlmaWeb se hacen a final de mes.
+- [53:13] Entonces ahí yo ya se supone que hice todas las ventas de AlmaWeb.
+- [53:18] Claro.
+- [53:19] Es como que primero vende y después compro.
+- [53:36] Y por ejemplo, bueno, eso como igual se va a mover entre bodegas, no creo que sea como que tengan que tener una bodega en especial que tenga como esas condiciones, ¿verdad?
+- [53:53] Porque si es como para llevar registro, ¿cuál podría ser como una bodega especial que vaya como tomando nota, no va?
+- [54:01] Para que la puedan consultar después.
+- [54:02] Sí, sería como una bodega aparte, como que sería más de información que real.
+- [54:12] Le voy a dar igual una vuelta para ver cómo plasmarlo.
+- [54:23] Es que mira, por ejemplo, si yo ingreso, lo otro sería que, es que puta, ahí nos contradecimos, porque lo otro sería que en la bodega AlmaWeb se puedan sacar stock negativo.
+- [54:39] Nos gusta.
+- [54:40] Sí, porque eso es porque al final yo todo el mes vendo y después tengo como el total al M me venden las cajas que yo ya vendí, ¿cachái?
+- [54:50] Claro.
+- [54:51] Entonces al final ahí queda en cero, la bodega quedaría en cero a final de mes.
+- [54:54] Estaba pensando, por eso te preguntaba si es que a lo mejor era como tener una bodega especial, ¿por qué?
+- [55:00] Porque si por ejemplo tú tuvieras una bodega especial que tú marcaras como que es una bodega de preexistencia, por así decirlo.
+- [55:08] Claro.
+- [55:10] Lo que tú vayas como a poner de que tiene preexistencia en esa bodega, podría ser igual como todo, las guías de despacho, todo, y esa bodega, que sería como una especial, podría llevar la cuenta de lo que se movió, de lo que salió, y ahí tú podrías ir a esa bodega a consultar como eso mismo de lo que está en negativo, pero ahí no te lo tiraría en negativo obviamente porque llevaría una cuenta solamente.
+- [55:33] Lo que pasa es que al momento de ingresar la factura de ALM quedaría la bodega en cero, ¿me cachái o no?
+- [55:39] ¿No? Sí, sí. Entonces la idea es que, bueno, sería ideal que solo esa bodega pueda tener stock negativo, porque así podemos ingresar el real diario y a fin de mes podemos verificar que efectivamente las facturas que viene de ALM vengan buenas en cantidad de caja.
+- [55:56] caja. Claro, que deje el cero. Exacto. Sí, yo creo que eso podríamos hacer, de que tener una bodega especial, de marcarle cuáles van a ser como estos productos que van a tener como registro de salida nomás, y vaya marcando todo lo que sale de esos productos, y después tú puedas ver que eso calce con lo que hubo ingresos por la factura. Sí. Claro, y ahí sería un doble check para nosotros. Sí, y ahí podríamos también tener, por ejemplo, no sé, pues si una de esas bodegas me imagino que tenga un
+- [56:25] Hay una opción que uno le ponga así y ya, por ejemplo, esa bodega, la vista de bodegas la podrías ver diferente y esa te entregaría otra información.
+- [56:33] Claro.
+- [56:35] Yo creo que así es como que lo podríamos ordenar y así podríais también ir consultando por productos todo lo que va saliendo y lo que faltaría después que llegue.
+- [56:43] Claro, es la idea.
+- [56:44] Sí, sí. Hay algo del módulo de insumos que no se haya considerado, no haya quedado en debe. Creo que, aparte de este tema de la facturación de las guías de despacho, creo que no. No sé si es que, por ejemplo, cuando estaban haciendo las pruebas, al menos con insumos, tuvieron algún problema con el cambio de cuenta.
+- [57:23] No están las observaciones.
+- [57:30] Perfecto.
+- [57:31] El insumo dice los movimientos y el tema de la bodega.
+- [57:34] Sí.
+- [57:35] Y ya lo del usuario también fue raro. Ah, y lo otro, si una aprieta, por ejemplo, estoy ingresando el insumo y aprota afuera, se me elimina todo.
+- [57:44] Vamos a hacer de que cuando la des clic, no se cierre la ventana.
+- [57:48] Claro. Ya el tema de orden de venta, las observaciones, no está en la emisión de DTE, creo que por insumo de nuevo.
+- [57:58] Ya, lo mismo.
+- [58:03] Se emitió una guía de despacho desde ALM a AlmaWeb, pero al querer facturar, esa guía en el sistema no me deja seleccionar la referencia.
+- [58:10] Ya, sí.
+- [58:11] Debería poder tomarse la guía para facturar.
+- [58:14] Ya lo vimos.
+- [58:15] Y acá nos hacía la cosa.
+- [58:17] No, solo vimos por ahora.
+- [58:20] Perfecto.
+- [58:23] ¿Les parece nos tomamos un break?
+- [58:26] Ya.
+- [58:27] ¿Volvemos a la 16.15?
+- [58:29] Ya.
+- [01:13:33] Ya hace un calor infernal, tuve que abrir las ventanas, así que si escuchan ruidos, fue de afuera.
+- [01:13:43] Vamos entonces. Bueno, de lo que era insumos, ya quedamos listos.
+- [01:13:58] Les voy a pedir ahora que hagamos una revisión y uso del módulo de... que nos falta, que es activos fijos.
+- [01:14:06] ¿Qué se nos faltaría? ¿Activos fijos? Y ya terminando de ver esto, podríamos revisar de lleno lo que es compra y ventas.
+- [01:14:16] Ya, pero por ejemplo, en activos fijos yo no me he metido en nada. Así que, ¿el maestro se alimenta de la parametrización?
+- [01:14:24] Debería alimentarse de la parametrización al momento de crear un nuevo activo fijo.
+- [01:14:29] Y acá para ingresarlo tengo que emitir una orden de compra de activos.
+- [01:14:51] Exacto.
+- [01:14:53] Y aquí tendré que emitirme el alma o el M, ¿no?
+- [01:14:56] Sí.
+- [01:14:57] ¿Dónde está Fran?
+- [01:15:18] Se me borró.
+- [01:15:19] La perdí.
+- [01:15:33] Y lo otro era poder abrir los meses.
+- [01:15:37] Sí, ese todavía está en trabajo.
+- [01:15:41] Ya, entonces acá emite una orden de venta.
+- [01:15:47] No, yo debería poder emitir una orden de compra acá, una orden de compra y que sea un activo.
+- [01:16:03] Pero tienes que recepcionar primero en el otro la venta para poder asociarlo.
+- [01:16:09] Entonces, acá tienes que generarle una venta y en el otro recepcionarlo en compras, en la factura.
+- [01:16:17] Pero, por ejemplo, si yo emito una orden de compra de activo fijo y se aprueba, ¿de ahí debería venir el ingreso a la boda?
+- [01:16:28] O sea, más que nada acá es para que la venta, con la orden de venta, le genere una factura a la otra y lo podamos asociar desde el otro a la factura.
+- [01:16:36] Como tú dices, no hay problema.
+- [01:16:46] Porque acá está en AlmaWeb.
+- [01:16:49] Se supone que le voy a comprar algo a AlmaWeb, ¿cierto?
+- [01:17:04] Activo, acá, activo fijo.
+- [01:17:15] Equipos.
+- [01:17:52] Y acá me sale guardar borrador.
+- [01:17:54] ¿Cómo sale guardar borrador?
+- [01:17:59] De hecho, no te aparece, te sale como desmarcada la opción de enviar a aprobación. Ah, pero dice abajito, usted no pertenece a un grupo de aprobación compras. Déjame revisar acá en la cuenta administrada.
+- [01:18:13] O sea, está bien que no esté en el grupo de aprobación, pero sí debería estar en el grupo de emisión.
+- [01:18:44] Recarga la página, mamá, por favor. Y ves que ahora al marcar el tipo, te aparece el mismo mensajito.
+- [01:18:55] Sí, me va a ser tan usual. Dijimos la ley, ¿no es cierto?
+- [01:19:13] Ya, acá nos vamos a nuevo activo. No, orden de compra. Ah, pero aquí está, mira. Con ese, con un millón, ¿lo enviaste? Sí, sí, equipos. Y la fecha lo mandaste como el primer, sí, está bien. Sí. Va, qué raro. Ahí voy a revisar el por qué generó como ese error a pesar de que igual se envió.
+- [01:19:54] Y aquí tengo una duda, porque, por ejemplo, acá me aparece la orden de compra, pero no aparece darle a nada.
+- [01:20:02] Aparece como borrador.
+- [01:20:04] Claro, entonces acá yo debería poder aprobarla.
+- [01:20:07] Ve la orden de compra, mira, ingresa a órdenes de compra, dale al editar, y a ti sí te aparece la escala de aprobación.
+- [01:20:20] Sí, pero ahora aparece Cristian Medina como aprobándome, siendo que Cristian es analista.
+- [01:20:25] Sí, sí. Bueno, esto es tema de la escala de aprobación. Mientras no pasemos la actualización, no vale la pena arreglarlo, porque va a cambiar el sistema. Así que, por mientras, hagamos la emisión desde tu cuenta.
+- [01:20:45] Por ejemplo, acá dice solicitante como que yo la voy a enviar.
+- [01:20:49] Sí, eso también está malo.
+- [01:20:51] Sí, ¿y si pongo enviar?
+- [01:20:53] Sí, dale enviar nomás. Yo la voy a aprobar de acá de la cuenta de administración.
+- [01:20:56] Y aquí hay un primero que dice, ¿Usted no pertenece a un grupo de aprobación de compras?
+- [01:21:02] A ver...
+- [01:21:02] Asígnale al enmejadón reglas de aprobación de compras.
+- [01:21:17] ¿Puede ser que sea por el lado de abajo?
+- [01:21:19] Estás en... Ah, bien, es cierto, sí.
+- [01:21:24] ¿Se supone que todo lo que tú hagas me tiene que llevar a mí?
+- [01:21:31] ¿Pero estaba bien abajo?
+- [01:21:33] No parecía, nada, porque no estaba bien aprobado por el grupo de compras.
+- [01:21:38] No hay permiso.
+- [01:21:40] No hay permiso.
+- [01:22:01] Gracias por ver el video, nos vemos en el próximo video.
+- [01:23:05] Este error debe haber sido de la implementación anterior, que está pasando, porque creo que no había revisado, al menos por mi parte, en la página lo que vendría a ser compras, y para solucionarlo, creo que voy a tener que hacerlo tras la bambalina, o recién ya cuando tengamos la aplicación del cambio que le íbamos a hacer a las aprobaciones, ahí vamos a tener que aprobar el módulo de compras,
+- [01:23:32] Porque mientras, no hay un arreglo que lo pueda hacer rapidito.
+- [01:23:37] Así que, por mientras vamos a emitir lo que vendría a ser el módulo de compras y podríamos revisar el módulo de ventas.
+- [01:23:43] O, porque bueno, el módulo de compras yo lo encuentro bastante simple.
+- [01:23:46] Si se dan cuenta tenemos lo que vendría a ser órdenes, la emisión, y ya lo demás sería como aprobación y reportería.
+- [01:23:54] Entonces no es tanto, si era más que nada la funcionalidad que quería que programo.
+- [01:23:58] Y este error no me lo permite.
+- [01:23:59] Aquí tengo una duda con importar cómics. ¿Acá se supone que va a ser el documento automático?
+- [01:24:12] Sí, lo dejamos en la página maqueteada, pero como todavía no tenemos el documento, realmente no está solamente a nivel visual.
+- [01:24:20] Ya, ya. Entonces esto quedaría atentado.
+- [01:24:23] Sí, ahí cuando tengan un documento que podamos probar para poder empezar a maquetear la carga, lo podríamos ir revisando.
+- [01:24:32] Ya.
+- [01:24:53] ¿Están ahí? ¿Qué pasó?
+- [01:26:47] Sí, estamos acá.
+- [01:26:48] ¿Me están esperando? Yo estaba esperando a ustedes.
+- [01:26:51] Sí, estábamos esperando.
+- [01:26:53] No, miren, esta página
+- [01:26:54] teníamos que revisarla cuando ya, por ejemplo,
+- [01:26:56] nos puedan pasar el Excel que podamos cargarlo, porque
+- [01:26:58] como les dije, está visualmente. Tendríamos que revisar
+- [01:27:00] las siguientes. Y sería
+- [01:27:02] revisar, generar una orden de venta,
+- [01:27:06] emitir el documento de esta orden de venta.
+- [01:27:09] Ahora acá uno va a ordenar.
+- [01:27:13] Ya, por ejemplo, acá en cliente
+- [01:27:15] Y ya supongamos que distribuidora ya está.
+- [01:27:19] Crédito, fecha de emisión, septiembre.
+- [01:27:25] Acá puede ser que, por ejemplo, si estamos en septiembre, solamente me aparezca el calendario de septiembre.
+- [01:27:29] Sí, va a partir desde ahí.
+- [01:27:31] Ya.
+- [01:27:33] Fecha de vencimiento, venta, exportación.
+- [01:27:40] Y aquí, tipo referencia, factor de exportación.
+- [01:27:44] Bueno, aquí no pide tipo de referencia si estoy haciendo una orden, una... si estoy emitiendo recién una... ¡Ah! Aquí hay una orden de venta, ya.
+- [01:27:56] Pero igual con una orden de venta no me debería pedir tipo de referencia, ¿sí?
+- [01:27:59] Bueno, porque el tipo de referencia, al menos si te das cuenta, dicta más o menos si es que lo que aparece abajo, si es que aparecen los datos de Comex o no.
+- [01:28:15] Pero... ¡Ah! Lo sacaste y quedó ahí. Eso no debería haber pasado. Al momento de sacar la opción de exportación debería borrarse eso.
+- [01:28:26] A ver, recarga la página un poquitito.
+- [01:29:03] exportación. Tenemos ese dato. Sí, porque yo puedo emitir una nota de crédito que haga referencia a una nota de débito y viceversa. Ah, perfecto. No es siempre solamente a la factura. Y en ese caso, al momento de seleccionar cualquiera de los tipos, ¿deberías poder seleccionar uno que exista actualmente en el sistema o podrías tipificarlo de manera manual?
+- [01:29:29] Mira, ahí tengo la duda, porque si yo emití, por ejemplo, una nota de crédito y necesito anularla con una nota de débito, yo debería poder seleccionar la nota de crédito y anularla como automático.
+- [01:29:43] Claro.
+- [01:29:43] En vez de emitir una orden de venta.
+- [01:29:46] Claro.
+- [01:29:49] Entonces, acá debería ser solamente para la emisión...
+- [01:30:00] Sí. Ahí me generó una duda. Yo voy a emitir facturas, después voy a emitir notas de crédito y débito sí o sí por esa factura. Entonces, se supone que si estoy emitiendo una nota de crédito referente a una factura, debería traerme todos los datos automáticos y solamente poder editar el monto.
+- [01:30:25] Y si, por ejemplo, es de una factura que no se recepcionó por GoSocket, que en algún punto nos va a ocurrir, ahí se debería poder ingresar manual, ¿verdad?
+- [01:30:36] ¿La factura? Sí. Sí, pero es que estas son de venta, entonces al final nosotros somos las que emitimos.
+- [01:30:43] Y en ese caso, por ejemplo, no sé si te acuerdas cuando hicimos la implementación de las notas de crédito, notas de débito, que a las finales te preguntaba como lo que uno quería cambiar o el texto que quería reemplazar.
+- [01:31:12] Sí.
+- [01:31:12] En ese caso, porque me imagino que en su momento se dejó así, porque al fin y al cabo, desde el libro de compra y venta se pueden realizar esas acciones.
+- [01:31:24] Igual está la opción de marcarlo como manual, como se ve ahí.
+- [01:31:27] Y aquí tengo una duda, porque, por ejemplo, aquí te manda para arriba.
+- [01:31:34] Sí.
+- [01:31:36] Yo entonces tendría que emitir una nota de venta, facturarle, después ver si puedo emitir una nota de crédito, referencia a la factura.
+- [01:31:41] Exacto.
+- [01:31:43] Ya, estoy en el M, AlmaWeb.
+- [01:31:47] Va a partir de septiembre ese...
+- [01:31:54] Jajaja.
+- [01:31:56] Por favor.
+- [01:32:05] Lainada,
+- [01:32:07] marítimo, fluvial, terrestre,
+- [01:32:11] país receptor,
+- [01:32:13] China,
+- [01:32:17] país de esquina,
+- [01:32:19] caja, cantidad 1.
+- [01:32:28] Ya, acá el cantidad de bulto
+- [01:32:30] yo debo poder
+- [01:32:32] ¿Puedo editarlo?
+- [01:32:33] Tipo de cambio y fecha de documento.
+- [01:32:49] Referencia 2.000.
+- [01:32:50] Tengo documento de referencia.
+- [01:32:52] ¿Acá no me lo calcula en dólar y peso?
+- [01:32:54] Sí, eso puede ser porque de esa fecha no hay consulta del Banco Central.
+- [01:32:59] Mira, déjame hacerlo acá desde la cuenta de admin que también tengo abierta la página.
+- [01:33:04] Voy a hacer que traiga los tipos de cambio del primero hasta fin de mes de septiembre, ¿cierto?
+- [01:33:10] Sí.
+- [01:33:11] Está 21 registros y...
+- [01:33:35] Cambia el tipo de moneda. Elige cualquiera y después vuelva a Yuan y veamos si es que ahí te realiza el cálculo.
+- [01:34:39] No me tiene el mismo tipo de cambio, pero no me lo calcula en pesos y dólares.
+- [01:34:43] Sí, algo está pasando porque ya ahora sí está la información en la base de datos, eso tengo que revisarlo.
+- [01:34:51] Igual el tipo de cambio me parece raro.
+- [01:34:53] Sí, yo creo que ese tipo de cambio no aplica.
+- [01:34:55] Sí, porque siempre es como 7,1, creo que no tengo el poder.
+- [01:35:17] Tampoco me sale automático los Yuanes.
+- [01:35:19] Del precio unitario.
+- [01:35:22] Unitario. Sí. Ahí en ese caso debería ser el cálculo del que está ingresado en bodega y hacer la transformación con el tipo de cambio de hoy, ¿cierto?
+- [01:35:35] No, no, pero igual podemos ingresar el precio unitario. Pero debería ser automáticamente el cálculo y poder permitírtelo editarlo. Sí.
+- [01:35:44] Ya, sí, porque existe el registro en peso chileno y existe también el registro del tipo de cambio del día de hoy, así que podríamos tenerlo ahí en planta.
+- [01:35:55] Sí, me mantiene el tipo de cambio, este es el tipo de cambio en peso. Y acá supongamos que vale ya 5 mil. Creo que no tengo, necesito bodega. No sé si va a poder. No, sí.
+- [01:36:23] Dale ya en bodega.
+- [01:36:26] ¿Ah?
+- [01:36:26] Ahí tienes que darle abajito, abajito.
+- [01:36:30] ¿Acá?
+- [01:36:31] Donde dice bodega, bodega se descuenta dos, ahí, te quedan diez.
+- [01:36:36] ¿Ah, me quedan? Bueno.
+- [01:36:37] Sí, te quedan justo diez.
+- [01:36:39] Horrible.
+- [01:36:42] Faltan datos cómics del manual de facturación, tipo de cambio.
+- [01:36:57] Y ahí está calculando algo malo.
+- [01:37:02] Porque, por ejemplo, el tipo de cambio, mil, y no pueden ser diez millones setecientos diez.
+- [01:37:07] Chico que está publicando como mil por diez.
+- [01:37:12] Sí.
+- [01:37:16] Ya, te generó la orden de venta, 10.05.
+- [01:37:19] Ahora vámonos en el menú a la izquierda donde dice emitir DTE.
+- [01:37:23] Rechazó la emisión, ¿por qué?
+- [01:37:37] ¿Están borradores?
+- [01:37:52] No sé, documento...
+- [01:37:55] Pero creo que las guías de despacho no las habíamos agotado.
+- [01:38:04] ¿No es esta mi guía de despacho?
+- [01:38:05] Esta debe ser factura de exportación.
+- [01:38:10] Verdad. Y factura de exportación Pablo nos confirmó que quedaba.
+- [01:38:15] Ah, pero quizá en el M, ¿no?
+- [01:38:17] Déjame revisar si es que me aparece ahora en AlmaWeb la cantidad.
+- [01:38:24] ¿Va a ser la vez que le ponía bien?
+- [01:38:31] No, es que había miedo de poder ver el M, por eso no se veía bien.
+- [01:38:35] ...de exportación.
+- [01:38:49] Oh, está caído GoSocket.
+- [01:38:54] ¡Hola! Oigo a Soque. Ojalá funcione bien cuando corresponda.
+- [01:39:11] Que si siempre es como al mediodía que esta plataforma de pruebas cae. No me había pasado a esta hora.
+- [01:39:39] Ahí pude ingresar, a ver.
+- [01:39:41] Y aquí está confirmado emitir DTE, orden de venta, y aquí está, sin DTE.
+- [01:39:49] Ay, ¿no me dejas facturarla?
+- [01:39:51] Sí, sí te aparecía en la lista anterior. El número de folios es el 1000 y ahí te debería aparecer.
+- [01:39:55] ¡Gracias por ver este video!
+- [01:40:59] Te voy a mandar la página aquí en el chat.
+- [01:41:16] No quiere.
+- [01:41:16] No me acuerdo.
+- [01:41:18] ¿Me la demandas por chat?
+- [01:41:20] Sí, te la mandé.
+- [01:41:22] A ver si es que no que oye de mentiroso.
+- [01:41:25] ¿No es que me manda lo mismo?
+- [01:41:31] Sí, qué raro.
+- [01:41:36] A ver.
+- [01:41:37] Se demora como media hora en cerrarme en la sesión.
+- [01:41:46] Yo desde acá ingreso.
+- [01:41:48] Oh, está súper lento.
+- [01:42:05] Ahí sí.
+- [01:42:06] Mira, qué huevierna, güey.
+- [01:42:10] Ahí está, ahí en Sadbox 2.
+- [01:42:12] Esa es mi...
+- [01:43:28] Esta es en AlmaWeb.
+- [01:43:33] Y de la normal, de la 33, la 33 está ocupada.
+- [01:43:38] De la 33 queda cero.
+- [01:43:40] Sí.
+- [01:43:42] De la factura extensa, cero.
+- [01:43:48] Ah no, de factura extensa nos quedan.
+- [01:43:49] Probemos con factura extensa.
+- [01:43:53] Para descartar que no sea solamente una falla de la factura de exportación.
+- [01:43:58] Están sacados, orden de venta, lo dejo. Indique la bodega de salida.
+- [01:44:32] Y aquí dice sin DTE.
+- [01:44:34] Ahora emitir.
+- [01:44:35] Y el otro quedó con...
+- [01:44:36] ¡Oye! ¿El otro quedó con el DTE?
+- [01:44:39] Factura mi...
+- [01:44:40] Dale click al...
+- [01:44:45] Ah, qué raro, dice facturado.
+- [01:44:47] Pero dice 33.
+- [01:44:49] Y yo puse exenta.
+- [01:44:51] O sea, puse exportación.
+- [01:44:53] Sí, me acuerdo que le pusiste exportación.
+- [01:44:55] Sí.
+- [01:44:55] ¿Y este qué te parece? ¿El que creaste ahora en el 1001?
+- [01:45:00] ¿Cómo?
+- [01:45:01] Ahí mismo, en esta misma página, en el 1001, ¿qué te parece? ¿En el que confirmaste recién? ¿El que dice sin DTE?
+- [01:45:08] Factura afecta también. Yo sé que puse exenta.
+- [01:45:11] Sí, eso está mal. Puede que ese sea el problema, que se estén mandando como 33 independiente de lo que uno seleccione.
+- [01:45:19] Sí.
+- [01:45:20] Y ahí los va a rechazar, obviamente, porque viene con campos de más.
+- [01:45:23] Probemos a facturar este de todas formas, marico, en el 1001.
+- [01:45:27] ¿Es que no tenemos folio?
+- [01:45:29] ¿Del exento sí tenías?
+- [01:45:33] Del exento sí, pero si sale 33.
+- [01:45:35] Por eso, para ver cómo llega...
+- [01:45:37] Ya, emitir DTE, creo que es esta.
+- [01:45:40] Facturar.
+- [01:45:42] Factura exenta, dice acá.
+- [01:45:44] Sí, perfecto.
+- [01:45:45] Ya confirmado.
+- [01:45:52] Y ahí me dejó emitirla.
+- [01:45:56] Factura exenta.
+- [01:45:57] Ya, tiene que ser un problema entonces con el 100 que está...
+- [01:46:01] Yo te actualizo el tiro.
+- [01:46:06] Ay, tiene que correr el ratoncito en la rueda.
+- [01:46:08] ¿No nos actualizó?
+- [01:46:23] No.
+- [01:46:24] Porque la gente cuenta todavía que hoy no se consumió nada.
+- [01:46:29] Hasta por eso es lenta la página.
+- [01:46:32] Ya, pero ahí dicen revisión servicio.
+- [01:46:35] Ya.
+- [01:46:36] Mira, dale, haz clic, que ves como un actualizar que está a la derecha de las acciones, al lado del dólar verde que está ahí.
+- [01:46:50] Ese.
+- [01:46:54] Actualiza el estado del SII.
+- [01:46:59] Te permite descargar el PDF, ¿cierto?
+- [01:47:01] A lo mejor está muy lento GoSocket, dale de cerrar ahí, y veamos si es que con el actualizar aparece ahora, se cambia el de revisión, ha aceptado, debería.
+- [01:47:21] Esto me aparece acá, esto es en ventas, libro de ventas, activo documento 34 y el 2.
+- [01:47:46] Mavo export, ah, estoy en ALM service, no más.
+- [01:48:13] Aquí está, no, está muy lento GoSocket yo creo.
+- [01:48:28] Y llegó, esto lo admitiste a ALM, a ver déjame revisar la página de GoSocket.
+- [01:48:40] Por mientras igual te voy a pedir que realices el cambio de empresas y revises si es que te llegó ese documento.
+- [01:48:47] En ALM, y debería ser en el libro de compras, y debería ser en el libro de compras, y acá sincronizar, si hay que ponerle la fecha, y 2x100 lo voy a revisar acá en la página de GoSocket, llegó, el número 234 factura exenta, era de 1850 el neto, si, perfecto, si llegó.
+- [01:49:40] Ah, claro, y al menos lo estoy viendo acá.
+- [01:49:42] Uy, sí, todavía no...
+- [01:49:43] Tengo una duda, porque...
+- [01:49:45] O sea, la emisión del servicio es la fecha, ¿no?
+- [01:49:47] Porque nosotros pusimos fecha septiembre.
+- [01:49:53] ¿Cómo? Ahí me perdí.
+- [01:49:54] Que la emisión fue en septiembre y acá parece que fue el 23 del 11.
+- [01:49:58] Ah, tienes toda la razón, se mandó con la emisión del día de hoy.
+- [01:50:04] Sí.
+- [01:50:05] También lo voy a anotar para revisarlo.
+- [01:50:10] Entonces, en compras...
+- [01:50:12] Ya, yo estoy viendo el detalle de este documento en GoSocket
+- [01:51:01] Para ver por qué aún no marca. De hecho, aquí en nuestro sistema parece como que se hizo la cosa informado, pero aquí en GoSocket no se ha actualizado.
+- [01:51:35] Flujo, y parece que se ha cambiado lentamente. No, todavía está como notificación. Debe tener mucha lentitud GoSocket porque no aparece ni en el flujo ni en el detalle de la factura más información de lo que enviamos.
+- [01:52:41] Tampoco parece como que se fue rechazado o aceptado.
+- [01:52:44] Ya.
+- [01:53:25] Notas de cobro, que creo que eso no lo hemos visto.
+- [01:53:39] Y acá las notas de cobro, no lo voy a poder... Ah, sí podría haber.
+- [01:53:44] 0.2, 0.2, sería...
+- [01:53:58] Esto sí importa.
+- [01:54:02] Rosa, esta y esta.
+- [01:54:18] Ya, casi metió las dos falturas calzadas.
+- [01:54:26] Y acá, no, en ningún momento pide aprobarse esto, porque está como borrador.
+- [01:54:30] No, y si pongo a contabilizar.
+- [01:54:42] Sí, ahí está mal, sí, porque primero debería pasar por aprobación.
+- [01:54:49] Es que quizá anda la IC de mi usuario.
+- [01:54:54] La voy a anular y voy a hacerlo en los aviones trans.
+- [01:54:58] Te falta el motivo.
+- [01:55:04] Ese mensaje de arriba igual está muy feo, lo vamos a sacar igual de...
+- [01:55:08] Ese mensaje de texto en rojo, sangre ahí arriba.
+- [01:55:12] No, y que el motivo salgan mis claves.
+- [01:55:16] Oye, sí, eso está horrible.
+- [01:55:17] Y eso lo vamos a sacar de todas las páginas, Mario, porque a mí también me saca de quicio cuando doy clic afuera.
+- [01:55:28] ¿El PIN debe ser exactamente de 4 dígitos?
+- [01:55:30] ¿No me dejó?
+- [01:55:41] ¿Qué aparece?
+- [01:55:42] ¿Que el PIN tiene que ser de 4 dígitos?
+- [01:55:47] Pésimo servicio.
+- [01:55:49] ¿Qué está sucediendo?
+- [01:55:52] Pero quizás, si lo refresco, no esté.
+- [01:55:57] No, aquí está.
+- [01:56:00] Es el A002, notas de cobro.
+- [01:56:03] Esto está raro.
+- [01:56:07] Miren, si me salga me parece como guardar contraseña afuera. No es caso.
+- [01:56:25] Sí, con la cuenta de administrador también está cerrado.
+- [01:56:29] Como día lunes está esta muestra del sistema.
+- [01:56:36] A ver, vamos a ver si...
+- [01:56:38] ¿Has pillado todas las pifias, María?
+- [01:56:47] Aquí no puedo ver como en un mes que han levantado las pifias que hay.
+- [01:56:53] ¿En qué estábamos? ¿En orden de... en orden de...
+- [01:56:56] En compras, notas de cobro.
+- [01:56:58] No veo mi teléfono.
+- [01:58:08] ¡Gracias por ver el video!
+- [01:58:39] Entonces, quizás por eso, qué raro.
+- [01:58:43] ¿Y el asiento te lo muestra?
+- [01:58:45] No.
+- [01:58:46] Si le das clic ahí a ese mismo, y le das clic de nuevo al numerito ahí.
+- [01:58:50] Ahí, sí.
+- [01:58:51] Sí, lo muestra. Lo muestra, dije.
+- [01:58:57] Aún no canta pictórico.
+- [01:59:01] Vamos a ir depresivos de esta muestra de ideas.
+- [01:59:06] Sergio debería conectarse para que vea que estamos full trabajando.
+- [01:59:10] Claro.
+- [01:59:13] Saquen foto, saquen foto.
+- [01:59:17] No, algo también pasa con las vistas, Mari. Esto no había ocurrido con los demás documentos porque es un elemento que maneja todos los PDFs, entonces a lo mejor hay algún detalle en la info que se envía a ese elemento de lo que tiene que mostrar de este asiento que no lo está permitiendo cargar, aunque tampoco muestra error.
+- [01:59:35] ¿Qué pasó? ¿Sí se ve?
+- [01:59:47] ¿Aló?
+- [01:59:48] Yo escucho, ¿me escuchan?
+- [01:59:49] Sí.
+- [01:59:51] ¿Qué pasó?
+- [01:59:52] Como que nos fuimos a negro.
+- [01:59:54] Ah, a lo mejor conectaron el cargador.
+- [02:00:00] Efectivamente.
+- [02:00:02] Y yo trabajé en soporte, me hice todas las mañas.
+- [02:00:11] Y entonces, nos decobro también que ama ya el debe junto con lo que nos estaba ocurriendo en compras.
+- [02:00:17] Creo que lo que nos faltaría revisar sería la reportería, que realmente es darle una pasada y ver si es que tanto en ventas como en compras
+- [02:00:28] Eh, están como los elementos que ustedes esperan o visualizan normalmente como de un reporte, a ver si es que a lo mejor nos faltó algún ítem.
+- [02:00:41] Esa ventanita hay que cerrarla nomás, no, ya no.
+- [02:00:46] No, ya, estamos.
+- [02:00:52] Revisemos rapidito la reportería de compras, que son dos realmente reportes, sí, son dos.
+- [02:00:59] Estas son las recepciones, ya, esto sería netamente informativo.
+- [02:01:02] Yo... no sé si es que... bueno, aquí porque las recepciones las marca la persona que lo generó o el supervisor, ¿verdad?
+- [02:01:14] ¿Las recepciones? La recepción es la persona que lo emitió, se supone.
+- [02:01:18] Yo encuentro que, por ejemplo, tener este menú de reportería es redundante porque ya tenemos un menú que es para marcar las recepciones.
+- [02:01:26] Y de eso podríamos sacar exporte de PDF de lo que se necesite.
+- [02:01:30] Sí, yo creo que acá va a tener que ser otro tipo de reportería. Va a tener que ser, por ejemplo, que me aparezcan todas las de la orden de compra, y yo las descargo y me aparezca en una de las filas el estado.
+- [02:01:50] Es que acá no están, solamente las pendientes de recepción, quizás el título está malo. Porque me aparecen la rechazada, la aprobada y la recepcionada.
+- [02:01:58] Pero en sí te debería mostrar todo y el estado solamente de la recepción. Si te das cuenta al final sale como recepción cero. O sea, están todavía pendientes.
+- [02:02:13] Sí, pero al final acá es lo que muestra el estado en sí de la orden de compra en general. No solamente de las pendientes.
+- [02:02:21] Yo creo que acá es como, sí, estado de orden de compra. Quizás el título esté erróneo.
+- [02:02:35] Claro.
+- [02:02:37] Y ahí, por ejemplo, ¿qué información necesitarían como tener en la mano? Yo me imagino así como rápido filtrar por proveedor, por así decirlo.
+- [02:02:52] Filtrar por proveedor, por estado.
+- [02:02:55] Por solicitante.
+- [02:02:56] Por solicitante, perfecto. La columna solicitante también falta.
+- [02:03:05] El nombre de abogado, que sería como el código que quedó, la orden de compra.
+- [02:03:14] Perfecto, que sería como la ID.
+- [02:03:16] El aprobador también podría ser.
+- [02:03:18] Perfecto, no noté por proveedor, eso no faltó.
+- [02:03:31] Y ahí, el mostrador del centro de costo, el orden de abogado.
+- [02:03:37] Dame un segundo, un segundo, un segundo.
+- [02:03:42] Dale nomás.
+- [02:04:34] Ya.
+- [02:04:34] Ahí podríamos igual agregarle el centro.
+- [02:04:37] Acá.
+- [02:05:16] ¿Se puede? ¿Sí? Sí. La idea de esto es que, por ejemplo, hay informes que nosotros tenemos que cruzar dos informes para sacar la información, valga la redundancia. Entonces la idea es ver cuáles realmente podemos usar o cuáles podemos fusionar.
+- [02:05:36] Claro. Sí, porque sacar dos informes para sacar un informe, ¿por qué el sistema no lo hace solo?
+- [02:05:43] Sí, porque, ¿en qué nos pasaba eso? Deja ser memoria. Ya, por ejemplo, si yo saco el, el, en el mayor, ¿es que la mayoría se ingresa con orden de compra? Sí. Ya, en el mayor me sale la referencia del comprobante, pero no me sale a qué orden de compra está asociado el movimiento. Por ejemplo, ahí tengo que sacar un informe de orden de compra y otro informe del libro como el mayor.
+- [02:06:15] Mira, en ese caso lo que podrían hacer, como descargar todo el informe, y ahí ver de inmediato cuáles son los que podríamos fusionar por módulo, y me avisan y me voy fijando de dejar todos esos reportes disponibles donde correspondan, y con la info que aparece ahí.
+- [02:06:39] Porque habrá algún otro que tengan que fusionar.
+- [02:06:43] Sí, tendríamos que ir viendo por módulos cuáles fusionan.
+- [02:06:46] Ya, entonces lo que vendría a ser reportería, quedaríamos en espera de esta información para ver qué incluir por cada uno de los reportes por módulo y bueno, ahí también haciendo las observaciones que ya habíamos visto los demás, por ejemplo este de órdenes de compra, vendiente, recepción, realmente no sumó nada, eso lo podríamos reemplazar por uno de esos que vayan a enviarlo.
+- [02:07:19] Sí, por ejemplo, acá sería ideal que aparezcan todas las órdenes de compra y todos los estados que pueden estar anulados, rechazados, pendientes, recepcionados, contabilizados parcial, contabilizados completo.
+- [02:07:32] Que no sea solamente, que en realidad, o sea, en sí la información está bien, lo que hay que cambiar es el título del informe nomás.
+- [02:07:38] Claro, claro. Y ahí también, si por ejemplo, nos podrían dejar como un detalle de qué info necesitan como filtrar, ya sea, por ejemplo, como decía la Fran, por receptor, por emisor.
+- [02:07:52] Proveedor, razón social, rubro.
+- [02:07:55] Y el otro que podemos generar es el tema de las órdenes de compra que están contabilizadas, ¿con qué factura?
+- [02:08:05] ¿Órdenes de compra contabilizadas con qué factura? Ah, para que te salga como la info de los que están asociados.
+- [02:08:10] Sí, porque así, no sé, pues si yo tengo una factura, no me sale, cuando yo contabilizo la factura, me sale, o sé tanto, pero no me sale la factura.
+- [02:08:20] Ya.
+- [02:08:20] Entonces la idea es poder hacer un match entre la orden de compra y la factura.
+- [02:08:38] Las órdenes de compra, ¿cómo?
+- [02:08:40] Que eso creo que eran insumos, que las órdenes de compra pueden estar asociadas a más de una factura, o sea, una factura a más de una orden de compra, ¿verdad?
+- [02:08:48] Sí, eso es en insumos.
+- [02:08:49] Varios órdenes de compra pueden ser una factura.
+- [02:09:21] ¿Qué va a ser? Ah, cuando emitamos la guía de despacho, ver la opción de que igual podamos seleccionar varias guías de despacho para emitir una factura.
+- [02:09:36] Ya.
+- [02:09:37] Eso también se puede dar.
+- [02:09:40] En ese caso, por ejemplo, cuando se tenga que hacer esa acción, me imagino que realmente van a ser a un mismo proveedor y ahí tendría que de todas las guías de despacho, ¿cómo desplegarla en una gran factura con las líneas de detalle?
+- [02:09:50] Claro, o sea, cada guía de despacho, no sé si se podrá leer el contenido, porque, un ejemplo, quizás se van a hacer cuatro guías de despacho, pero con el mismo material, entonces sería ilógico que estuviera repetido cuatro veces.
+- [02:10:13] Ah, ahí tendrían que sumarse los totales nomás.
+- [02:10:15] Exacto. Y esa es la referencia a todas las guías que están asociadas.
+- [02:10:19] Y ahí esa referencia la haríamos en, valga la redundancia, en las referencias que van en la misma factura, ¿verdad?
+- [02:10:28] Sí.
+- [02:10:29] ¿No irían por línea de detalle?
+- [02:10:32] No.
+- [02:10:33] Ya, ya.
+- [02:10:34] Sí, en ese caso, porque si te diste cuenta también de las guías de despacho, recepcionamos el XML, y en el XML, como es un documento de texto que tiene toda la información,
+- [02:10:43] Hay un apartado que son los ítems, entonces ahí vamos haciendo el contraste. Si calzas los nombres y el código, que te los sume. Y si por ejemplo, no sé, hay una diferencia mínima de por ejemplo el código o no sé, hay un nombre que tenga la diferencia, que igual de todas formas te permita como seleccionarlo en uno para que no se vayan a duplicar por algún error de tipeo o algo así.
+- [02:11:08] Igual no debería pasar eso porque como la guía de despacho se alimenta del maestro de artículos, no debería haber duplicidad en un insumo.
+- [02:11:18] Esos serían los casos que son generados por la misma empresa, pero si vienen de afuera mal tipificadas.
+- [02:11:25] Lo que pasa es que si vienen de afuera, acuérdate que para nosotros recepcionar la tenemos que seleccionar a qué la estamos metiendo.
+- [02:11:30] Verdad, y ahí sería el macho.
+- [02:11:32] Exacto.
+- [02:11:33] Toda la razón, toda la razón.
+- [02:11:34] Igual voy a dejar como ese doble check, que debíse de que coincida tanto el código como el nombre.
+- [02:11:45] Y ahí ya no teniendo diferencias no debería pasar nada, pero igual de que haga la revisión, cosa de que en caso de que te marque error y te deje ahí como a modo de seguridad de que no vaya a ingresar algo que no es.
+- [02:11:55] No sé si por ejemplo hay algún módulo que sientan que no hemos revisado y quieran darlo revisado. Al menos yo contabilidad y tesorería realmente los dejaría cuando ya tengamos todos estos, que alimentan esos dos módulos la revisión. Si habrá algún módulo que sientan que no hayamos revisado o quizás no hayamos visto todas las opciones para que aprovechemos de...
+- [02:12:34] O sea, yo creo que los módulos que faltan ver, más reportería serían los que ya tenemos prácticamente listos, que serían contratistas y el tema de venta y insumo, yo igual daría una segunda vuelta porque como hay tantos peros aún, no he podido como revisar bien el módulo.
+- [02:12:50] Bueno, te indica que por ejemplo para la próxima reunión, con todo lo que vimos hoy día, bueno, ya yo creo que hoy día poder avanzar me va a costar un poquitito, pero ya por ejemplo mañana en la tarde podría decir más o menos cuánto tardaría en hacerse las correcciones que hemos detectado, tanto la reunión pasada como esta, que todavía en las de la reunión pasada están algunas pendientes, y ya teniendo todas esas correcciones, darle una revisión a estos dos módulos.
+- [02:13:17] Porque si te diste cuenta, igual, venta y compras con el sistema de la recepción quedamos igual ahí sin poder revisarlo todo.
+- [02:13:26] Sí.
+- [02:13:27] ¿Te parece?
+- [02:13:28] Sí.
+- [02:13:29] Ya, perfecto.
+- [02:13:31] Ahora, ideal, no sé si se podría, por ejemplo, ya que tenemos el módulo más o menos armado, no sé si se podrá que yo te mande los maestros y cargarlo con la información real.
+- [02:13:42] Sí, sí, de eso también podríamos aprovecharlo. De hecho, tenía pensado ya esta semana hacer un borrado, fuera de lo que son los usuarios, un borrado de la base de datos.
+- [02:13:52] Sí, igual me aporto un poco, no sé, porque en ALM estoy vendiendo, no sé, post-dormex, cachái, entonces la idea es que hacerlo con información real porque ahí también puedo detectar otros errores.
+- [02:14:01] Ya, mejor, mejor así empezamos a hacer ya las muestras con info más realista y poniendo también a prueba el sistema con la información que tengan de la otra, a ver si es que hay algún, no sé, alguna diferencia quizás con los caracteres que dejamos como máximo o algo ahí también para que tengamos a prueba.
+- [02:14:19] Ya.
+- [02:14:20] Perfecto.
+- [02:14:50] Con los problemas que tuvimos, pero ya teniendo venta y compras listos, matamos insumos, activos fijos y nos tiramos con lo que vendría a ser ya contabilidad y tesorería.
+- [02:14:59] Sí, y lo otro también, ver el tema de los usuarios, porque la idea es no estar con dos usuarios, sino que la Fran ya pueda usar su usuario y como mandármela, como que en realidad hagamos pruebas reales.
+- [02:15:09] Que ella haga la orden de compra, yo haga la recepción o la aceptación.
+- [02:15:13] Sí, sí, sí. De hecho, no sé si, por ejemplo, en esa lista que nos mandaste en el correo anterior del organigrama, ¿estaban todos los usuarios o faltaban?
+- [02:15:26] No, estaban todos los usuarios que van a usar el sistema.
+- [02:15:29] Ya, ya. Se me olvidó si es que venían con el detalle de cuál era el correo de la persona.
+- [02:15:35] No.
+- [02:15:35] Ya, lo que faltaría sería que me mandes como el correo de cada uno y yo lo creo directamente en el sistema y también empezamos a usar una parametrización real de usuario.
+- [02:15:44] Ya. Te voy a mandar una tabla con el área, el cargo, el correo y el monto a probar.
+- [02:15:54] Ya.
+- [02:15:55] Ya.
+- [02:15:56] Ya, así con eso para la próxima reunión, como tú dices, con los maestros ya cargados y los usuarios reales, empezamos a usar pruebas reales con, como tú dices, desde dos equipos directamente.
+- [02:16:07] Ya. Buenísimo.
+- [02:16:09] Genial. No sé si es que queda algo al debe, pendiente, tienen alguna duda, consulta.
+- [02:16:18] No, yo por mi parte no.
+- [02:16:23] ¿La Fran? ¿No escucha a la Fran?
+- [02:16:25] No, no.
+- [02:16:27] Está muy lejos la Fran.
+- [02:16:29] ¿De verdad? ¿De verdad?
+- [02:16:30] Te escucho más lejos. Sería yo, a lo mejor estaría con el audífono malo.
+- [02:16:33] No, a lo mejor es que quizás el micrófono está en mi computador.
+- [02:16:37] Ah, puede ser eso, sí.
+- [02:16:39] Ya pues, entonces eso sería, estaríamos mañana en la tardecita coordinando la próxima reunión, así que ahí quedo pendiente de que me manden los maestros y la lista con los archivos.
+- [02:16:57] Eso pues, muchas gracias por su tiempo, que tengan buena tarde.
+- [02:17:00] A ti igual.
+- [02:17:01] Igual.
+- [02:17:02] Chao chao.
+- [02:17:03] Chao.

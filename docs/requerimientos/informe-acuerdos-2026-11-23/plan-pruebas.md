@@ -10,6 +10,8 @@ Fuente primaria: transcripcion `docs/reuniones/transcripciones/transcripcion-202
 
 Un item de matriz, una prueba: **P-01 = #1** hasta **P-24 = #24**. Al final, limites (no son pase de item).
 
+Estado **codigo** por item (27/11): [`matriz-cumplimiento-local.md`](matriz-cumplimiento-local.md). Resultados corrida: [`resultados-pruebas.md`](resultados-pruebas.md).
+
 Item **NO** o **pendiente de dato** (HTML / analisis): la prueba se clasifica **BLOQUEO por dato**. No se corre como pase.
 
 ## Choques de paquete (no reabrir)
@@ -77,7 +79,7 @@ Estos hechos de hoy **no** son un pase:
 - Digitar el codigo "como el sistema lo haria". No acredita P-21.
 - NC o reeditar guia aceptada para liquidar precio. No acredita P-22.
 - Emitir factura de Ventas y decir que AlmaWeb "ya vende". No acredita P-23.
-- Guardar OC siendo miembro del grupo de aprobacion. No acredita P-24.
+- Guardar OC solo con admin o usuario sin cargo organigrama. No acredita P-24.
 
 ---
 
@@ -109,7 +111,7 @@ Estos hechos de hoy **no** son un pase:
 | P-21 | #21 | Codigo articulo no editable; correlativo familia | Si |
 | P-22 | #22 | Guia venta: monto simbolico; ajuste al facturar | Si (sin emitir) |
 | P-23 | #23 | AlmaWeb: venta desde insumos / bodega | **BLOQUEO por dato** (sin pantalla) |
-| P-24 | #24 | Emitir OC sin estar en grupo de aprobacion | Parcial; bug escala = dato #16 |
+| P-24 | #24 | Emisor OC en organigrama: sin bandeja Aprobaciones; si lista/estados OC | Bloqueo hasta organigrama #16 (Fran) |
 | P-L01 a P-L08 | limites | Espejo, bodegas cruzadas, fusion Excel, DTE, etc. | No son pase de #1-#24 |
 
 **Cantidad de pruebas de item:** 24 (P-01 a P-24). **Limites:** 8. **P-PRE** es ambiente.
@@ -131,16 +133,24 @@ Estos hechos de hoy **no** son un pase:
 
 ### P-01. Duplicar o importar parametrizacion entre empresas
 
+**Plan tecnico ampliado:** [`plan-p01-traspaso-completo.md`](plan-p01-traspaso-completo.md) (boton traspasar por pantalla/tab, tenant monedas/unidades/tipos doc, Clientes y Organigrama solo admin).
+
 - **Item:** #1. CU-01, CU-02.
 - **Precondicion:** Admin en EXPORT. Contraparte ALM. Maestro de prueba `QA-DUP-01` (cliente, CC o articulo).
-- **Entrada:** Admin / parametrizacion. Buscar **Duplicar hacia...** o exportar/importar JSON de los tres maestros dichos (clientes, CC, articulos). En ALM, alta de un articulo `QA-ISO-01` y cambio a EXPORT: no debe aparecer solo.
+- **Entrada (v2):** En **cada pantalla** copiable, boton **Traspasar otra empresa** con modal que lista **solo** bloques/tabs de esa pantalla y **conteos**; paso destino; ejecutar. Incluye **Ventas > Clientes** y **Admin > Organigrama** (boton solo `admin:write`). Sin hub global.
+- **Entrada (v1 vigente hasta F2):** modal generico con clientes, CC, articulos (3 tipos) en varias pantallas.
+- **Excluido:** Usuarios, Empresas. Roles: **copiar rol** en Admin > Roles (pantalla propia).
 - **Limite:** No sync automatico (P-L01). No consulta de bodegas cruzadas (P-L02). No overwrite silencioso.
 
-| | Esperado (sala) | Hoy (codigo) |
+| | Esperado (sala + usuario) | Hoy (codigo 27/11) |
 |---|---|---|
-| Accion | Flujo explicito copia a la otra empresa | No hay `duplicar` ni export/import de catalogos entre tenants |
-| Aislamiento | Articulo creado en una **no** aparece en la otra `[03:56]` | Cada `Insumo`/`Cliente`/`CentroCosto` tiene `empresaId`; Fran reporto cruce visual |
-| Pase | Boton o import y aislamiento comprobado | Ver el maestro en un tenant no acredita el duplicar |
+| Accion | Copia explicita por pantalla (bloques elegidos) | Solo 3 tipos; sin preview conteos |
+| Aislamiento | Todo por empresa salvo Admin empresas/usuarios/roles | Moneda/unidad/tipo doc **globales**; resto mayormente OK |
+| UI | Modal **local** por pantalla/tab con total | Checkboxes planos; mismo modal en todas partes |
+| Clientes / Organigrama | Incluidos; boton solo admin | Clientes con boton pero sin gate estricto en UI; organigrama sin boton |
+| Pase | P01-E01 a E06 + E02b/E02c en plan ampliado | PASA parcial (modal paso 1/2) |
+
+**E2E:** ver seccion 8 de `plan-p01-traspaso-completo.md` (P01-E01..E08).
 
 ---
 
@@ -479,18 +489,19 @@ Estos hechos de hoy **no** son un pase:
 
 ---
 
-### P-24. Usuario en grupo de emision OC sin bandeja de aprobacion Compras
+### P-24. Emisor de OC (eslabon de area): sin bandeja Aprobaciones; con seguimiento de estados
 
-- **Item:** #24.
-- **Precondicion:** Usuario con `compras:write` **fuera** del grupo de aprobacion Compras (si no existe, y no hay tabla #16, la parte de escala Cristian = **bloqueo de dato**; igual se puede mirar guardar borrador).
-- **Entrada:** Login ese usuario. Nueva OC. **Guardar borrador** (no enviar si no hay cadena). Verificar que no se exige membresia al guardar. Enviar a aprobacion: cadena arma sin ponerlo como aprobador (ROL-1). Bandeja Compras no se mueve. No PIN salvo ver que el emisor no esta en escala.
-- **Limite:** No crear entidad GrupoEmision. Bug solicitante=Fran / Cristian Medina no se "arregla" sin #16.
+- **Item:** #24. Transcripcion `[01:18:13]` Fran: no debe estar en el grupo de **aprobacion** (bandeja / visar), pero si en el de **emision** (solicitar OC y enviarla a la cadena). **No** es quitar la cadena ni aprobar sin PIN.
+- **Precondicion:** Organigrama y cargos del area cerrados en #16 (ej. Fran contabilidad / activo fijo). Usuario emisor en el **eslabon inferior** del area, con `compras:write`, **sin** nodo de bandeja Compras.
+- **Entrada:** Login emisor (candidato sala: `fca.vasquez@almahuexport.cl` cuando #16 este cargado). Menu Compras: **no** aparece hijo **Aprobaciones** (`/compras/aprobaciones`). **Si** aparecen **Ordenes de compra** y reporte **Estado de OC** (o equivalente) para ver pendientes y estados de todas las OC relevantes. Nueva OC: guardar borrador y **Enviar a aprobacion** con cadena que **no** liste al emisor como aprobador. No PIN en emisor. No usar usuario sin ningun cargo como pase (eso solo muestra el bug `sin_grupo` de hoy).
+- **Limite:** No crear entidad "GrupoEmision" en corrida. Escala Cristian / solicitante incorrecto = dato #16, no parche en demo.
 
 | | Esperado (sala) | Hoy (codigo) |
 |---|---|---|
-| Emision | Puede emitir sin grupo de **aprobacion** `[01:18:13]` | `resolveCadenaAprobacion` `sin_grupo`; emision acoplada al grupo |
-| Aprobacion | No figura en bandeja ni como aprobador | Mismo grupo organigrama |
-| Pase | Borrador con solo write. Guardar siendo miembro del grupo **no** acredita | |
+| Menu | Sin submenú **Aprobaciones** Compras para el emisor | `canAccessBandejaModulo` + `compras:read` pueden mostrar bandeja igual |
+| Seguimiento | Ver estados / pendientes fuera de la bandeja (`/compras/ordenes`, `reporte-oc-pendientes`) | Pantallas existen; falta usuario Fran bien ubicado |
+| OC | Puede **enviar a aprobacion** estando en organigrama de emision | Si no hay miembro cargo: aviso `sin_grupo` y enviar bloqueado (demo 23/11) |
+| Pase | Emisor en escala de area + menu acorde. Usuario QA sin organigrama **no** acredita #24 | |
 
 ---
 

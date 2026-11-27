@@ -1,0 +1,15 @@
+const fs = require('fs');
+const path = '/tmp/index-web.js';
+const t = fs.readFileSync(path, 'utf8');
+console.log('len', t.length);
+console.log('updateCargo', (t.match(/updateCargoJerarquico/g) || []).length);
+console.log('Falta ramaId', t.includes('Falta ramaId'));
+console.log('cargos-jerarquicos count', (t.match(/cargos-jerarquicos/g) || []).length);
+const re = /password[\s\S]{0,800}cargos-jerarquicos/g;
+const m = t.match(re);
+console.log('password..cargos matches', m ? m.length : 0);
+if (m) console.log(m[0].slice(0, 300));
+const re2 = /usuarios\/\$\{[\s\S]{0,500}cargos-jerarquicos/g;
+const m2 = t.match(re2);
+console.log('usuarios..cargos matches', m2 ? m2.length : 0);
+if (m2) console.log(m2[0].slice(0, 400));

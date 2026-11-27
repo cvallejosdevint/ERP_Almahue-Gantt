@@ -1,0 +1,60 @@
+{
+  "health": {
+    "api": {
+      "status": "ok",
+      "service": "erp_back",
+      "version": "0.0.1",
+      "apiPrefix": "/api/v1",
+      "db": "ok",
+      "timestamp": "2026-11-25T13:07:50.803Z"
+    },
+    "front": {
+      "status": 200
+    }
+  },
+  "findings": {
+    "p1904": {
+      "reabrirCierreInvocado": false,
+      "nota": "P-26 respetado en corrida compartida"
+    },
+    "p1901": {
+      "usuario": "pmendez@almahuexport.cl",
+      "url": "http://localhost:5174/contratistas/traspaso",
+      "cierreAbierto": true,
+      "cierreCerrado": false,
+      "hayCentralizar": false,
+      "hayCerrarMes": true,
+      "reaperturaModulo": false,
+      "guiaDosAperturas": false,
+      "hayReversaFolio": false,
+      "snippet": "ALMAHUE ERP\nPanel operativo\nParametrización\nContratista\nContratistas\nListado\nIngreso diario\nProformas y facturas\nAprobaciones\nAuditoría\nCierre de mes\nREPORTERÍA\nReporte ingresos\nLabores por centro de costo\nControl de producción\nP\n\nPaula Mendez\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre\nALMAHUE EXPORT SPA\nP\nPaula Mendez\nContratistas\nContratistas › Cierre de mes\nCierre de mes\nDescargar Excel completo\nCerrar mes\n\nContratistas · reconoce mano de obra contra facturas por recibir del periodo.\n\nRESUMEN TRASPASO Y CIERRE · 2026-11\nEntran al asiento 0 · $0\nPeriodo contable\nSin crear\nCierre contratistas\nAbierto\nTraspaso\nPendiente\nENTRAN AL ASIENTO\n$0\n0 aprobada(s)\nPENDIENTES DE ASOCIACIÓN\n$0\n0 en el cierre\nFUERA · SIN APROBACIÓN\n$0\n0 proforma(s)\nFUERA · INGRESOS\n$0\n0 ítem(s)\nTOTAL PERIODO (MO)\n$0\n0 proforma(s)\n\nSin proformas en este periodo.\n\nCuentas del asiento de cierre\nEntran al asiento\n0\nFuera del asiento\n0\nIngresos fuera\n0\nHistórico de cierres\n0\nENTRAN AL ASIENTO · APROBADAS DEL PERIODO · 2026-11\n0 · $0\nListado\n0\nDesglose por labor\nBuscar\nExcel · entran\nFiltros\nAplicar filtros\nColumnas\nSin",
+      "evidencia": "evidencia/p19-01-traspaso.png",
+      "periodoContableNov": "ABIERTO",
+      "notaPeriodo": "Contable ABIERTO: P-19-03 (409 con contable cerrado) no demostrable en UI sin periodo CERRADO.",
+      "periodosSnippet": "ALMAHUE ERP\nPanel operativo\nParametrización\n!\nMonedas\nUnidades de medida\nFamilias y subfamilias\nTemporadas\nBancos\nCentros de costo\nElementos de costo\nÁreas de negocio\nConceptos\nCódigos financieros\nTipos de documento\n!\nPlan de cuentas\nFactor de honorarios\nIndicadores BC\n!\nProveedores\nProductores\nActivo fijo\nContratistas\nVentas\nCompras\nN\n\nNatalia Bravo\n\nALMAHUE EXPORT SPA\n\nMis solicitudes\nCerrar sesión\n© Almahue ERP\nAlmahue ERP/ALMAHUE EXPORT SPA·T2026 / Noviembre\nMODO REAL\n2026-11\nNoviembre · ABIERTO\nALMAHUE EXPORT SPA\nN\nNatalia Bravo\nGerencia (aprobador final operativo)\nHola, Natalia\n\nPanel operativo · empresa activa: ALMAHUE EXPORT SPA\n\nOC por aprobar\n0\nMis pendientes en bandeja\nProformas sin factura\n1\nSin factura asociada\nFacturas por recibir\n0\nSin factura en el libro de compras\nTC USD hoy\n1001.2\nBanco Central\nAprobaciones OC pendientes\n\nVer pendientes\n\nSin datos\nProformas contratista "
+    },
+    "p1906": {
+      "solicitudExigeProformaCentralizada": false,
+      "caminoReversaEdicion": true,
+      "flujoProformasNuevas": false,
+      "reaperturaModulo": false,
+      "soloCentralizarYCerrarMes": false,
+      "botonesReversaVisibles": 0,
+      "usuario": "pmendez@almahuexport.cl",
+      "evidencia": "evidencia/p19-06-traspaso-p25.png"
+    },
+    "veredictos": {
+      "P-19-01": "FAIL",
+      "P-19-04": "PASS",
+      "P-19-06": "PASS"
+    }
+  },
+  "notes": [
+    "[env] {\"api\":{\"status\":\"ok\",\"service\":\"erp_back\",\"version\":\"0.0.1\",\"apiPrefix\":\"/api/v1\",\"db\":\"ok\",\"timestamp\":\"2026-11-25T13:07:50.803Z\"},\"front\":{\"status\":200}}",
+    "[P-19-01] operador=pmendez@almahuexport.cl empresaSnippet=Almahue",
+    "[P-19-01] url=http://localhost:5174/contratistas/traspaso cierreAbierto=true cierreCerrado=false centralizar=false cerrarMes=true reaperturaModulo=false guiaCU13=false botones=Parametrización|Contratistas|REPORTERÍA|Cerrar sesión|MODO REAL|2026-11\nNoviembre · ABIERTO|ALMAHUE EXPORT SPA|7|P\nPaula Mendez\nContratistas|Descargar Excel completo|Cerrar mes|RESUMEN TRASPASO Y CIERRE · 2026-11\nEntran al asiento 5 · $446.000",
+    "[P-19-01] operador=nbravo@almahuexport.cl periodos url=http://localhost:5174/ estadoNov=ABIERTO",
+    "[P-19-06] {\"solicitudExigeProformaCentralizada\":false,\"caminoReversaEdicion\":true,\"flujoProformasNuevas\":false,\"reaperturaModulo\":false,\"soloCentralizarYCerrarMes\":false,\"botonesReversaVisibles\":0}",
+    "[P-19-04] No se invoco reabrirCierre ni POST traspaso-cierre/.../reabrir desde UI ni API en esta corrida."
+  ]
+}
