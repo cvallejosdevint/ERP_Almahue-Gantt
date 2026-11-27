@@ -60,6 +60,7 @@ docs/qa/resultados/*
 !docs/qa/resultados/2026-11-18-qa-reviewer-2fases.md
 !docs/qa/resultados/2026-11-18-operadores-front-gaps.md
 !docs/qa/resultados/2026-11-18-validacion-prod-afran-13-11.md
+!docs/qa/resultados/2026-11-27-limpieza-bd-prod-mj.md
 
 # Dumps QA con tokens (nunca versionar)
 docs/qa/resultados/*-raw.md
