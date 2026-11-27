@@ -1,6 +1,6 @@
 # Matriz de cumplimiento local (informe 23/11)
 
-Fecha actualizacion: 2026-11-27. Fuente codigo: rama local WIP. Canon local para Google Doc CONTROL EJECUTIVO (resumen y celdas Estado): https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic
+Fecha actualizacion: 2026-11-27 (noche, iteracion cierre auditoria). Fuente codigo: rama local WIP. Canon local para Google Doc CONTROL EJECUTIVO (resumen y celdas Estado): https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic
 
 Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-2026-11-27.md). Pruebas: [`resultados-pruebas.md`](resultados-pruebas.md).
 
@@ -42,7 +42,7 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">1</td>
 <td align="center">23/11</td>
-<td>Duplicar o importar parametrizacion entre empresas; sin sync cruzado. Evidencia: traspaso UI/API; F0 monedas/unidades/tipos (migracion pendiente BD).</td>
+<td>Duplicar o importar parametrizacion entre empresas; sin sync cruzado. Evidencia: traspaso UI/API; F0 monedas/unidades/tipos aplicado en BD local (`apply-migraciones` 27/11 noche).</td>
 <td>MJ / Fran</td>
 <td>Admin</td>
 <td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
@@ -82,7 +82,7 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">6</td>
 <td align="center">23/11</td>
-<td>Sync GoSocket acotado al mes de sesion. Evidencia: `libro-compras-sync-period`, modal rango mes.</td>
+<td>Sync GoSocket acotado al mes de sesion. Evidencia: modal readonly operador, API `gosocket-sync-period` + `periodoYm` (compras y guias).</td>
 <td>Fran</td>
 <td>Compras / Ventas</td>
 <td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>

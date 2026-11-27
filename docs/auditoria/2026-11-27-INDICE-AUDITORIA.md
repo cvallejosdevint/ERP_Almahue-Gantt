@@ -20,15 +20,17 @@ Rama: `qa/roles-organigrama-testeados-2026-11`. **Sin deploy** a `45.7.229.46`.
 |---|---|---|
 | Monorepo (ERP_Almahue-Gantt) | `6d1e46daea9337d259d4c70f7fe7912abda7c173` | chore: respaldo pre-auditoria 2026-11-27 |
 | erp_back | `d321fde863721957a56f66d12013971f049965e2` | fix(audit): acotar monedas parametrizacion por tenant JWT |
+| erp_back (cierre) | `b6319e3` | fix(audit): seguridad sync GoSocket, historial y PIN |
 | erp_back (respaldo) | `5e88ea32ac92a8463ad0a44bfafb81469cad5ec7` | chore: respaldo pre-auditoria 2026-11-27 |
 | erp_front | `94db03961f59bf935c36ce3371045bb8ddb650dc` | chore: respaldo pre-auditoria 2026-11-27 |
+| erp_front (cierre) | `9262aa5` | fix(audit): sync GoSocket UI y accesibilidad modales |
 
 Pendiente monorepo: commit docs auditoria + puntero submodule back (post este indice).
 
 ## Fixes codigo aplicados
 
 1. **C1 tenant monedas** (`monedas.service` / `controller` + tests).
-2. Ningun otro fix producto en oleadas 1-4.
+2. **Iteracion cierre 27/11 noche:** sync GoSocket API, historial RBAC, PIN rate limit, F0 en apply-migraciones, UI sync/labels. Ver [`2026-11-27-iteracion-cierre.md`](2026-11-27-iteracion-cierre.md).
 
 ## Exclusiones usuario
 

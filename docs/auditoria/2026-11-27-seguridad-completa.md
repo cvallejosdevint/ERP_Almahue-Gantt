@@ -23,9 +23,9 @@ Alcance: rama `qa/roles-organigrama-testeados-2026-11`. Subagent **Security Revi
 | ID | Tema | Riesgo |
 |---|---|---|
 | W1 | JWT permisos stale tras cambio rol/organigrama | Sesion 8h con permisos obsoletos |
-| W2 | `historial` sin permiso de modulo | Filtracion metadatos por entidadId |
+| W2 | `historial` sin permiso de modulo | **Corregido `b6319e3`** (`RequireAnyPermission` lectura) |
 | W3 | `GET ramas-jerarquicas` con permiso operativo amplio | Enumeracion organigrama |
-| W4 | PIN 4 digitos sin rate limit | Fuerza bruta moderada |
+| W4 | PIN 4 digitos sin rate limit | **Mitigado `b6319e3`** (8 intentos/min en verificar PIN) |
 | W5 | `workflows-admin` legacy | Superficie API DK-G8 |
 | W6 | `PASSWORD_RESET_DEV_RETURN_LINK` en example | Riesgo copia a prod |
 | W7 | Credenciales demo en scripts/docs | Reuso accidental |
