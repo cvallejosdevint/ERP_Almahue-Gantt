@@ -35,6 +35,7 @@ Mapa vigente desde el 2026-11-23. El código de la app sigue en `ERP/erp_back` y
 | Reunion 23/11/2026 (insumos, activos fijos, guias interempresa) | Transcripcion [`transcripcion-2026-11-23-reunion.md`](reuniones/transcripciones/transcripcion-2026-11-23-reunion.md) · minuta [`reunion-2026-11-23-cliente.md`](reuniones/minutas/reunion-2026-11-23-cliente.md) · Drive https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic/edit · contraste vs 18/11 [`contraste-informes-18-11-vs-23-11.md`](reuniones/analisis/contraste-informes-18-11-vs-23-11.md) · paquete [`reunion-cliente-2026-11-23/`](requerimientos/reunion-cliente-2026-11-23/) |
 | Notas de una fecha, con sus capturas | `docs/sesiones/` |
 | Planes de prueba | `docs/qa/planes/` |
+| Auditoria PM 27/11/2026 (cumplimiento, UX, deps, seguridad) | [`docs/auditoria/2026-11-27-INDICE-AUDITORIA.md`](auditoria/2026-11-27-INDICE-AUDITORIA.md) |
 | QA Reu4 archivado | `docs/qa/historico-reu4/` |
 | Informes de corrida (locales, no van a git salvo README y PLANTILLA) | `docs/qa/resultados/` |
 | Documentos de agosto ya superados, planes cerrados, Gantt | `docs/historico/` |
