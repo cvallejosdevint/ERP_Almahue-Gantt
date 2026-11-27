@@ -1,0 +1,703 @@
+{
+  "exportedAt": "2026-11-27T18:18:36.932Z",
+  "source": {
+    "base": "http://127.0.0.1:3001/api/v1",
+    "empresaId": "EMP-EXPORT"
+  },
+  "ramas": [
+    {
+      "codigo": "COMERCIAL",
+      "nombre": "Gerencia Comercial",
+      "subtitulo": "Martin Claro (PDF)",
+      "nivel": 2,
+      "padreCodigo": "DIRECCION",
+      "modulos": [
+        "COMPRAS",
+        "INSUMOS",
+        "CONTRATISTAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 0
+    },
+    {
+      "codigo": "CONTRATISTAS",
+      "nombre": "Rama Contratistas y Servicios",
+      "subtitulo": "Supervisión de Cuadrillas, Faenas Externas y Proformas",
+      "nivel": 2,
+      "padreCodigo": "DIRECCION",
+      "modulos": [
+        "CONTRATISTAS"
+      ],
+      "colorBadge": "bg-amber-100 text-amber-800 border-amber-300 dark:bg-amber-900/40 dark:text-amber-200",
+      "colorBorder": "border-amber-400 dark:border-amber-700",
+      "colorBg": "bg-amber-50/70 dark:bg-amber-950/30",
+      "colorText": "text-amber-900 dark:text-amber-100",
+      "orden": 0
+    },
+    {
+      "codigo": "DIRECCION",
+      "nombre": "Dirección General",
+      "subtitulo": "Gerencia General - tope superior de las tres escalas",
+      "nivel": 1,
+      "padreCodigo": null,
+      "modulos": [
+        "COMPRAS",
+        "INSUMOS",
+        "CONTRATISTAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 0
+    },
+    {
+      "codigo": "COMPRAS",
+      "nombre": "Compras",
+      "subtitulo": "OC y packing",
+      "nivel": 2,
+      "padreCodigo": "DIRECCION",
+      "modulos": [
+        "COMPRAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 1
+    },
+    {
+      "codigo": "GAF-CONTA",
+      "nombre": "Contabilidad",
+      "subtitulo": null,
+      "nivel": 3,
+      "padreCodigo": "GAF",
+      "modulos": [
+        "COMPRAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 1
+    },
+    {
+      "codigo": "COMEX",
+      "nombre": "Comercio Exterior",
+      "subtitulo": "Exportaciones (PDF)",
+      "nivel": 3,
+      "padreCodigo": "COMERCIAL",
+      "modulos": [
+        "COMPRAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 2
+    },
+    {
+      "codigo": "GAF-TESO",
+      "nombre": "Administración y Tesorería",
+      "subtitulo": null,
+      "nivel": 3,
+      "padreCodigo": "GAF",
+      "modulos": [
+        "COMPRAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 2
+    },
+    {
+      "codigo": "ABASTECIMIENTO",
+      "nombre": "Abastecimiento y Bodega",
+      "subtitulo": "Jefe abastecimiento (PDF)",
+      "nivel": 2,
+      "padreCodigo": "DIRECCION",
+      "modulos": [
+        "INSUMOS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 3
+    },
+    {
+      "codigo": "GAF-GEST",
+      "nombre": "Gestión y Desarrollo de Proyectos",
+      "subtitulo": null,
+      "nivel": 3,
+      "padreCodigo": "GAF",
+      "modulos": [
+        "COMPRAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 3
+    },
+    {
+      "codigo": "GAF-CH",
+      "nombre": "Capital Humano",
+      "subtitulo": null,
+      "nivel": 3,
+      "padreCodigo": "GAF",
+      "modulos": [
+        "COMPRAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 4
+    },
+    {
+      "codigo": "GAF",
+      "nombre": "Administración y Finanzas",
+      "subtitulo": "Gerencia Administración y Finanzas",
+      "nivel": 2,
+      "padreCodigo": "DIRECCION",
+      "modulos": [
+        "COMPRAS",
+        "INSUMOS",
+        "CONTRATISTAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 6
+    },
+    {
+      "codigo": "PROD-AGR",
+      "nombre": "Producción Agrícola",
+      "subtitulo": null,
+      "nivel": 2,
+      "padreCodigo": "DIRECCION",
+      "modulos": [
+        "COMPRAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 7
+    },
+    {
+      "codigo": "INDUSTRIAL",
+      "nombre": "Industrial",
+      "subtitulo": null,
+      "nivel": 2,
+      "padreCodigo": "DIRECCION",
+      "modulos": [
+        "COMPRAS"
+      ],
+      "colorBadge": null,
+      "colorBorder": null,
+      "colorBg": null,
+      "colorText": null,
+      "orden": 8
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": "GG-01",
+      "nombre": "Gerencia General",
+      "ramaCodigo": "DIRECCION",
+      "rango": 1,
+      "nivel": 1,
+      "padreCodigo": null,
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 99999999,
+      "topeUsd": 3000,
+      "topeCny": 3000,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "COMPRAS",
+        "INSUMOS",
+        "CONTRATISTAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "GAF-GER",
+      "nombre": "Gerente Administración y Finanzas",
+      "ramaCodigo": "GAF",
+      "rango": 2,
+      "nivel": 2,
+      "padreCodigo": "GG-01",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 8000000,
+      "topeUsd": 10000,
+      "topeCny": 10000,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "GER_COMERCIAL",
+      "nombre": "Gerente Comercial",
+      "ramaCodigo": "COMERCIAL",
+      "rango": 2,
+      "nivel": 2,
+      "padreCodigo": "GG-01",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 8000000,
+      "topeUsd": 10000,
+      "topeCny": 10000,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "COMPRAS",
+        "INSUMOS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "GER-PROD",
+      "nombre": "Gerente Producción Agrícola",
+      "ramaCodigo": "PROD-AGR",
+      "rango": 2,
+      "nivel": 2,
+      "padreCodigo": "GG-01",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 8000000,
+      "topeUsd": 10000,
+      "topeCny": 10000,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "JEF-IND",
+      "nombre": "Jefe Industrial",
+      "ramaCodigo": "INDUSTRIAL",
+      "rango": 2,
+      "nivel": 2,
+      "padreCodigo": "GG-01",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 8000000,
+      "topeUsd": 10000,
+      "topeCny": 10000,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "EXPORT-MGR",
+      "nombre": "Export Manager",
+      "ramaCodigo": "COMEX",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GER_COMERCIAL",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "GAF-ENC-TESO",
+      "nombre": "Encargada de Administración y Tesorería",
+      "ramaCodigo": "GAF-TESO",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GAF-GER",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "GAF-JEF-CH",
+      "nombre": "Jefe de Capital Humano",
+      "ramaCodigo": "GAF-CH",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GAF-GER",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "GAF-JEF-CONTA",
+      "nombre": "Jefe de Contabilidad",
+      "ramaCodigo": "GAF-CONTA",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GAF-GER",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "GAF-JEF-GEST",
+      "nombre": "Jefe Gestión y Desarrollo Proyecto",
+      "ramaCodigo": "GAF-GEST",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GAF-GER",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "JEF-CALIDAD",
+      "nombre": "Jefe de Calidad y Post Cosecha",
+      "ramaCodigo": "COMERCIAL",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GER_COMERCIAL",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "JEF-COMEX",
+      "nombre": "Jefe de Comercio Exterior",
+      "ramaCodigo": "COMEX",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GER_COMERCIAL",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "JEF-CTR-JT",
+      "nombre": "Jefe Abastecimiento (Contratistas)",
+      "ramaCodigo": "CONTRATISTAS",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GER_COMERCIAL",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "CONTRATISTAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "JEF-INS",
+      "nombre": "Jefe de Abastecimiento y Bodega",
+      "ramaCodigo": "ABASTECIMIENTO",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GER_COMERCIAL",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [
+        "INSUMOS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "JEF-SUPPLY",
+      "nombre": "Jefe Supply Chain",
+      "ramaCodigo": "COMERCIAL",
+      "rango": 3,
+      "nivel": 3,
+      "padreCodigo": "GER_COMERCIAL",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": 500000,
+      "topeUsd": 2500,
+      "topeCny": 2500,
+      "requierePin": true,
+      "tieneAprobacion": true,
+      "modulos": [],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "ANAL_ABAST",
+      "nombre": "Analista de Abastecimiento y Bodega",
+      "ramaCodigo": "ABASTECIMIENTO",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": "JEF-INS",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [
+        "INSUMOS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "ASIST-COMEX",
+      "nombre": "Analista de Comercio Exterior",
+      "ramaCodigo": "COMEX",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": "JEF-COMEX",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "ASIST-PROD",
+      "nombre": "Asistente Producción Agrícola",
+      "ramaCodigo": "PROD-AGR",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": "GER-PROD",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "BOD-INS",
+      "nombre": "Supervisor de Bodega",
+      "ramaCodigo": "ABASTECIMIENTO",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": "JEF-INS",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [
+        "INSUMOS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "COORD-LOG",
+      "nombre": "Coordinador Logístico",
+      "ramaCodigo": "COMERCIAL",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": "JEF-SUPPLY",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "CTR-ASIST",
+      "nombre": "Asistente de Tratos y Labores",
+      "ramaCodigo": "CONTRATISTAS",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": null,
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [
+        "CONTRATISTAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": "Digitación de asistencia diaria de cuadrillas y registro de tratos.",
+      "miembros": []
+    },
+    {
+      "codigo": "GAF-ANAL-CONTA",
+      "nombre": "Analista de Contabilidad",
+      "ramaCodigo": "GAF-CONTA",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": "GAF-JEF-CONTA",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "GAF-ANAL-GEST",
+      "nombre": "Analista Control y Gestión",
+      "ramaCodigo": "GAF-GEST",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": "GAF-JEF-GEST",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [
+        "COMPRAS"
+      ],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    },
+    {
+      "codigo": "PLANNER-IND",
+      "nombre": "Planner Industrial",
+      "ramaCodigo": "INDUSTRIAL",
+      "rango": 4,
+      "nivel": 4,
+      "padreCodigo": "JEF-IND",
+      "modalidadEscala": "PARALELO_OR",
+      "tipoAprobacion": "OR",
+      "topeClp": null,
+      "topeUsd": null,
+      "topeCny": null,
+      "requierePin": false,
+      "tieneAprobacion": false,
+      "modulos": [],
+      "rangoEtiqueta": null,
+      "descripcion": null,
+      "miembros": []
+    }
+  ]
+}
