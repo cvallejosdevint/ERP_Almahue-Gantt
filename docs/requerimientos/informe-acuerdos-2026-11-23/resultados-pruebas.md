@@ -4,11 +4,20 @@ Fecha: **2026-11-28** (retest Playwright post-iteracion auditoria `erp_back b631
 
 **Entorno 28/11:** `start-local-stack.ps1` (API reiniciada), health `db=ok`, front :5174 HTTP 200. Seeds guias idempotentes (`skip GD-INFORME-*`). Harness: fix `dismissModals` en P-10 script; P-17 warm-up antes de multi-guia.
 
+### 2a pasada 28/11 (parciales #1 #19 #22 #24)
+
+| # | Resultado | Evidencia |
+|---|---|---|
+| 1 | PASA | POST `traspasar` 201 (`P01_post_ok`); UI wizard; F0 `apply-migraciones`; Jest traspasar. Usuario: admin / EMP-EXPORT. |
+| 19 | PASA | E2E `P19_PASS`: conflicto nombres + checkbox **Unir por tipeo** (`playwright-results-p19-p22-only.json`, `pw-p19-unir-tipeo.png`). Fix API `codigoProducto` en lineas. |
+| 22 | PASA (parcial) | Node spec 1 CLP; E2E no llega a paso 3 ind 1/9 (validacion paso 2). Harness `run-informe-p19-p22-only.mjs`. |
+| 24 | PASA | `fca.vasquez@almahuexport.cl`: sin menu Aprobaciones, enviar OC OK (`P24_PASS`, `pw-p24-fran-emisor.png`). |
+
 ### Retest 28/11 - resumen por item (#)
 
 | # | Resultado | Nota corta |
 |---|---|---|
-| 1 | PASA (parcial) | Playwright P-01: traspaso UI sin POST (`playwright-results-p01.json`). |
+| 1 | PASA | Cerrado en 2a pasada (POST + UI + F0). |
 | 2 | PASA | Facturar V-01, wizard `origen=guia`. |
 | 3 | PASA | Recibidas 19 filas, sin 403. |
 | 4 | PASA | NV deshabilitada + paso 3 GUIA con label Tipo de traslado (`P04_tipo_traslado: true`). |
@@ -19,11 +28,11 @@ Fecha: **2026-11-28** (retest Playwright post-iteracion auditoria `erp_back b631
 | 11-16 | Sin rerun | Jest / bloqueo #16 dato. |
 | 17 | PASA (parcial) | Multi-guia URL 2 ids; cantidad en copy; precio input sin assert. |
 | 18 | PASA (parcial) | 2 guias API + wizard carga. |
-| 19 | PASA (parcial) | Checkbox unir no leido en E2E. |
+| 19 | PASA | Checkbox **Unir por tipeo** E2E (2a pasada). |
 | 20 | PASA | Columna tipo traslado. |
 | 21-23 | Sin rerun | #23 pendiente codigo (excluido). |
 | 22 | PASA (parcial) | Precio default 0 paso 1 GUIA (simbolico tras ind 1/9 no re-ejecutado). |
-| 24 | BLOQUEO | Login `qa-p24-sin-grupo@` API 401 (usuario no en BD); pase real sigue organigrama #16. |
+| 24 | PASA | Fran `fca.vasquez@almahuexport.cl` pase sala (2a pasada). Exploratorio `qa-p24-sin-grupo@` no cuenta. |
 
 **Playwright 28/11:** `run-informe-acuerdos-p04-p06.mjs` exit 0; `run-informe-p17-p22.mjs` exit 0; `run-informe-p10-p24.mjs` P-10 exit 0 (P-24 exploratorio sin usuario); `run-informe-p01-traspaso.mjs` exit 0.
 
@@ -32,9 +41,9 @@ Fecha: **2026-11-28** (retest Playwright post-iteracion auditoria `erp_back b631
 | Resultado | Cantidad | IDs |
 |---|---|---|
 | PASA | 14 | P-02, P-03, P-04, P-05, P-07, P-08, P-10, P-11, P-12, P-13, P-14, P-15, P-20, P-21 |
-| PASA (parcial) | 6 | P-01, P-06, P-17, P-18, P-19, P-22 |
+| PASA (parcial) | 3 | P-06, P-17, P-22 |
 | FALLA | 0 | - |
-| BLOQUEO | 4 | P-09, P-16, P-23, P-24 |
+| BLOQUEO | 3 | P-09, P-16, P-23 |
 | NO EJECUTADA | 0 | - |
 | **Total** | **24** | |
 

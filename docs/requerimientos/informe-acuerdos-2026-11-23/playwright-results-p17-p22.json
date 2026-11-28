@@ -1,14 +1,10 @@
 {
-  "P05_seed_visible": true,
-  "P05_sin_editar": true,
-  "P05_anular_visible": true,
-  "P18_seed_v02": true,
-  "P18_dos_guias_seleccionables": true,
-  "P02_multi_url": "http://localhost:5174/comercial/emitir?tipo=FACTURA&origen=guia&guiaIds=doc-91d7ce70c91a851248318500,doc-9c2813539e85a435d506b862",
-  "P17_cantidad_bloqueada": true,
-  "P17_precio_input": false,
-  "P19_consolidar_texto": false,
-  "P19_checkbox_unir": false,
-  "P22_precio_default": "0",
-  "P22_simbolico": false
+  "P19_consolidar_texto": true,
+  "P19_checkbox_unir": true,
+  "P19_PASS": true,
+  "P22_simbolico": false,
+  "P22_aviso_simbolico": false,
+  "P22_PASS": false,
+  "fuente_2a_pasada": "playwright-results-p19-p22-only.json",
+  "nota_P22": "E2E ind 1/9 paso 3 pendiente; node spec PASS"
 }

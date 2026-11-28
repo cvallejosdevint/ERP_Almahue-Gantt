@@ -1,6 +1,6 @@
 # Matriz de cumplimiento local (informe 23/11)
 
-Fecha actualizacion: 2026-11-28 (retest Playwright post-iteracion b6319e3/9262aa5). Fuente codigo: rama local WIP. Canon local para Google Doc CONTROL EJECUTIVO (resumen y celdas Estado): https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic
+Fecha actualizacion: 2026-11-28 (2a pasada parciales #1 #19 #24; #22 En QA). Fuente codigo: rama local WIP. Canon local para Google Doc CONTROL EJECUTIVO (resumen y celdas Estado): https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic
 
 Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-2026-11-27.md). Pruebas: [`resultados-pruebas.md`](resultados-pruebas.md).
 
@@ -22,8 +22,8 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 
 | Estado | Cantidad | % |
 |---|---|---|
-| En QA | 4 | 17% |
-| testeado y listo | 14 | 58% |
+| En QA | 2 | 8% |
+| testeado y listo | 18 | 75% |
 | Codeado sin revision | 0 | 0% |
 | Pendiente de codigo | 1 | 4% |
 | Pendiente de dato | 3 | 13% |
@@ -42,10 +42,10 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">1</td>
 <td align="center">23/11</td>
-<td>Duplicar o importar parametrizacion entre empresas; sin sync cruzado. Evidencia: traspaso UI/API; F0 monedas/unidades/tipos aplicado en BD local (`apply-migraciones` 27/11 noche).</td>
+<td>Duplicar o importar parametrizacion entre empresas; sin sync cruzado. Evidencia: F0 `apply-migraciones` OK; POST `admin/maestros/traspasar` 201 centrosCosto (`playwright-results-p01.json`); Jest `traspasar` PASS.</td>
 <td>MJ / Fran</td>
 <td>Admin</td>
-<td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
+<td bgcolor="#D5F5E3" align="center"><b>testeado y listo</b></td>
 </tr>
 <tr>
 <td align="center" bgcolor="#F4F6F7">2</td>
@@ -186,10 +186,10 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">19</td>
 <td align="center">23/11</td>
-<td>Consolidar lineas multi-guia; override tipeo. Evidencia: Jest merge; checkbox unir en wizard pendiente de lectura E2E.</td>
+<td>Consolidar lineas multi-guia; override tipeo. Evidencia: seed conflicto V-01/V-02; `parseStoredLineas` lee `codigo`; E2E `P19_PASS` checkbox Unir por tipeo (`playwright-results-p19-p22-only.json`, `pw-p19-unir-tipeo.png`).</td>
 <td>Fran</td>
 <td>Ventas</td>
-<td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
+<td bgcolor="#D5F5E3" align="center"><b>testeado y listo</b></td>
 </tr>
 <tr>
 <td align="center" bgcolor="#F4F6F7">20</td>
@@ -210,7 +210,7 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">22</td>
 <td align="center">23/11</td>
-<td>Monto simbolico guia constituye venta. Evidencia: `PRECIO_SIMBOLICO_GUIA_VENTA_CLP`; wizard no ejecutado sin emitir.</td>
+<td>Monto simbolico guia constituye venta. Evidencia: node spec 1 CLP; E2E paso 3 ind 1/9 bloqueado por validacion paso 2 (harness). Pendiente cerrar GUIA sin emitir.</td>
 <td>MJ / Fran</td>
 <td>Guias</td>
 <td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
@@ -226,10 +226,10 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">24</td>
 <td align="center">23/11</td>
-<td>Emisor OC sin bandeja Compras; si seguimiento estados OC. Evidencia: `bandejaModulos`, Estado de OC; organigrama #16.</td>
+<td>Emisor OC sin bandeja Compras; si seguimiento estados OC. Evidencia: `fca.vasquez@almahuexport.cl` sin submenú Aprobaciones, `Enviar a aprobacion` habilitado (`P24_PASS`, `pw-p24-fran-emisor.png`).</td>
 <td>Fran</td>
 <td>Compras / Org</td>
-<td bgcolor="#E8DAEF" align="center"><b>Pendiente de dato</b></td>
+<td bgcolor="#D5F5E3" align="center"><b>testeado y listo</b></td>
 </tr>
 </table>
 

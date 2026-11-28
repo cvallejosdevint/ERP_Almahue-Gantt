@@ -1,0 +1,17 @@
+{
+  "storage": {
+    "empresa": "EMP-EXPORT",
+    "demo": "false",
+    "sessionEmpresa": "EMP-EXPORT"
+  },
+  "guia_ids": 2,
+  "url_after_goto": "http://localhost:5174/comercial/emitir?tipo=FACTURA&origen=guia&guiaIds=doc-91d7ce70c91a851248318500,doc-9c2813539e85a435d506b862",
+  "url_after_wait": "http://localhost:5174/comercial/emitir?tipo=FACTURA&origen=guia&guiaIds=doc-91d7ce70c91a851248318500,doc-9c2813539e85a435d506b862",
+  "api_doc_fails": [],
+  "P19_consolidar_texto": true,
+  "P19_checkbox_unir": true,
+  "P19_PASS": true,
+  "url": "http://localhost:5174/comercial/emitir?tipo=GUIA",
+  "main_snippet": "Ventas › Emitir DTE › Guía de despacho\nGuía de despacho\n\nEmisión de guía de despacho. La factura electrónica solo se emite desde una OV.\n\nGuía de despacho · la factura electrónica solo desde una OV confirmada.·Periodo de sesión 2026-10, no el mes calendario de hoy.\n1. Datos generales y receptor\n2. Ítems\n3. Referencias y pagos\nDetalle de ítems\n\nSeleccione cada ítem desde el catálogo de insumos/servicios (sin texto libre).\n\nTIPO\tARTÍCULO / SERVICIO\tCANT.\tP. UNIT.\tDESC. %\tSUBTOTAL\t\n\nProducto\n\t\nEX-CEREZA-CAJ · Cereza export caja 5 kg · piso $1944.92\n\nStock: FRIG 1.320\n\nLa emisión directa no descue",
+  "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('#guia-tipo-traslado') to be visible\n"
+}

@@ -1,9 +1,12 @@
 /**
- * Informe 23/11 - P-01 traspaso UI (sin POST real).
+ * Informe 23/11 - P-01 traspaso UI + POST preview/traspasar (rollback: solo omite duplicados).
  */
 import { chromium } from 'playwright-core';
 import { join } from 'node:path';
 import { writeFile } from 'node:fs/promises';
+import { apiLogin } from './informe-login-helper.mjs';
+
+const API = 'http://127.0.0.1:3001/api/v1';
 
 const OUT = 'E:/source/repos/Almahue/docs/requerimientos/informe-acuerdos-2026-11-23';
 const BASE = 'http://localhost:5174';
@@ -29,6 +32,50 @@ async function login(page) {
 }
 
 const results = {};
+
+async function runP01Post() {
+  const { token, user } = await apiLogin('admin@almahue.local', 'Admin123!');
+  const h = {
+    Authorization: `Bearer ${token}`,
+    'Content-Type': 'application/json',
+    'X-Empresa-Id': user?.empresaId || 'EMP-EXPORT',
+  };
+  const tipos = ['centrosCosto'];
+  const previewQs = new URLSearchParams({
+    empresaOrigenId: 'EMP-EXPORT',
+    tipos: tipos[0],
+  });
+  const previewRes = await fetch(`${API}/admin/maestros/traspasar/preview?${previewQs}`, { headers: h });
+  results.P01_preview_status = previewRes.status;
+  if (previewRes.ok) {
+    const preview = await previewRes.json();
+    results.P01_preview_count = preview?.centrosCosto?.length ?? preview?.counts?.centrosCosto ?? null;
+  }
+  const postRes = await fetch(`${API}/admin/maestros/traspasar`, {
+    method: 'POST',
+    headers: h,
+    body: JSON.stringify({
+      empresaOrigenId: 'EMP-EXPORT',
+      empresaDestinoId: 'EMP-SERVICES',
+      tipos,
+    }),
+  });
+  results.P01_post_status = postRes.status;
+  if (postRes.ok) {
+    const body = await postRes.json();
+    results.P01_post_creados = body?.creados?.centrosCosto ?? 0;
+    results.P01_post_omitidos = Array.isArray(body?.omitidos) ? body.omitidos.length : 0;
+    results.P01_post_ok = true;
+  } else {
+    results.P01_post_error = (await postRes.text()).slice(0, 200);
+  }
+}
+
+try {
+  await runP01Post();
+} catch (e) {
+  results.P01_post_error = String(e?.message || e).slice(0, 200);
+}
 
 const browser = await chromium.launch({
   headless: true,
@@ -56,6 +103,11 @@ try {
     await page.screenshot({ path: join(OUT, 'evidencia-p01-traspaso-paso2.png'), fullPage: true });
     await page.getByRole('button', { name: /cancelar/i }).first().click();
   }
+  results.P01_ui_ok = Boolean(
+    results.P01_boton_visible && results.P01_copy_sin_sync && results.P01_paso2_destino,
+  );
+  results.P01_PASS = Boolean(results.P01_post_ok && results.P01_ui_ok);
+  if (!results.P01_PASS) process.exitCode = 1;
 } catch (e) {
   results.error = String(e?.message || e);
   process.exitCode = 1;

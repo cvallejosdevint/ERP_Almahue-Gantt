@@ -39,10 +39,15 @@ export async function loginInforme(
         JSON.stringify({ codigo: ym, nombre: 'Mes QA', abierto: true }),
       );
       localStorage.setItem('almahue-erp-periodo-prompted', '1');
+      if (session.empresaId) {
+        localStorage.setItem('almahue-erp-selected-empresa', String(session.empresaId));
+      }
     },
     { session: user, ym: periodo },
   );
-  await page.goto(`${base}/`, { waitUntil: 'domcontentloaded' });
+  await page.goto(`${base}/`, { waitUntil: 'load' });
+  await page.getByText(/Cargando sesión/i).waitFor({ state: 'hidden', timeout: 20_000 }).catch(() => {});
+  await page.reload({ waitUntil: 'load' });
   await page.getByText(/Cargando sesión/i).waitFor({ state: 'hidden', timeout: 20_000 }).catch(() => {});
 }
 

@@ -80,6 +80,17 @@ Harness QA tocado: `run-informe-p10-p24.mjs` (`dismissModals`), `run-informe-p17
 
 Docs: `matriz-cumplimiento-local.md`, `resultados-pruebas.md` actualizados 28/11.
 
+## Apendice 2a pasada parciales 28/11 tarde
+
+| # | Antes | Despues | Prueba |
+|---|---|---|---|
+| 1 traspaso | En QA (solo UI) | **testeado y listo** | POST 201 + Jest + F0 DDL |
+| 19 consolidar tipeo | En QA | **testeado y listo** | E2E checkbox; fix `codigo` en GET documento |
+| 22 precio simbolico | En QA | **En QA** | Node PASS; E2E ind 1/9 paso 3 pendiente |
+| 24 Fran emisor OC | Pendiente dato | **testeado y listo** | Playwright `fca.vasquez` `P24_PASS` |
+
+Producto minimo: `parseStoredLineas` codigo legacy; guard `empresaId !== 'none'` factura desde guia; `aria-label` checkbox P19.
+
 ## Comandos de retest
 
 ```powershell
