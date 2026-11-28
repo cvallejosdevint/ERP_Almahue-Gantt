@@ -28,7 +28,7 @@ Rama: `qa/roles-organigrama-testeados-2026-11`. **Sin deploy** prod.
 | # | Antes | Despues | Prueba |
 |---|---|---|---|
 | 1 F0 catalogos tenant | Migracion no en script local | `apply-migraciones-pendientes.mjs` incluye `20261127180000_*` **OK** en BD local | DDL OK 27/11 |
-| 4 wizard GUIA paso 3 | Playwright no encontraba label | `htmlFor` + `id` en Tipo de traslado | Pendiente Playwright con stack arriba |
+| 4 wizard GUIA paso 3 | Playwright no encontraba label | `htmlFor` + `id` en Tipo de traslado | **Playwright 28/11** `P04_tipo_traslado: true` |
 | 6 sync mes sesion | Parcial (UI + compras) | Parcial **mejorado**: back + guias + `periodoYm` | Jest `gosocket-sync-period` 4/4 PASS |
 | 10 calce fin mes AlmaWeb | Solo `permiteStockNegativo` | **Bloqueo diseno**: calce manual `ENTRADA_PROVEEDOR` (plan integracion #10) | stock-bodega PASS |
 | 17-19 wizard guias | Jest PASS; E2E datos | Sin cambio producto; harness estable con seeds | Jest PASS |
@@ -64,6 +64,21 @@ Rama: `qa/roles-organigrama-testeados-2026-11`. **Sin deploy** prod.
 | 23#10 calce cero ALM | No automatico por acuerdo plan integracion; operacion manual libro compras + movimiento |
 | npm audit back alto | Bump mayor Nest/cli; branch dedicada recomendada |
 | Playwright P-04/P-06/P-17-22 | Requiere API+front local en corrida (no ejecutada en esta iteracion tras commits) |
+
+## Apendice retest Playwright 28/11/2026
+
+Stack: `start-local-stack.ps1`, health `db=ok`, commits objetivo **b6319e3** (back) y **9262aa5** (front). Sin deploy prod.
+
+| Script | Exit | Hallazgo clave |
+|---|---|---|
+| `run-informe-acuerdos-p04-p06.mjs` | 0 | **#4** `P04_tipo_traslado: true` (fix `htmlFor`). **#6** fechas 2026-10-01..31. P-02/03/14/20 OK. |
+| `run-informe-p17-p22.mjs` | 0 | **#17/#18** multi-guia 2 ids + cantidad en copy (harness warm-up). **#22** precio 0 paso 1 (parcial). |
+| `run-informe-p10-p24.mjs` | 1 | **#10** `P10_PASS: true` (harness `dismissShared`). P-24 exploratorio sin usuario (401). |
+| `run-informe-p01-traspaso.mjs` | 0 | **#1** wizard traspaso UI OK. |
+
+Harness QA tocado: `run-informe-p10-p24.mjs` (`dismissModals`), `run-informe-p17-p22.mjs` (navegacion previa multi-guia).
+
+Docs: `matriz-cumplimiento-local.md`, `resultados-pruebas.md` actualizados 28/11.
 
 ## Comandos de retest
 

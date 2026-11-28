@@ -76,7 +76,7 @@ async function pickSearchableLabel(page, labelText, filterText, optionRe) {
 async function runP10(page) {
   await login(page, SEED_META.p10User);
   await page.goto(`${BASE}/insumos/movimientos`, { waitUntil: 'domcontentloaded' });
-  await dismissModals(page);
+  await dismissShared(page, PERIODO);
   await page.waitForTimeout(800);
   await page.getByRole('button', { name: /Nuevo movimiento/i }).click();
   await page.getByText('Artículo y montos').waitFor({ timeout: 12_000 });
@@ -109,7 +109,7 @@ async function runP10(page) {
 async function runP24(page) {
   await login(page, SEED_META.p24User);
   await page.goto(`${BASE}/compras/ordenes/nueva`, { waitUntil: 'domcontentloaded' });
-  await dismissModals(page);
+  await dismissShared(page, PERIODO);
   await page.waitForTimeout(1500);
   await page.getByRole('heading', { name: /Nueva orden de compra/i }).waitFor({ timeout: 20_000 });
   await pickCombo(page, /proveedor|Buscar proveedor/i, 'Naranjos');

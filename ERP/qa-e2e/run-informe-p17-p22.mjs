@@ -43,11 +43,20 @@ try {
   ]);
   results.P18_dos_guias_seleccionables = guiaIds.length >= 2;
   if (guiaIds.length >= 2) {
-    const qs = encodeURIComponent(guiaIds.join(','));
+    const qs = guiaIds.join(',');
+    await page.goto(`${BASE}/comercial/guias-despacho`, { waitUntil: 'domcontentloaded' });
+    await dismissModals(page, PERIODO);
+    await page.waitForTimeout(600);
     await page.goto(`${BASE}/comercial/emitir?tipo=FACTURA&origen=guia&guiaIds=${qs}`, {
       waitUntil: 'domcontentloaded',
     });
     await dismissModals(page, PERIODO);
+    await page
+      .getByText(/Factura desde|GD-INFORME-V/i)
+      .first()
+      .waitFor({ state: 'visible', timeout: 20_000 })
+      .catch(() => {});
+    await page.waitForTimeout(800);
     results.P02_multi_url = page.url();
     const body = await page.locator('main').innerText();
     results.P17_cantidad_bloqueada = /cantidad|50|30|80/i.test(body);

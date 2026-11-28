@@ -10,12 +10,7 @@
   },
   "periodo": "2026-10",
   "P10_movimiento_guardado": true,
-  "P10_saldo_negativo_ui": false,
-  "P10_PASS": false,
-  "P24_aviso_sin_grupo_ui": true,
-  "P24_borrador_habilitado": false,
-  "P24_enviar_deshabilitado": true,
-  "P24_enviar_sin_grupo": true,
-  "P24_PASS": true,
-  "P24_borrador_parcial": false
+  "P10_saldo_negativo_ui": true,
+  "P10_PASS": true,
+  "P24_error": "login API 401"
 }

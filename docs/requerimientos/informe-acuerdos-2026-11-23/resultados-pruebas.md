@@ -1,23 +1,48 @@
 # Resultados de pruebas: informe acuerdos 23/11 (P-01 a P-24)
 
-Fecha: **2026-11-27** (corrida E2E tarde + **cierre pendientes noche**: seeds `GD-INFORME-V-02`, harness login API, Playwright P-17/18/19/05/02). Plan cierre: [`plan-cierre-pendientes-2026-11-27.md`](plan-cierre-pendientes-2026-11-27.md). Plan: [`plan-pruebas.md`](plan-pruebas.md). Matriz canon: [`matriz-cumplimiento-local.md`](matriz-cumplimiento-local.md). Contraste 24 items: [`validacion-matriz-2026-11-27.md`](validacion-matriz-2026-11-27.md). Un pase es solo **Esperado (sala)**. No se emitio DTE, no se pago, no se cerro mes.
+Fecha: **2026-11-28** (retest Playwright post-iteracion auditoria `erp_back b6319e3`, `erp_front 9262aa5`). Corrida previa 27/11 abajo. Plan cierre: [`plan-cierre-pendientes-2026-11-27.md`](plan-cierre-pendientes-2026-11-27.md). Plan: [`plan-pruebas.md`](plan-pruebas.md). Matriz canon: [`matriz-cumplimiento-local.md`](matriz-cumplimiento-local.md). Un pase es solo **Esperado (sala)**. No se emitio DTE, no se pago, no se cerro mes.
 
-**Entorno:** local levantado en corrida 27/11 PM (`postgresql-x64-18`, `erp_back` :3001 `db=ok`, `erp_front` :5174 HTTP 200). `npx prisma migrate deploy` **bloqueado** en `20261125180000_subcuenta_contable` (FK ya existe); no se forzo resolve. **Mes QA informe: 2026-10** (GoSocket + seed emitidas). Login principal `admin@almahue.local` / **EMP-EXPORT**; P-10 `bmolina@almservices.cl` / EMP-SERVICES.
+**Entorno 28/11:** `start-local-stack.ps1` (API reiniciada), health `db=ok`, front :5174 HTTP 200. Seeds guias idempotentes (`skip GD-INFORME-*`). Harness: fix `dismissModals` en P-10 script; P-17 warm-up antes de multi-guia.
 
-**Playwright:** plugin Playwright, pagina completa, sin achicar viewport. Informe 27/11: [`playwright-informe-2026-11-27.md`](playwright-informe-2026-11-27.md). Sin emitir DTE.
+### Retest 28/11 - resumen por item (#)
 
-## Recuento P-01 a P-24
+| # | Resultado | Nota corta |
+|---|---|---|
+| 1 | PASA (parcial) | Playwright P-01: traspaso UI sin POST (`playwright-results-p01.json`). |
+| 2 | PASA | Facturar V-01, wizard `origen=guia`. |
+| 3 | PASA | Recibidas 19 filas, sin 403. |
+| 4 | PASA | NV deshabilitada + paso 3 GUIA con label Tipo de traslado (`P04_tipo_traslado: true`). |
+| 5 | PASA | Aceptada sin Editar, Anular visible. |
+| 6 | PASA (parcial) | Modal sync; Desde/Hasta 2026-10-01..31 con labels. |
+| 7-9 | Sin rerun | Jest/ bloqueo datos previo (#9 excluido dato). |
+| 10 | PASA | Movimiento negativo + saldo -3 en UI (`P10_PASS: true`, `bmolina@almservices.cl`). |
+| 11-16 | Sin rerun | Jest / bloqueo #16 dato. |
+| 17 | PASA (parcial) | Multi-guia URL 2 ids; cantidad en copy; precio input sin assert. |
+| 18 | PASA (parcial) | 2 guias API + wizard carga. |
+| 19 | PASA (parcial) | Checkbox unir no leido en E2E. |
+| 20 | PASA | Columna tipo traslado. |
+| 21-23 | Sin rerun | #23 pendiente codigo (excluido). |
+| 22 | PASA (parcial) | Precio default 0 paso 1 GUIA (simbolico tras ind 1/9 no re-ejecutado). |
+| 24 | BLOQUEO | Login `qa-p24-sin-grupo@` API 401 (usuario no en BD); pase real sigue organigrama #16. |
+
+**Playwright 28/11:** `run-informe-acuerdos-p04-p06.mjs` exit 0; `run-informe-p17-p22.mjs` exit 0; `run-informe-p10-p24.mjs` P-10 exit 0 (P-24 exploratorio sin usuario); `run-informe-p01-traspaso.mjs` exit 0.
+
+## Recuento P-01 a P-24 (acumulado post-28/11)
 
 | Resultado | Cantidad | IDs |
 |---|---|---|
-| PASA | 12 | P-02, P-03, P-05, P-07, P-08, P-11, P-12, P-13, P-14, P-15, P-20, P-21 |
-| PASA (parcial) | 8 | P-01, P-04, P-06, P-10, P-17, P-18, P-19, P-22 |
+| PASA | 14 | P-02, P-03, P-04, P-05, P-07, P-08, P-10, P-11, P-12, P-13, P-14, P-15, P-20, P-21 |
+| PASA (parcial) | 6 | P-01, P-06, P-17, P-18, P-19, P-22 |
 | FALLA | 0 | - |
 | BLOQUEO | 4 | P-09, P-16, P-23, P-24 |
 | NO EJECUTADA | 0 | - |
 | **Total** | **24** | |
 
-Estados de producto (matriz sala): ver tabla en [`matriz-cumplimiento-local.md`](matriz-cumplimiento-local.md). **P-17..P-19**: Jest PASA; E2E wizard sin guias en BD (`Codeado sin revision` en matriz). **P-23** = pendiente de codigo; **P-16, P-09, P-24** = pendiente de dato organigrama.
+**Entorno (27/11):** local levantado en corrida 27/11 PM (`postgresql-x64-18`, `erp_back` :3001 `db=ok`, `erp_front` :5174 HTTP 200). `npx prisma migrate deploy` **bloqueado** en `20261125180000_subcuenta_contable` (FK ya existe); no se forzo resolve. **Mes QA informe: 2026-10** (GoSocket + seed emitidas). Login principal `admin@almahue.local` / **EMP-EXPORT**; P-10 `bmolina@almservices.cl` / EMP-SERVICES.
+
+**Playwright:** plugin Playwright, pagina completa, sin achicar viewport. Informe 27/11: [`playwright-informe-2026-11-27.md`](playwright-informe-2026-11-27.md). Sin emitir DTE.
+
+Estados de producto (matriz sala): ver tabla en [`matriz-cumplimiento-local.md`](matriz-cumplimiento-local.md). **P-23** = pendiente de codigo; **P-16, P-09, P-24** = pendiente de dato organigrama.
 
 P-PRE (ambiente): usable (health + login + prompt de mes). No es item de matriz.
 

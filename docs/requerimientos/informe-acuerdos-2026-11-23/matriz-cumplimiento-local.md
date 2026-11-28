@@ -1,6 +1,6 @@
 # Matriz de cumplimiento local (informe 23/11)
 
-Fecha actualizacion: 2026-11-27 (noche, iteracion cierre auditoria). Fuente codigo: rama local WIP. Canon local para Google Doc CONTROL EJECUTIVO (resumen y celdas Estado): https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic
+Fecha actualizacion: 2026-11-28 (retest Playwright post-iteracion b6319e3/9262aa5). Fuente codigo: rama local WIP. Canon local para Google Doc CONTROL EJECUTIVO (resumen y celdas Estado): https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic
 
 Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-2026-11-27.md). Pruebas: [`resultados-pruebas.md`](resultados-pruebas.md).
 
@@ -22,8 +22,8 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 
 | Estado | Cantidad | % |
 |---|---|---|
-| En QA | 6 | 25% |
-| testeado y listo | 12 | 50% |
+| En QA | 4 | 17% |
+| testeado y listo | 14 | 58% |
 | Codeado sin revision | 0 | 0% |
 | Pendiente de codigo | 1 | 4% |
 | Pendiente de dato | 3 | 13% |
@@ -66,10 +66,10 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">4</td>
 <td align="center">23/11</td>
-<td>Tipo traslado: solo constituye venta habilita Facturar. Evidencia: `guia-constituye-venta`, gate libro.</td>
+<td>Tipo traslado: solo constituye venta habilita Facturar. Evidencia: `guia-constituye-venta`, gate libro, Playwright paso 3 label `Tipo de traslado` (`P04_tipo_traslado: true`, 28/11).</td>
 <td>MJ</td>
 <td>Guias</td>
-<td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
+<td bgcolor="#D5F5E3" align="center"><b>testeado y listo</b></td>
 </tr>
 <tr>
 <td align="center" bgcolor="#F4F6F7">5</td>
@@ -82,7 +82,7 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">6</td>
 <td align="center">23/11</td>
-<td>Sync GoSocket acotado al mes de sesion. Evidencia: modal readonly operador, API `gosocket-sync-period` + `periodoYm` (compras y guias).</td>
+<td>Sync GoSocket acotado al mes de sesion. Evidencia: modal readonly operador, API `gosocket-sync-period` + `periodoYm` (compras y guias); Playwright Desde/Hasta 2026-10-01..31 (28/11).</td>
 <td>Fran</td>
 <td>Compras / Ventas</td>
 <td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
@@ -114,10 +114,10 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">10</td>
 <td align="center">23/11</td>
-<td>Bodega AlmaWeb: stock negativo controlado; cierre a cero al calzar. Evidencia: `permiteStockNegativo`, Playwright -3; sin calce auto fin mes.</td>
+<td>Bodega AlmaWeb: stock negativo controlado; cierre a cero al calzar. Evidencia: `permiteStockNegativo`, Playwright movimiento + saldo -3 UI (`P10_PASS: true`, 28/11); sin calce auto fin mes.</td>
 <td>MJ</td>
 <td>Insumos</td>
-<td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
+<td bgcolor="#D5F5E3" align="center"><b>testeado y listo</b></td>
 </tr>
 <tr>
 <td align="center" bgcolor="#F4F6F7">11</td>
@@ -170,7 +170,7 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">17</td>
 <td align="center">23/11</td>
-<td>Facturar guia: cantidad fija; solo precio editable. Evidencia: Jest + wizard multi-guia carga (27/11 noche); precio editable en UI sin cerrar.</td>
+<td>Facturar guia: cantidad fija; solo precio editable. Evidencia: Jest + wizard multi-guia `origen=guia` 2 guias, copy cantidad (`P17_cantidad_bloqueada: true`, 28/11).</td>
 <td>Fran</td>
 <td>Ventas / Guias</td>
 <td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
@@ -178,7 +178,7 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">18</td>
 <td align="center">23/11</td>
-<td>Varias guias: referencias DTE en cabecera. Evidencia: Jest canonical; multi-guia `GD-INFORME-V-01/02` wizard URL (27/11 noche).</td>
+<td>Varias guias: referencias DTE en cabecera. Evidencia: Jest canonical; multi-guia `GD-INFORME-V-01/02` conserva URL con 2 ids (28/11).</td>
 <td>Fran</td>
 <td>DTE</td>
 <td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
