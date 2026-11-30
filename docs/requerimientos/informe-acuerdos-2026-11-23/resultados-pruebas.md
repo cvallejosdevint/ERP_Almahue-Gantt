@@ -10,7 +10,7 @@ Fecha: **2026-11-28** (retest Playwright post-iteracion auditoria `erp_back b631
 |---|---|---|
 | 1 | PASA | POST `traspasar` 201 (`P01_post_ok`); UI wizard; F0 `apply-migraciones`; Jest traspasar. Usuario: admin / EMP-EXPORT. |
 | 19 | PASA | E2E `P19_PASS`: conflicto nombres + checkbox **Unir por tipeo** (`playwright-results-p19-p22-only.json`, `pw-p19-unir-tipeo.png`). Fix API `codigoProducto` en lineas. |
-| 22 | PASA (parcial) | Node spec 1 CLP; E2E no llega a paso 3 ind 1/9 (validacion paso 2). Harness `run-informe-p19-p22-only.mjs`. |
+| 22 | PASA | `P22_PASS`: ind `1 Operación constituye venta`, aviso precio 1 CLP, precio unitario `1` paso 2 (30/11, `playwright-results-p19-p22-only.json`). Harness fix precio paso 2 + SearchableSelect tipo traslado. |
 | 24 | PASA | `fca.vasquez@almahuexport.cl`: sin menu Aprobaciones, enviar OC OK (`P24_PASS`, `pw-p24-fran-emisor.png`). |
 
 ### Retest 28/11 - resumen por item (#)
@@ -31,7 +31,7 @@ Fecha: **2026-11-28** (retest Playwright post-iteracion auditoria `erp_back b631
 | 19 | PASA | Checkbox **Unir por tipeo** E2E (2a pasada). |
 | 20 | PASA | Columna tipo traslado. |
 | 21-23 | Sin rerun | #23 pendiente codigo (excluido). |
-| 22 | PASA (parcial) | Precio default 0 paso 1 GUIA (simbolico tras ind 1/9 no re-ejecutado). |
+| 22 | PASA | Cerrado 30/11 en 2a pasada (#22). |
 | 24 | PASA | Fran `fca.vasquez@almahuexport.cl` pase sala (2a pasada). Exploratorio `qa-p24-sin-grupo@` no cuenta. |
 
 **Playwright 28/11:** `run-informe-acuerdos-p04-p06.mjs` exit 0; `run-informe-p17-p22.mjs` exit 0; `run-informe-p10-p24.mjs` P-10 exit 0 (P-24 exploratorio sin usuario); `run-informe-p01-traspaso.mjs` exit 0.
@@ -40,8 +40,8 @@ Fecha: **2026-11-28** (retest Playwright post-iteracion auditoria `erp_back b631
 
 | Resultado | Cantidad | IDs |
 |---|---|---|
-| PASA | 14 | P-02, P-03, P-04, P-05, P-07, P-08, P-10, P-11, P-12, P-13, P-14, P-15, P-20, P-21 |
-| PASA (parcial) | 3 | P-06, P-17, P-22 |
+| PASA | 15 | P-02, P-03, P-04, P-05, P-07, P-08, P-10, P-11, P-12, P-13, P-14, P-15, P-20, P-21, P-22 |
+| PASA (parcial) | 2 | P-06, P-17 |
 | FALLA | 0 | - |
 | BLOQUEO | 3 | P-09, P-16, P-23 |
 | NO EJECUTADA | 0 | - |
@@ -109,7 +109,7 @@ Front 27/11: `guias-factura`, `guia-constituye-venta`, `useBackdropDismiss`, `em
 | P-19 | PASA (parcial) | Jest consolidacion PASA. Checkbox **unir por tipeo** no detectado en paso 1 (revisar UX / paso wizard). |
 | P-20 | PASA | Playwright 27/11: columna **Tipo de traslado** en Emitidas; valor **Traslado no venta** en GD-2026-110; filtro en cabecera. Evidencia `pw-p20-p02-libro-guias.png`. Recibidas: consola 403 (P-03). |
 | P-21 | PASA | Unitario correlativo `FAM-SUB-NNNN` y `updateInsumo` no cambia codigo. UI: codigo hidden al crear, disabled al editar. |
-| P-22 | PASA (parcial) | Unitario constante `1`. Playwright paso 1 GUIA: precio default `0` antes de tipo traslado venta (`pw-p22-guia-precio-simbolico.png`). Retest con ind traslado 1/9. |
+| P-22 | PASA | Unitario constante `1`. Playwright GUIA paso 3 ind 1: aviso simbolico + precio `1` al Anterior (`pw-p22-guia-precio-simbolico.png`, `playwright-results-p19-p22-only.json` 30/11). Usuario sesion: admin / EMP-EXPORT. |
 | P-23 | BLOQUEO | Sin pantalla / diseno MJ-Agustin. Insumos no tiene factura de venta. Un DTE 33 de Ventas no acredita. |
 | P-24 | BLOQUEO | **Pase sala (re-etiquetado 27/11):** emisor en organigrama del area (eslabon menor) puede **enviar OC a aprobacion**; **no** ve submenú Compras › **Aprobaciones**; **si** ve listado / **Estado de OC** para pendientes. No es OC sin cadena. Bloqueo: organigrama #16 (Fran). Corrida exploratoria `qa-p24-sin-grupo@` solo documenta bug actual (`sin_grupo`), **no** cuenta como pase: `pw-p24-oc-sin-grupo.png`. |
 

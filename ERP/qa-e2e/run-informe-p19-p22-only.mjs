@@ -76,10 +76,18 @@ try {
   await page.waitForTimeout(400);
   const cant = page.locator('[aria-label="Cantidad"]').first();
   if (await cant.isVisible().catch(() => false)) await cant.fill('10');
+  const bodegaSalida = page.getByLabel('Bodega de salida');
+  if (await bodegaSalida.isVisible().catch(() => false)) {
+    await bodegaSalida.selectOption({ index: 1 }).catch(() => {});
+  }
   const precioInp = page.locator('[aria-label="Precio unitario"]').first();
-  await page.getByRole('button', { name: /^Siguiente$/i }).click();
-  await page.locator('#guia-tipo-traslado').waitFor({ state: 'visible', timeout: 20_000 });
-  await page.locator('#guia-tipo-traslado').selectOption('1');
+  await precioInp.fill('1');
+  await page.getByRole('button', { name: /^siguiente$/i }).click();
+  const tipoTraslado = page.locator('#guia-tipo-traslado');
+  await tipoTraslado.waitFor({ state: 'visible', timeout: 25_000 });
+  await tipoTraslado.click();
+  await page.getByRole('option', { name: /1 Operación constituye venta/i }).click();
+  await page.waitForTimeout(400);
   results.P22_aviso_simbolico = await page.getByText(/precio por defecto es 1 CLP/i).isVisible().catch(() => false);
   await page.getByRole('button', { name: /^anterior$/i }).click();
   const val = await precioInp.inputValue();

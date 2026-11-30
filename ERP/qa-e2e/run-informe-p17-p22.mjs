@@ -101,16 +101,24 @@ try {
     await page.waitForTimeout(400);
     await page.getByRole('option').first().click();
     await page.waitForTimeout(400);
+    const cantP22 = page.locator('[aria-label="Cantidad"]').first();
+    if (await cantP22.isVisible().catch(() => false)) await cantP22.fill('10');
+    const bodegaP22 = page.getByLabel('Bodega de salida');
+    if (await bodegaP22.isVisible().catch(() => false)) {
+      await bodegaP22.selectOption({ index: 1 }).catch(() => {});
+    }
+    const precioP22 = page.locator('[aria-label="Precio unitario"]').first();
+    await precioP22.fill('1');
     await page.getByRole('button', { name: /^siguiente$/i }).click();
     await page.waitForTimeout(350);
-    await page.getByRole('button', { name: /^siguiente$/i }).click();
     await page.waitForTimeout(400);
     const indSel = page.locator('#guia-tipo-traslado');
     await indSel.waitFor({ state: 'visible', timeout: 12_000 }).catch(() => {});
     if (await indSel.isVisible().catch(() => false)) {
-      await indSel.selectOption('1');
+      await indSel.click();
+      await page.getByRole('option', { name: /1 Operación constituye venta/i }).click();
       await page.waitForTimeout(400);
-      results.P22_ind_traslado = await indSel.inputValue().catch(() => '');
+      results.P22_ind_traslado = (await indSel.innerText().catch(() => '')).slice(0, 80);
     }
     await page.getByRole('button', { name: /^anterior$/i }).click().catch(() => {});
     await page.waitForTimeout(300);

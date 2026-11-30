@@ -1,6 +1,6 @@
 # Matriz de cumplimiento local (informe 23/11)
 
-Fecha actualizacion: 2026-11-28 (2a pasada parciales #1 #19 #24; #22 En QA). Fuente codigo: rama local WIP. Canon local para Google Doc CONTROL EJECUTIVO (resumen y celdas Estado): https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic
+Fecha actualizacion: 2026-11-30 (2a pasada #22 cerrado; #1 #19 #24 ya listos). Fuente codigo: rama local WIP. Canon local para Google Doc CONTROL EJECUTIVO (resumen y celdas Estado): https://docs.google.com/document/d/1sxuFUMKhksyvdE6wHgWlbWOI6_wRAs6IFbzBEcbV7ic
 
 Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-2026-11-27.md). Pruebas: [`resultados-pruebas.md`](resultados-pruebas.md).
 
@@ -22,8 +22,8 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 
 | Estado | Cantidad | % |
 |---|---|---|
-| En QA | 2 | 8% |
-| testeado y listo | 18 | 75% |
+| En QA | 1 | 4% |
+| testeado y listo | 19 | 79% |
 | Codeado sin revision | 0 | 0% |
 | Pendiente de codigo | 1 | 4% |
 | Pendiente de dato | 3 | 13% |
@@ -210,10 +210,10 @@ Validacion item a item: [`validacion-matriz-2026-11-27.md`](validacion-matriz-20
 <tr>
 <td align="center" bgcolor="#F4F6F7">22</td>
 <td align="center">23/11</td>
-<td>Monto simbolico guia constituye venta. Evidencia: node spec 1 CLP; E2E paso 3 ind 1/9 bloqueado por validacion paso 2 (harness). Pendiente cerrar GUIA sin emitir.</td>
+<td>Monto simbolico guia constituye venta. Evidencia: `P22_PASS` ind 1, aviso 1 CLP, precio `1` al volver paso 2 (`playwright-results-p19-p22-only.json`, `pw-p22-guia-precio-simbolico.png`). Sin emitir DTE.</td>
 <td>MJ / Fran</td>
 <td>Guias</td>
-<td bgcolor="#D4E6F1" align="center"><b>En QA</b></td>
+<td bgcolor="#D5F5E3" align="center"><b>testeado y listo</b></td>
 </tr>
 <tr>
 <td align="center" bgcolor="#F4F6F7">23</td>
