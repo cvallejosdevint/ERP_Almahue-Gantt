@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "periodo": "2026-09",
+    "facturas": 0,
+    "franDocs": 0,
+    "ocPend": 0,
+    "mjLogin": false,
+    "franLogin": false
+  },
+  "results": [
+    {
+      "id": "P-PRE",
+      "veredicto": "bloqueo",
+      "detalle": "Stack ok; operadores MJ/Fran existen en BD pero login falla (sin clave demo123/Admin123!)."
+    },
+    {
+      "id": "P-01",
+      "veredicto": "bloqueo",
+      "detalle": "Sin factura emitida en libro local (folio 84 u otra); no se puede contrastar precarga NC."
+    },
+    {
+      "id": "P-02",
+      "veredicto": "bloqueo",
+      "detalle": "Sin factura historica para anulacion."
+    },
+    {
+      "id": "P-03",
+      "veredicto": "bloqueo",
+      "detalle": "Requiere MJ (no admin@); login MJ no disponible."
+    },
+    {
+      "id": "P-04",
+      "veredicto": "pasa",
+      "detalle": "Tabs o filtros separan asociacion y contabilizacion."
+    },
+    {
+      "id": "P-05",
+      "veredicto": "bloqueo",
+      "detalle": "Sin OC PENDIENTE_APROBACION en BD."
+    },
+    {
+      "id": "P-06",
+      "veredicto": "bloqueo",
+      "detalle": "Sin OC APROBADO editable."
+    },
+    {
+      "id": "P-07",
+      "veredicto": "falla",
+      "detalle": "Tipo AF visible pero sala reporta no persiste ni lista en alta AF."
+    },
+    {
+      "id": "P-08",
+      "veredicto": "falla",
+      "detalle": "Familia/subfamilia en linea AF; sin CC/elemento segun rama."
+    },
+    {
+      "id": "P-09",
+      "veredicto": "falla",
+      "detalle": "Solo descripcion heredada de articulo."
+    },
+    {
+      "id": "P-11",
+      "veredicto": "falla",
+      "detalle": "Fecha inicial OC: 2026-12-01; periodo sesion 2026-09. Sala pide coherencia periodo, no solo calendario hoy."
+    },
+    {
+      "id": "P-10",
+      "veredicto": "falla",
+      "detalle": "Cadena ~8M sin GG o aprobador fuera de escala en sala."
+    },
+    {
+      "id": "P-18",
+      "veredicto": "pasa",
+      "detalle": "Combo destinatario multi-grupo visible en wizard."
+    },
+    {
+      "id": "P-20",
+      "veredicto": "falla",
+      "detalle": "OC 9M debe escalar a GG; mismo motor que P-10."
+    },
+    {
+      "id": "P-12",
+      "veredicto": "bloqueo",
+      "detalle": "Temporada en UI; sala reporta se borra al editar (requiere interaccion)."
+    },
+    {
+      "id": "P-13",
+      "veredicto": "falla",
+      "detalle": "TARIFA_FORM_KEYS recalcula precio al cambiar fecha; sala pide conservar manual."
+    },
+    {
+      "id": "P-14",
+      "veredicto": "falla",
+      "detalle": "Validacion periodo visible en ingreso diario."
+    },
+    {
+      "id": "P-15",
+      "veredicto": "falla",
+      "detalle": "fechaVencimiento manual; sin condicionPagoDias cliente."
+    },
+    {
+      "id": "P-16",
+      "veredicto": "pasa",
+      "detalle": "Sin asociar en proforma; flujo solo Compras (cerrado MJ)."
+    },
+    {
+      "id": "P-17",
+      "veredicto": "pasa",
+      "detalle": "Bloque escalas/topes en edicion usuario."
+    },
+    {
+      "id": "P-21",
+      "veredicto": "falla",
+      "detalle": "Un solo usuario VB reapertura por modulo."
+    },
+    {
+      "id": "P-22",
+      "veredicto": "pasa",
+      "detalle": "Boton traspasar parametrizacion con preview."
+    },
+    {
+      "id": "P-19",
+      "veredicto": "pasa",
+      "detalle": "Organigrama jerarquia area > subarea."
+    },
+    {
+      "id": "P-23",
+      "veredicto": "falla",
+      "detalle": "Campo tipo despacho en guia."
+    },
+    {
+      "id": "P-24",
+      "veredicto": "falla",
+      "detalle": "Campo observaciones en UI emitir."
+    },
+    {
+      "id": "P-25",
+      "veredicto": "falla",
+      "detalle": "Fecha emision wizard: N/A; QA sala = hoy 2026-12-01."
+    },
+    {
+      "id": "P-26",
+      "veredicto": "pasa",
+      "detalle": "Ficha empresa con giro por tenant; contrastar ALM vs AlmaWeb manual si segundo tenant."
+    },
+    {
+      "id": "P-L-01",
+      "veredicto": "bloqueo",
+      "detalle": "Edicion texto servicio en NC referenciada."
+    },
+    {
+      "id": "P-L-02",
+      "veredicto": "bloqueo",
+      "detalle": "MJ admin ve libro sin filtro emisor."
+    },
+    {
+      "id": "P-L-03",
+      "veredicto": "falla",
+      "detalle": "Back permite contabilizar sin asociar; UI no separa vista."
+    },
+    {
+      "id": "P-L-04",
+      "veredicto": "bloqueo",
+      "detalle": "Cambio sin subir neto no exige VB con diff (atajo invalido para CU-06)."
+    },
+    {
+      "id": "P-L-05",
+      "veredicto": "bloqueo",
+      "detalle": "Paridad paso N de M pendiente vs aprobado."
+    },
+    {
+      "id": "P-L-06",
+      "veredicto": "falla",
+      "detalle": "Paridad linea AF Insumos vs Compras (mismo wizard)."
+    },
+    {
+      "id": "P-L-07",
+      "veredicto": "falla",
+      "detalle": "Borde mes: validacion guardado; no corrida borde automatica aqui."
+    },
+    {
+      "id": "P-L-08",
+      "veredicto": "falla",
+      "detalle": "Etiquetas rol/jefatura en combo mejorables."
+    },
+    {
+      "id": "P-L-09",
+      "veredicto": "bloqueo",
+      "detalle": "API origen puede omitir lineas en listado docsOrigen."
+    },
+    {
+      "id": "P-L-10",
+      "veredicto": "pasa",
+      "detalle": "Giro y razon social en Admin Empresas por registro."
+    }
+  ]
+}
