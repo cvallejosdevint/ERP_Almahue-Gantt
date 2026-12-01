@@ -1,6 +1,13 @@
 # Referencia - normalizacion visual
 
-Matriz viva: [`docs/requerimientos/matriz-ui-normalizacion-2026-11-04.md`](../../../docs/requerimientos/matriz-ui-normalizacion-2026-11-04.md).
+Plan 2026-12-01 (usar este, no solo la matriz 04/11):
+
+- [`docs/requerimientos/normalizacion-ui-2026-12-01-estilo-actual.md`](../../../docs/requerimientos/normalizacion-ui-2026-12-01-estilo-actual.md)
+- [`docs/requerimientos/normalizacion-ui-2026-12-01-inventario.md`](../../../docs/requerimientos/normalizacion-ui-2026-12-01-inventario.md)
+- [`docs/requerimientos/normalizacion-ui-2026-12-01-objetos.md`](../../../docs/requerimientos/normalizacion-ui-2026-12-01-objetos.md)
+- [`docs/requerimientos/normalizacion-ui-2026-12-01-plan.md`](../../../docs/requerimientos/normalizacion-ui-2026-12-01-plan.md)
+
+Matriz historica: [`docs/requerimientos/matriz-ui-normalizacion-2026-11-04.md`](../../../docs/requerimientos/matriz-ui-normalizacion-2026-11-04.md). Los conteos de banners/boton emerald de esa fecha **sobreestiman** el estado actual (hubo limpieza 04/11 noche).
 
 ## Referencias visuales
 
@@ -28,6 +35,10 @@ Matriz viva: [`docs/requerimientos/matriz-ui-normalizacion-2026-11-04.md`](../..
 9. Ordenes de compra (listado, detalle, wizard, desglose C-4) entran en el mismo checklist; no las saltees.
 10. Historial / trazabilidad en modal o tab propio - nunca embebido en sidebar de la ficha (`formExtra` sidebar vacia = deuda).
 11. `MockListPage.formExtraPlacement`: default `below`; `sidebar` solo con panel denso util.
-12. Actualizar deuda en la matriz / `auditoria-ui-front-*.md` si el archivo cambio de categoria.
+12. Actualizar deuda en el inventario 2026-12-01 (no solo la matriz 04/11).
 
-Detalle: [`auditoria-click-detalle-vs-edicion-2026-11-04.md`](../../../docs/requerimientos/auditoria-click-detalle-vs-edicion-2026-11-04.md).
+Detalle click: [`auditoria-click-detalle-vs-edicion-2026-11-04.md`](../../../docs/requerimientos/auditoria-click-detalle-vs-edicion-2026-11-04.md).
+
+## Composer 2.5
+
+Codigo UI: una fase del plan a la vez. F0 primitives, luego **F1 Parametrizacion**. No masivo. Commits de app en `ERP/erp_front`. Pruebas: Playwright pagina completa, sin Guardar/Pagar/Contabilizar/Emitir solo para fotos.

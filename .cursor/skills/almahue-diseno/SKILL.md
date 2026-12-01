@@ -11,7 +11,16 @@ description: >-
 
 Una sola forma por tipo de control. Incluye listado, detalle y wizard de Ordenes de compra.
 
-Matriz de pantallas y deudas: [`reference-normalizacion.md`](reference-normalizacion.md) y `docs/requerimientos/matriz-ui-normalizacion-2026-11-04.md`.
+Plan vivo 2026-12-01 (estilo derivado de lo actual, inventario, objetos, fases Composer):
+
+- `docs/requerimientos/normalizacion-ui-2026-12-01-estilo-actual.md`
+- `docs/requerimientos/normalizacion-ui-2026-12-01-inventario.md`
+- `docs/requerimientos/normalizacion-ui-2026-12-01-objetos.md`
+- `docs/requerimientos/normalizacion-ui-2026-12-01-plan.md`
+
+Matriz historica 04/11: [`reference-normalizacion.md`](reference-normalizacion.md) y `docs/requerimientos/matriz-ui-normalizacion-2026-11-04.md` (conteos Ban/Btn alli estan desactualizados).
+
+Tokens y componentes: no inventar paleta. Copiar `index.css` + `Button` / `Badge` / `Field` / `Modal`.
 
 ## Objetos reutilizables (minimo)
 
@@ -25,10 +34,14 @@ Matriz de pantallas y deudas: [`reference-normalizacion.md`](reference-normaliza
 | C6 | Seccion formulario | `FormSection` |
 | C7 | Estado | `Badge` |
 | C8 | Acciones fila | `RowActions` |
-| C9 | Aviso | fila mensaje + boton |
-| C10 | Origen | columna Origen / `RelacionadosVer` |
+| C9 | Aviso | fila mensaje + boton (`PageAviso`) |
+| C10 | Origen | columna Origen / `DocumentoRefLink` / `HistorialDocumentoModal` |
 
 No inventes una undécima variante (banner de color, pastilla emerald custom, segunda barra Buscar).
+
+Extensiones (siguen siendo C1-C10): `PageTabs` dentro de C4; wizard = C1+C4; `MockListPage` compositor; `CollapsibleRightPanel` para totales **editables**; historial = C10 modal, no sidebar. Detalle en `objetos.md`.
+
+Orden de implementacion de pantallas: F0 primitives > **F1 Parametrizacion** > Contratistas > Compras > Ventas > Insumos > Tesoreria > Contabilidad > Admin/AF. No reestilar el ERP entero en un solo diff.
 
 ## Orden de la pantalla
 
@@ -174,3 +187,8 @@ Recorrela en este orden y anota lo que no coincida. No des por bueno un bloque s
 7. Modales: densidad C4/C5; sin tercera columna vacia.
 8. Export PDF/Excel presente en listas (salvo excepcion documentada).
 9. Historial fuera de la ficha (modal/tab propio). Sin `formExtra` sidebar vacio.
+10. Tras el cambio, actualizar `normalizacion-ui-2026-12-01-inventario.md` (codigos D-*).
+
+Pruebas: Playwright (`almahue-playwright`), ventana completa, sin viewport chico. No Guardar / Pagar / Contabilizar / Emitir solo para la foto.
+
+Caracteres en textos de pantalla y docs de esta skill: usar `-` y `>`, no raya larga ni flechas unicode.
