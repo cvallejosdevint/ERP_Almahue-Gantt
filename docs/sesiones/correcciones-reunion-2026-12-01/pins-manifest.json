@@ -1,0 +1,76 @@
+{
+  "pins": {
+    "oc-detalle": [
+      {
+        "x": 23.7,
+        "y": 15.7,
+        "t": "Tipo Servicio",
+        "d": "Badge en cabecera OC-2026-MJ-010. Lineas y adjuntos visibles."
+      },
+      {
+        "x": 50,
+        "y": 25.3,
+        "t": "Tipo de orden",
+        "d": "Grilla RICA con proveedor, moneda y origen."
+      },
+      {
+        "x": 81.5,
+        "y": 25.3,
+        "t": "Origen",
+        "d": "Origen en cabecera. Sin Editar datos."
+      }
+    ],
+    "ov-preview": [
+      {
+        "x": 40,
+        "y": 35.4,
+        "t": "Vencimiento",
+        "d": "Fecha en cabecera del preview OV-2026-446. No Emitir."
+      },
+      {
+        "x": 51.2,
+        "y": 56.1,
+        "t": "Bodega",
+        "d": "Columna Bodega en grilla de lineas."
+      },
+      {
+        "x": 32.2,
+        "y": 65.6,
+        "t": "Flete",
+        "d": "Linea tipo FLETE en la misma grilla."
+      }
+    ],
+    "libro-diario": [
+      {
+        "x": 58.3,
+        "y": 47.4,
+        "t": "Columna Origen",
+        "d": "C10 con enlaces a OC y documento fuente. Sin contabilizar."
+      }
+    ],
+    "cartola": [
+      {
+        "x": 62.3,
+        "y": 75.5,
+        "t": "DataTable cartolas",
+        "d": "Listado C3 tesoreria. Sin importar ni conciliar."
+      }
+    ],
+    "af-ficha": [
+      {
+        "x": 17.4,
+        "y": 15.2,
+        "t": "Enlace OC",
+        "d": "DocumentoRefLink en ficha AF-0001. Sin Guardar."
+      }
+    ]
+  },
+  "boxes": {
+    "oc-detalle": "336,141,57,20;538,223,460,40;1022,223,460,40",
+    "ov-preview": "466,330,298,20;718,513,137,52;454,604,81,52",
+    "af-ficha": "213,137,108,17",
+    "libro-diario": "772,439,247,32",
+    "cartola": "281,509,1351,432"
+  },
+  "soloDespues": []
+}

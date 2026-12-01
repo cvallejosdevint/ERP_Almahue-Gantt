@@ -1,0 +1,162 @@
+# Reunion Almahue 2026-12-01 11:27 (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-12-01 112706.mp4 (inicio 11:27 Chile / 14:27 UTC)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:02] Pero que ahí aparezcan las opciones. Como que el usuario pueda poner jefatura, no sé yo, y personas que le puedan enviar ordenes de compra y todas las personas que le podrían aprobar.
+- [00:14] Mmm, tú dices como que salgas tú y los que están arriba también, como para seleccionar, ¿no?
+- [00:21] O sea, puede ser para arriba o para, claro, en su caso para arriba, pero también para el lado pensando en otras áreas.
+- [00:30] Ya, por ejemplo, está actualmente así, por ejemplo, en el caso de que, y ahí, por ejemplo, hay que tener, porque si lo parametrizamos dentro del usuario, cuando necesitas hacer una modificación grande, la vas a tener que hacer usuario por usuario.
+- [00:44] Sí.
+- [00:45] Entonces, actualmente está pensado para que esas modificaciones se hagan acá para que se escalen a los usuarios que están dentro del organigrama.
+- [00:53] Claro, pero por ejemplo, pensando en nuestra realidad, que esa es la forma de tener que hacer la orden de compra de cómics, y ni siquiera tiene que ver con nuestro gerencio.
+- [01:00] En ese caso, la Fran tendrías que agregarla aquí a la escala. La Fran puede existir acá y también puede existir acá, y si ella existe en las dos, ella va a poder seleccionar, si quiere, por ejemplo, en este caso que sea enviado a José Tomás o a María Jesús.
+- [01:15] Ah, perfecto.
+- [01:16] Y ahí sería como lo único de que acá pareciera como que no, pero uno puede pertenecer a más de un grupo y ahí te va a salir como ese... ves que actualmente ya aparece el seleccionable, pero como la Fran solamente está acá, apareces tú nomás.
+- [01:28] Y ahí va a aparecer, si es que está disponible en otras ramas, le va a aparecer, por ejemplo, jefe de contabilidad, María Jesús.
+- [01:36] Y si, por ejemplo, la integramos acá junto con Sigrid, le va a aparecer jefe de gestión, Mario Ubillo.
+- [01:42] Y, por ejemplo, si a ti te dejamos un reemplazo, va a aparecer el reemplazo y va a aparecer entre paréntesis, reemplazo de María Jesús, mientras esté activo el periodo de tus vacaciones, por ejemplo.
+- [01:52] Y entonces le vamos a dar una vuelta de nuevo a ese organigrama.
+- [01:55] La idea igual es que hagamos la prueba, por ejemplo, ya para la próxima reunión, que encuentro que ahora estando los tres con diferentes perfiles lo hicimos súper rápido, lo que podríamos probar ya para la próxima reunión y tenerlo un poquitito más preparado saliendo de estos ajustes, es que, por ejemplo, efectivamente tengamos a la Fran en los dos y que yo me meta, por ejemplo, de aquí de José Tomás en el perfil y hagamos la prueba de que envíe una a ti y otra a José Tomás y yo la pruebo.
+- [02:18] ¿Ya? Porque esa es la idea. Y de hecho también lo que dejamos, Mari, es de que acá, por ejemplo, ¿ves que los roles se asignaban por usuario?
+- [02:28] Sí.
+- [02:29] Dejamos la opción, que esto es netamente opcional, no es obligatorio, de que el rol también lo puedas asignar al área.
+- [02:40] Entonces, por ejemplo, en el caso de que, por ejemplo, la Fran esté acá como analista contable y también esté como analista de control y gestión,
+- [02:48] Y tiene el mismo, por ejemplo, accesos que Sigrid, pero acá en analista de contabilidad necesita un permiso más, en vez de generarle a la Fran ese rol especial, o editar el rol que tiene y que vaya a pegarle también a la Sigrid, se dio la alternativa de que se genere un rol que va a afectar a la gente cuando esté dentro de acá solamente.
+- [03:10] Ya.
+- [03:10] Y eso es más que nada, como te digo, ¿para qué? Por ejemplo, ya, solamente tenemos, por ejemplo, el rol de analista. Podríamos tenerlo bien generalizado y se podría aplicarse a analista de contabilidad y analista de control y gestión, pero en caso de que, no sé, el analista o, por ejemplo, no sé, aquí tenemos otro analista.
+- [03:29] Teniendo tres analistas, podríamos tener todo el mismo rol que se llame analista, y si por ejemplo la Fran, que es analista de contabilidad, tiene un cargo más importante, le generamos el rol y se lo asignamos directamente acá, y nos pegaría a Sigrid y a Roxana, que también tienen el rol de analista. Es como que un usuario puede tener dos roles, por así decirlo.
+- [03:49] Y ya.
+- [04:19] ¿Qué pasa si es que el día de mañana a la Fran la cambian netamente a una lista de control y gestión para no tener que editar el rol y generarlo?
+- [04:26] Ese rol va a quedar acá, entonces si la Fran sale de aquí no va a tener esos permisos.
+- [04:30] ¿Ya, pero por ejemplo ahí se iría conversando con el usuario?
+- [04:34] Sí.
+- [04:35] ¿Ya?
+- [04:36] Sí, sí. Porque ahí, por ejemplo, como te digo, la Fran tendría su rol asignado a su usuario y el rol que es como del área quedaría en el área.
+- [04:44] Y si es que la fran está integrada en el área de la lista de contabilidad, lo va a tener, y si es que se sale, no lo perdería, y quedaría con su rol asignado a su usuario.
+- [04:54] Y también, por ejemplo, dejamos en caso de que necesite más jefatura, futuro poder agregarla aquí arriba.
+- [05:01] Entonces, como que actualmente existe la opción, solamente hay que darle como un poquitito de pruebas, como te decía.
+- [05:06] Y también, lo que tú dijiste lo voy a hacer, es que acá en el usuario, al momento de asignar aquí en el organigrama, te muestre los topes.
+- [05:25] Por ejemplo, aquí a quien estoy editando, a la de mi alma, o este no sirve.
+- [05:31] Busquemos aquí a la Fran.
+- [05:37] Entonces acá la idea es que le muestre la escala que tiene, o las escalas que tiene disponible.
+- [05:42] De hecho acá, no está deshabilitado.
+- [05:52] Me imagino que es porque tiene solamente este de contabilidad y analista contable.
+- [05:58] Entonces la idea es que acá abajito le muestre la escala que va a tener y si por ejemplo existen dos, aquí seleccione una u otra y vea las dos escalas.
+- [06:06] Claro.
+- [06:10] De hecho acá debería mostrarse.
+- [06:11] Y ahí también le saldrían los, por ejemplo si es parte de una escala de aprobación, le saldría su tope y las personas que siguen a continuación.
+- [06:30] Bien.
+- [06:30] Y ahí ya quedaría como un poquitito más unificado.
+- [06:36] Y los roles todavía, como te dije, se manejan de forma acá independiente y se pueden asignar al usuario o al área, por así decirlo.
+- [06:46] Yo le voy a dar una vuelta, porque visualmente como que me marean.
+- [06:50] No, si de hecho intenté dejarlo de una forma más visual, o no sé, pues por ejemplo,
+- [06:56] ¿qué me había imaginado yo? Que esta sea como la vista predeterminada y cuando uno le dé clic te muestra el detalle.
+- [07:02] O seleccionar por departamento, por gerencia.
+- [07:07] Claro, por ejemplo, existe igual como esta selección.
+- [07:12] Si te das cuenta aquí están las áreas, aquí está la dirección general, las subáreas, pero no está ordenado porque las subáreas deberían estar a bajito del área que corresponde.
+- [07:20] Claro, o sea, la idea es que si yo busco administración y finanzas, aparezca la de administración y finanzas.
+- [07:25] Exacto. De hecho, así como te hace como ese filtro, lo hace mal.
+- [07:32] Borra todo el filtro, no sirve.
+- [07:34] Ahí le voy a dar una vuelta.
+- [07:36] Pero acá por ejemplo, te debería decir así como, no sé, si estás buscando quien tenga acceso a compras, estos filtros rápidos te muestran las áreas que tienen acceso a compras, por así decirlo.
+- [07:50] Pero este tengo que revisar los de la área subárea.
+- [07:52] Y también lo otro, de aquí en este menú de vistos buenos y reapertura, para lo que vendría a ser por ejemplo, proformas, tiene que pasar por dos vistos buenos.
+- [08:11] Y para las que son solamente como reapertura de concepto, lo dejé por ejemplo acá, vendría a ser la de insumos, que allí se deja a cargo quién es la persona que va a tener el botoncito para reabrir insumos.
+- [08:24] Y mi duda es, no sé si es que por ejemplo vaya a existir la posibilidad de que no solamente sea una persona, porque aquí lo tenemos limitado para una persona.
+- [08:37] Debiese ser el encargado del área y en su defecto el jefe de esa persona.
+- [08:41] Ah. Entonces sí podrían ser dos personas. Vamos a hacerlo de que sea una lista con la posibilidad de agregar y quitar.
+- [08:48] Ya. Y ahí esas personas van a tener la opción de cerrar y abrir el mes.
+- [08:53] Ya. ¿Qué más? Bueno, dentro de todo, acá también en la parametrización se dejó la opción que habíamos hablado de traspasar a la otra empresa las parametrizaciones.
+- [09:09] Actualmente las dos ya quedaron así sincronizadas, pero en caso de que algún día tengan que hacer una reforma, actualización, cambios de nombre, etc., se hace en una empresa y con este botón se puede traspasar la información a una o varias de las otras empresas.
+- [09:24] En el caso de que el día de mañana ya dejen de ser dos y sean tres, se puede pasar la información rápido.
+- [09:29] Y este sería como el ícono que te va a mostrar en qué empresa existe acá.
+- [09:34] De hecho, ahí hay un error visual, no sé por qué se abrió ese de ahí, pero ahí te va a mostrar la empresa en que existe ese dato.
+- [09:42] Entonces así también la parametrización no sería unificada, pero se puede compartir de una u otra y ahí ya se ahorra un paso de tener que hacer doble parametrización para cada una de las empresas.
+- [09:54] Junto también con la opción de importar y exportar en caso de que se necesite guardar la información como respaldo, etc.
+- [10:01] Bueno, no sé si es que habrá algún flujo aprovechando la instancia que quieran probar, no sé si es que vimos todos los topes de aprobación o nos quedó pendiente de revisar alguna aprobación con multiescala que no sea solo la Mari.
+- [10:23] ¿Cómo?
+- [10:24] Una aprobación que sea de doble escala, no sé si es que nos faltó, las probamos todas creo, ¿cierto?
+- [10:29] O sea, ¿las probamos con Agustín?
+- [10:30] Claro, faltaría probar con... Eso podríamos quizás probar una que tenga la escala mayor, que creo que era mayor de Agustín.
+- [10:43] Debe ser por un monto mayor a 8.000, 8.000 millones.
+- [10:48] Ahí sí, Fran, puedes compartir.
+- [10:58] Yo igual saliendo de la reunión voy a actualizar el documento, solo voy a compartir, y la idea es que, como les dije, cada vez que vayan realizando pruebas,
+- [11:21] Si por ejemplo hay algún error o algún flujo que no se pueda completar y que le impida continuar con las pruebas, la idea es que igual me avisen y así lo revisamos de inmediato para que puedan continuar con las pruebas.
+- [11:37] Pero si es por ejemplo algo que no les vaya a causar como impedimento de continuar, pueden anotarlo directamente en la planilla o como lo estábamos haciendo en un documento y ahí después se traslada directamente a la planilla como información.
+- [11:51] ¿La planilla la vas a encontrar ahí?
+- [11:53] Sí, de hecho se los voy a compartir de inmediato.
+- [11:56] Yo, por ejemplo, aquí le puse 9 millones y me sigue saliendo Agustín solamente.
+- [12:03] Hasta 8 millones. Ah, claro.
+- [12:06] Sí, nos está pasando a gerencia general.
+- [12:08] No podía ser tan perfecto.
+- [12:14] ¿Ahorita deja de hablar?
+- [12:26] Ya, espera.
+- [12:28] ¿Dónde se está? ¿Para los... los... los de urgencia?
+- [12:40] Ah, no.
+- [12:41] Aquí no puedo ver en qué... ¿quién falta? Ah, sí, uno de dos.
+- [13:13] Sí, uno de dos y me salen dos.
+- [13:20] ¿Eso fue una orden de compra?
+- [13:25] Sí.
+- [13:30] ¿En AlmaWeb o en ALM?
+- [13:32] En AlmaWeb.
+- [13:32] Alma, no se anotó.
+- [13:57] ¿Cuál era el pin?
+- [13:59] El 45.
+- [14:01] Estoy seguro de que lo tenía anotado, pero no lo encontré.
+- [14:05] Pensé que yo tenía mala retención.
+- [14:09] Lo anoté para que no se me olvidara y ahora me he olvidado de donde lo anoté.
+- [14:15] Esa es mi vida constantemente.
+- [14:20] Es de 9 millones, ¿cierto?
+- [14:22] Sí.
+- [14:24] Tiene un 6.
+- [14:51] Demoró, pero ahí lo aprobó.
+- [15:20] Me pareció extraño, sí.
+- [15:30] Y quedó como aprobado.
+- [15:31] Sí, hay que revisar la escala que no está pasando a gerencia.
+- [15:35] Y ahí me sale su nombre.
+- [15:37] Me sale María Jesús, sí.
+- [15:38] Es porque me la delvía a mí.
+- [15:41] Ay, a pesar de que es el último...
+- [15:44] Sí, porque tú no me la delvías a mí.
+- [15:49] En el suyo le salía a Agustín.
+- [15:53] O sea, antes de que quedara aprobada salía a Agustín.
+- [15:56] Sí, pero en el suyo le salía el 2 de 2 de Agustín, parece.
+- [16:00] Cuando usted lo enviaba, ¿no?
+- [16:49] Creo que mi internet está un poquito lenta porque recién me apareció de que le envié el documento como acceso en el drive.
+- [16:57] ¿Me podrían confirmar si les llegó la invitación?
+- [17:03] ¿Qué invitación?
+- [17:05] Al correito del acceso al drive.
+- [17:07] Ah, sí.
+- [17:09] Ya, genial.
+- [17:12] Ahora igual es la tardecita porque solamente puse el feedback.
+- [17:15] Voy a actualizar el estado de que estábamos realizando pruebas de dónde agregué los comentarios.
+- [17:20] Y ahí les mando por Whatsapp un mensajito cuando ya esté regularizado el documento para que igual lo puedan continuar fuera de su ítem.
+- [17:30] Y nosotros, por ejemplo, en observaciones del equipo que aparece en el documento, vamos a dejar el estado de cada una de las cosas que nos vayan anotando, si es que se revisó, si es que ya está listo.
+- [17:44] Ahí, que sería la columna ahí, sería como la que nosotros vamos rellenando.
+- [17:48] Tú es el que envía solicitud.
+- [17:49] Ah, ya, lo voy a probar de inmediato. Oh, sí, tengo la lentitud, porque está llegando todo lento.
+- [18:14] ¿Te vas a conectar a la reunión de la clase con Pablo?
+- [18:17] Sí, sí, más que nada para saber si es que por parte de la representación, por nuestra parte, tenemos que hacer algo.
+- [18:23] Ya.
+- [18:27] Ya. Bueno, creo que no nos queda como mucho que revisar, ya el otro vendría a hacer como las pruebas por su parte.
+- [18:33] Yo creo que, Mari, como dijo Sergio, no sé si es que los días martes dejamos fijo la reunión o lo vamos viendo durante esta semanita para ver qué día dejamos fijo.
+- [18:47] Vamos viendo durante esta semana porque estamos en cierre, así que lo más probable es que yo recién me pueda meter en el sistema el viernes.
+- [18:55] Ya, ya, porque la idea es que les dejemos como la semana libre y tengamos como esa reunión para ir revisando como los puntos más fuertes y en caso de que, como les decía, tengan algo que les impida avanzar, ahí como que hagamos como una revisión, pero eso lo podemos ir viendo durante el día.
+- [19:12] Ya, ahí no hay acceso a la planilla.
+- [19:15] Ya, perfecto. Ah, igual, Fran, no sé si es que pudiste acceder, si no, ahí dejamos listo el acceso.
+- [19:25] ¡Gracias por ver el video!
+- [20:27] Sí, sí, yo.
+- [20:28] ¿Está bien?
+- [20:29] Qué raro que igual le piden enviar permiso.
+- [20:36] ¿Tú pides código de definición?
+- [20:40] Tú tranquila, Fran, después tenés que ingresar los cuatro dígitos de tu tarjeta.
+- [20:50] Pago automático.
+- [21:13] Perfecto, entonces en esa filita, la F, nos van dejando sus comentarios y en la I nosotros les vamos a ir respondiendo.
+- [21:19] La fecha y la columna, o sea, la columna de fecha la voy a eliminar, ahí si quieren van anotando en la columna que dice quién dejó el feedback, pero igual después nosotros podemos ir viendo quién anotó qué cosa, así que tampoco está necesario.
+- [21:32] Mientras aparezca ahí en el comentario la F, todo bien.
+- [21:35] Ya.
+- [21:37] Y eso, yo creo que ya estamos listos, ahí cualquier cosa ya estamos hablando, y nos vemos a las 12.
+- [21:45] Vamos a ver.

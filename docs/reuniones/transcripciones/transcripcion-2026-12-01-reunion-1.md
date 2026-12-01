@@ -1,0 +1,496 @@
+# Reunion Almahue 2026-12-01 manana 10:08 (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-12-01 100831.mp4 (inicio 10:08 Chile / 13:08 UTC)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:02] Ya, aquí tenemos que ir a los tres puntitos que están abajo del cerrar la ventana, esos mismos.
+- [00:08] Ya.
+- [00:09] Y nos vamos a ir donde dice más herramientas.
+- [00:15] Ya.
+- [00:19] Y de ese menú la última opción, la que dice herramientas para desarrolladores.
+- [00:24] Ahora esta como ventanita del costado que se abrió la vamos a expandir para que sea un poquitito más grande.
+- [00:36] Y vamos a elegir del menú que aparece arriba el que se llama aplicación o application.
+- [00:53] ¿Aquí arriba?
+- [00:54] De esa misma fila, un poquitito más a la derecha.
+- [00:58] Ahí.
+- [00:58] Ahí.
+- [01:00] Ahora acá vamos a irnos donde dice storage, storage, ese es.
+- [01:08] Y ahí vamos a darle el que dice clear selected.
+- [01:16] Y ahora vamos a cerrar con ese mismo.
+- [01:20] Y regargamos la página.
+- [01:22] Para no asegurarnos de que esté todo limpio.
+- [01:36] Mientras voy a iniciar sesión porque me creo una cuenta con los mismos permisos que tuve para igual ir replicando los errores acá.
+- [01:49] En caso de que tengamos alguno.
+- [02:23] Por mientras lo que te voy a pedir es que simulemos generar...
+- [02:27] O sea, hagamos un ingreso diario grande, más o menos de unos 10 millones.
+- [02:33] Para ver la cadena de aprobación que te sale en tu cuenta.
+- [02:36] Eso sí, déjame ver por qué estás en diciembre y creo que diciembre no está abierto.
+- [02:49] Ahí me cambió a agosto, pero igual me manda ese mensaje.
+- [03:02] Sí, de hecho, tienes razón. No habíamos hecho de que se actualizara cuando se cambiara el periodo de arriba.
+- [03:07] Cuando uno ingresa a la página ahí sí se actualiza.
+- [03:10] Mira, en este caso...
+- [03:12] ¿Has de cerrar sesión?
+- [03:13] No, no es necesario. Recarga la página solamente y debería actualizarse.
+- [03:17] Y si no existe periodo contable, hay que acumular la fecha actual.
+- [03:25] Sí, esto es en la nueva orden de compra, déjame anotarlo acá, para tener las correcciones, este en el mundo de compras.
+- [04:14] Actualicemos por mientras la fecha manualmente.
+- [04:24] Desde ahí del orden de compra, coloquémosle alguna fecha de agosto.
+- [04:33] ¿Cómo, Carlos?
+- [04:34] Ahí en la fecha que dice la orden de compra, pongámosle alguna de agosto, eso.
+- [04:38] Y pongámosle unos 10 millones, a ver qué aparece abajo.
+- [05:11] Sí, ya, ahí está funcionando.
+- [05:13] Mira, ahora vamos a hacer lo mismo, esta no la terminemos, y vamos al módulo de contratistas, y démosle un ingreso diario nuevo.
+- [05:24] No tenemos ninguno en agosto, no, ya, creemos uno nuevo, y este también, créale uno de... un ingreso de 10 millones.
+- [05:31] Vamos a hacer que ese día hayan sacado fruta de oro.
+- [05:37] Ojalá.
+- [05:38] ¡Ja, ja, ja! Por lo que veo, los que cargué de los que mandaron en el Excel sí quedaron, porque esos no estaban a la venta.
+- [06:05] Y los demás son datos opcionales, así que dale a crear nomás.
+- [06:10] El depredador 26 no cubre la fecha. ¡Ah, ya! Aquí tenemos que cambiarlo al de la temporada, veces de año.
+- [06:18] ¡Mmm, qué extraño! ¿De cuándo está? Del 9.
+- [06:22] Tendríamos que cambiarlo a septiembre en la fecha, Fran. Dar la fecha arribita.
+- [06:27] Y ahí démosle a crear.
+- [06:35] ¿Igual me manda eso por el web?
+- [06:40] Sí, porque estamos en otro periodo, pero ahí debería crearlo, si le dejo a gente, indicar un precio unitario, va a ser cero.
+- [06:47] Ah, el precio unitario se borró.
+- [06:51] Vaya, qué raro que se borró, lo voy a revisar, igual lo voy a anotar.
+- [06:54] Ahí se creó.
+- [06:55] Pero acá la vaina debería permitir crear si estamos en agosto o en septiembre.
+- [06:59] También voy a anotar eso.
+- [07:05] ¿Cómo está ahí, Marí?
+- [07:06] Bien, ¿y tú?
+- [07:08] Bien, bien.
+- [07:09] Y medio somnoliento, todavía no despierto por si acaso.
+- [07:12] No, si bien me dio lento.
+- [07:16] Esto es en contratistas, Excel, y de hecho vamos a hacer esto para ver que es lo que aparece al crear la proforma.
+- [07:33] Y les voy a mostrar por qué generé un Excel para que vayamos registrando igual las pruebas y si nos cuentan alguna hora y que lo vayamos dejando en un documento de Drive.
+- [07:44] Este es en el módulo de TAS, el ingreso diario, se borra el monto en cambiar la fecha y erróneamente te permite generar fuera del mes contable seleccionado.
+- [08:50] Ahora de ese ingreso diario que creamos, cambiamoslo al mes de septiembre en el mes contable y generémosle una proforma.
+- [09:26] ¿Vean lo que aparece? Perfecto, aparece María Jesús y después Juan Agustín porque estamos pasando los dos montos.
+- [09:31] Ya, ahora este ingreso diario no lo vamos a crear, démosle a cancelar, vamos a editar el ingreso diario y vamos a dejarlo un monto menor, tenemos que hacerlo así desde ingreso diario, y vamos a dejarlo un monto menor para ver si es que solamente aparece María Jesús, eso, se borró la temporada ahora.
+- [09:59] Sí.
+- [10:00] Anote también.
+- [10:08] Démosle guardar.
+- [10:09] Vamos a ver el... eso mismo, generar la proforma.
+- [10:20] Pongámosle nueva proforma.
+- [10:26] Y ahora, ¿quién te aprecia? Solamente la María Jesús.
+- [10:28] Perfecto.
+- [10:31] Ya, ahí al parecer ya estaría corregido el tema de...
+- [10:36] En el caso de que, por ejemplo, en el caso anterior, la de Jesús tenía que aprobarlo y también Agustín, ¿o pasaría inmediatamente Agustín?
+- [10:45] Los dos, los dos.
+- [10:47] Sí. Y aquí en este caso solamente María Jesús.
+- [10:57] Ya, mandámosela esa proforma para que nos apruebe María Jesús.
+- [11:10] No, hasta la envío eso, ¿cierto?
+- [11:12] Ah, pero editémosla así y hagámosla de que sea de...
+- [11:16] De ALM.
+- [11:17] De ALM, sí, sí.
+- [11:19] ¿Contratista?
+- [11:20] No, primero hay que ir al ingreso diario y le editamos el contratista.
+- [11:32] Hay que darle a editar datos abajito.
+- [11:33] Sí, se borra la temporada. Eso lo voy a corregir. Y el precio. Y el precio. Pésimo. Hay que darle enviar a aprobación. La creé. Sí, quedó como borrador. Y hay que darle enviar a aprobación.
+- [12:19] ¿Por cuánto es el montoneto? ¿Por cien?
+- [12:24] Sí.
+- [12:41] Y ahí si ves el detalle de ese que está en pendiente de aprobación, Franta, aparece el solicitante, sí, solicitante Francisca, la escala de aprobación y el detalle, perfecto.
+- [12:55] Y ahí si también la Mari nos puede confirmar de que al ver la aprobación le aparece también el detalle de quien lo solicitó.
+- [13:03] Estoy en aprobación y dice pendiente de aprobación. Sí, solicitante Francisca Vázquez.
+- [13:12] Pero me sale otra. Me sale una de 500.000.
+- [13:16] Ah, por la cantidad 5.
+- [13:22] Sí, aquí al menos en el monto está en 500.000.
+- [13:26] Sí, porque le puse en cantidad 5.
+- [13:28] Sí. Ah, sí, coincide.
+- [13:35] ¿Y esa cantidad qué es?
+- [13:37] Pero acá no me aparece para aprobar.
+- [13:39] ¿No te permite?
+- [13:45] No me aparece. Dice estaba pendiente.
+- [13:48] Ahí me dejo.
+- [13:55] A ver, recarguemos ahora Fran la página.
+- [14:00] Ahí está, definitiva, perfecto.
+- [14:01] No puede ser, porque ya está en 1%.
+- [14:03] Sí, ahora sí es que la Mari puede cambiar y generarnos la factura para asociarla.
+- [14:11] Sí, la había generado, pero la hice por ser.
+- [14:18] ¿Puede existir el caso de que una proforma esté en dos facturas?
+- [14:24] Ya creo que eso no lo habíamos considerado.
+- [14:30] Mira, intentamos hacer la prueba frantic, igual asociarla a esa factura. Tenemos que primero ir a la recepción de DTE para que quede registrada, que eso tendría que ser en compras, libro de compras, y ahí sí.
+- [14:50] Carlos, acá estoy tratando de emitir una nota de crédito de la factura.
+- [14:58] Ah, para corregirla.
+- [15:00] Sí.
+- [15:01] Ya.
+- [15:12] Incluye al menos un artículo, pero en realidad yo estoy anulando un servicio.
+- [15:20] Entonces debería al final tomar la misma nota de la factura y yo solamente poner si es corregir monto, corregir texto o anular documento.
+- [15:27] Mira, voy a compartir pantalla para replicar lo que te parece y tú me vas dando la indicación. ¿Te parece? Para que lo tengas que conectar toda la reunión.
+- [15:40] Ya.
+- [15:41] 20 pestañas aquí abiertas. Se ve, ¿verdad?
+- [16:12] Sí.
+- [16:14] Perfecto. ¿Es de ALM?
+- [16:15] Sí, en LM, en emitir DTE, y ahí nota de crédito. Ahí pongo AlmaWeb, la factura que quiero eliminar, que es la 84, y el código de referencia, anula documento de referencia.
+- [16:36] Perfecto.
+- [16:39] Ahí, anula documento. Si estoy anulando un documento, debería ahí mismo tomar todos los datos de la factura.
+- [16:46] Y aquí no se están cargando, me imagino.
+- [16:48] No.
+- [16:48] Ya, en un momento voy a anotarlo y voy a aprovechar de mostrarles este documento que estamos aquí, voy a bajar la mitad de pantallita.
+- [17:06] De hecho, por ejemplo, en detalle de ítems, cuando te pide el detalle, yo puse tipo servicio, pero en artículo servicio no me deja escribir y yo cuando invito la nota de venta, yo inscribo, por ejemplo, no sé, servicio contratista.
+- [17:23] Ah, ok. No, pero acá se deberían cargar los ítems que viene en el documento.
+- [17:28] Claro, y al momento de hacer servicios debería aquí poder editar el texto que tiene.
+- [17:37] Pues ahora voy a hacer otra para que calcemos la...
+- [17:41] Eso sí, mira Marta, voy a pedir un poquito de tu atención, que generamos este documento, que la idea es igual dentro de lo posible, a medida que vayan ocupando el sistema y encuentren estos errores,
+- [17:53] Lo pueden anotar acá, si no, igual pueden dejarnos como un documento de Word como lo han hecho, y yo lo voy trasladando para acá, pero acá la idea es donde vayamos como anotando como todos estos problemas, por ejemplo, esto debería ser ventas, borramos acá todo, no me gusta este selector, puse ventas, como inclusivo.
+- [18:15] Ya está, es emitir DTE, nota de crédito, y aquí el feedback.
+- [18:38] Ya está emitida la factura por LM.
+- [18:40] Ya, genial. También voy a revisar, te aparece el registro del libro de ventas, ¿verdad?
+- [18:46] ¿En el libro de ventas de LM?
+- [18:48] Sí.
+- [18:50] ¿Este era de septiembre o agosto?
+- [18:52] Era en septiembre.
+- [18:53] Sí, me aparece. Dice en revisión servicio.
+- [18:59] ¿Es el 84? No, el 85. Ah, verdad, el 85, aquí está por 500.
+- [19:05] Que aquí también deberíamos tener la opción de, aquí, la anulación, y este, si mal no me equivoco, debería cargar aquí, sí.
+- [19:18] Esta es otra vista. Entonces, la idea es que el otro cargue este también.
+- [19:23] Mira, intenté anular el documento y me dice, ¿estás segura de anular? Ya. Dice, el facturador rechazó o no pudo emitir el DTE.
+- [19:32] ¿Intentaste con el 84?
+- [19:34] El 84.
+- [19:36] Ya, ¿le diste anulación? ¿Cuál le diste?
+- [19:38] ¿Anulación al final? Ah, y le puse anular documento de referencia.
+- [19:42] Ah, perfecto. A ver, déjame ver lo que aparece. ¿Por qué ya está aceptado? Sí.
+- [19:54] Se estaban dando un total. Dice que es el error.
+- [19:57] Esto serían ventas, libro de ventas...
+- [20:09] En el detalle de arriba creo que no, porque tú le propiste de que uno podía editar el artículo.
+- [20:31] ¿Cómo, Fran, no te entendí?
+- [20:33] En el detalle de arriba, en el... de la observación.
+- [20:38] ¿De acá?
+- [20:39] No, de la observación del Excel.
+- [20:42] Ah, ¿de acá?
+- [20:43] Sí, en la de arriba, en el tema de las ventas con la nota de crédito.
+- [20:52] Ah, eso no lo anoté, sí.
+- [20:55] Eso eran ventas, emitir DTE, no tengo el tema de la edición, pero lo voy a dejar acá.
+- [21:05] Ah, sí, sí que lo anoté, al momento de seleccionar un DTE debería cargar el DTE de los ítems para emitir editar.
+- [21:13] Lo dejé en nota de crédito de emitir DTE.
+- [21:16] Creo que lo más probable es que en la nota de edito también, también va a ser, así que también lo voy a revisar.
+- [21:20] Perfecto, tenemos emitido entonces, y ya Fran, ahora te toca jugar a ti, vamos a intentar asociar esa factura que no emitió la proforma que creaste.
+- [21:59] Eh, ya.
+- [22:02] Ahora hay que sincronizar.
+- [22:04] Sí, tenemos que sincronizar para que nos llegue la factura.
+- [22:07] Ahí.
+- [22:11] Como se nota que María Jesús ha hecho las pruebas porque se sabe hasta más rápido que yo dónde están los botones.
+- [22:17] Sí, sí, he hecho las pruebas.
+- [22:19] Vamos a ver si me he dado cuenta y voy a revisar los registros del servidor.
+- [22:23] Mira, arriba hay una parte que dice pendientes, ahí está 4. Dice aceptados, pendientes, rechazados y todo.
+- [22:35] Ahí está el 84, 85.
+- [22:40] Ahí está, la segunda.
+- [22:42] A la derecha debías tener la opción de acciones rápidas.
+- [22:57] Asociar.
+- [22:58] Sí. Ahora revisemos la proforma en el módulo de contratistas.
+- [23:13] Ahí tengo que darme una duda, Carlos. Yo me iba a pendientes porque yo pensaba que eran las que estaban pendientes de asociación. ¿Pero ahí son las pendientes de contabilización?
+- [23:25] Sí, son las pendientes de contabilización.
+- [23:27] Ah, perfecto.
+- [23:30] Igual podríamos dejar dos, uno que sea pendientes de asociación y otro pendiente de contabilización.
+- [23:37] Podría ser porque quizás van a haber factores que no van a tener que asociarse y eso se puede contabilizar directo.
+- [23:42] Ya, ya, le voy a agregar un filtro más entonces. También apareció la proforma asociada, perfecto.
+- [23:55] Y en ese caso cuando están rechazadas por el SII, ¿qué pasa con esos documentos?
+- [23:59] Eso es más que nada como un registro que te queda a ti de que antes de que llegara la factura a la persona que se la emitiste, el sistema ya sea GoSocket o por algún campo que le haya faltado o algo, queda rechazado.
+- [24:17] Pero por ejemplo, estas son las que a nosotros no nos han emitido. ¿Como que nos avisa que el proveedor no nos ha emitido correctamente el documento?
+- [24:29] Exactamente.
+- [24:30] Y ahí habría que pedirle al proveedor que la vuelva a emitir.
+- [24:34] Sí, lo que sí, por ejemplo, y tengo la duda porque en este caso, cómo funciona el tema de sandbox, no sé si te das cuenta que cuando uno emite el DTE, ahora en la mañana funciona súper rápido y se actualiza de inmediato el estado de si está aceptado o rechazado.
+- [24:46] ¡Ah, sí!
+- [25:16] O sea, por ejemplo, puede ser que GoSocket no lo haya recibido, pero el documento efectivamente está en servicio un poco interno.
+- [25:23] Es que sí o sí, sí, por ejemplo, porque GoSocket es como el intermediario, entonces sí o sí pasa por GoSocket primero, sí o sí pasa por ello, y ahí como que se genera el rechazo.
+- [25:35] De hecho, eso también uno lo puede como revisar en el portal, casi siempre aparece directamente cuál fue el detalle del rechazo que tiene ese movimiento.
+- [25:43] Ya.
+- [25:44] Aquí, por ejemplo, el ERP te lo muestra, pero te lo muestra como esos mensajes flotantes que aparecen en la parte de arriba cuando uno lo emite, por así decirlo.
+- [25:51] ¿Y a pesar de que esté rechazado, no va a salir emitido?
+- [26:04] Sí, sí, ¿por qué? Porque, como te digo, igual pasa por GoSocket.
+- [26:08] Entonces, está como la emisión, queda el registro, pero no se toma la factura en consideración, por así decirlo, por el servicio puesto interno.
+- [26:16] Claro, es como los foles que quedan perdidos en el espacio.
+- [26:19] Claro.
+- [26:21] Aquí por ejemplo estamos como en la recepción prácticamente, pero en la emisión cuando hay un rechazo ahí tendríamos que revisarlo, podríamos hacer de que por ejemplo si es que existe un rechazo uno pueda como generar una nueva factura en base a esa, que tome los datos, como que tenga el botón de emitir nuevamente y que genere una nueva factura simplemente, como para hacer la corrección y enviarlo.
+- [26:52] Pero aquí en las recepciones es como un dato informativo más que nada.
+- [26:59] Yo me imagino, es así que en el ambiente normal realmente el rechazo va a ser inmediato en caso de que venga con algún problema la factura.
+- [27:10] Aquí en este ambiente ya está medio extraño.
+- [27:12] Y ahora ya tenemos entonces esta proforma ya lista, nos faltaría ver, emitir ahora una que tenga, y también asociarla a una factura, pero que sea de un monto que tenga que pasar por la segunda aprobación.
+- [27:26] ¿Qué se la puedo hacer de aquí?
+- [27:30] O creo que está en mi, la había reseteado la cuenta de Juan Agustín si mal no me equivoco.
+- [27:35] Sí, la había reseteado, pero no acordaba.
+- [27:37] Sí, sí, creo que la dejé como demo 1, 2, 3.
+- [27:40] Hagamos ahora una, Fran, un nuevo ingreso diario que sea de más de lo que tiene que aprobar María Jesús.
+- [27:48] Y yo la aprobo desde acá, después de que ya pase por su aprobación.
+- [27:54] He dicho aprobación muchas veces.
+- [27:55] Si nosotros vamos a crear parametrización para los proveedores, para el tema del pago de la tesorería, por ejemplo, o para los clientes, si yo pongo AlmaWeb y lo parametrizo para que sea 30 días, ¿no debería ponerse automático que si yo pongo fecha de emisión 25, me ahorro hasta un mes después?
+- [28:32] Sí, sí debería ser automático. ¿No se está haciendo?
+- [28:36] No, pero es que la fundación tampoco la tenemos para analizar.
+- [28:41] Sí, habría que ver entonces ahí el...
+- [28:44] Ahora, 100.
+- [28:49] 100 millones.
+- [28:50] 100 millones.
+- [29:07] Me perturba que esté abajo el actualizado.
+- [29:11] Ah, eso también lo voy a corregir.
+- [29:14] Está en pie.
+- [29:34] Perfecto.
+- [29:36] Yo me instalo a la inserción con la otra cuenta.
+- [29:38] ¿Por qué es asociado?
+- [29:51] Porque la agarra con un agrofono, ¿no?
+- [29:52] ¿Pero ahí qué hiciste? ¿Hiciste el ingreso?
+- [30:00] No me llegó la notificación. Está como borrador, hay que solicitar la aprobación.
+- [30:14] Sí, pero eso no... ¿Sí, Edo? No, en caso de que esté en la casa.
+- [30:23] Por si acaso en la casa de al lado se pusieron a trabajar, así que si escucha mucho ruido, no está al lado y no me avisa ni me muteo.
+- [30:38] No se escucha. Genial.
+- [30:42] Ya está aprobado, por mí.
+- [31:17] Así pueden molestar a la persona que no te ha aprobado.
+- [31:20] Un segundo, asumarios.
+- [31:29] ¿Qué mes contable era? ¿Septiembre o agosto?
+- [31:49] Septiembre.
+- [31:55] Aprobaciones.
+- [31:56] Esta no me salía y es porque estaba en la otra empresa.
+- [32:10] Ahí está, pendiente de aprobación.
+- [32:13] Ah, claro, aquí también en el detalle no me aparece en qué paso está de la persona que está aprobando.
+- [32:18] Ah, no me acuerdo el PIN.
+- [32:35] 1245.
+- [32:35] A ver, a ver.
+- [32:37] Sí, ese era. Y ahí la probé. Ahí actualizo la página, Fran.
+- [32:58] Y ya me aparece aprobado.
+- [33:00] Sí, definitivo.
+- [33:03] Perfecto. Ahora asociémosle la factura. Tenemos que recepcionar la factura primero.
+- [33:12] Acá tengo una duda, Carlos.
+- [33:13] Cuéntame.
+- [33:14] Porque yo veo aprobación ante contratista, ya no sabe la proforma.
+- [33:17] Dice el solicitante, Francisca Vázquez, solicitado A, Juan Agustín Villela, cadena 2 de 2, María Jesús Rodríguez.
+- [33:51] Y de la aprobada, si te das cuenta, ahí aparece paso 1 y aparece como con un check, paso 2 con un check y aprobada con un check.
+- [33:59] ¿La cadena?
+- [34:00] Sí, mira, si ves la aprobación le das click al detalle.
+- [34:04] Esta vista voy a hacer que se repliquen cuando vayan viendo los pasos a paso y voy a revisar el tema del nombre que aparece en cadena.
+- [34:12] Ya.
+- [34:13] Voy a anotarlo acá.
+- [34:14] En este caso aparece el primer en el labón.
+- [35:04] ¿En el primer en el labón?
+- [35:06] Ah, a ver qué aparece de aquí.
+- [35:08] Ah, ¿dónde? ¿Ahí?
+- [35:11] ¿Está lista, aprobada?
+- [35:13] Eh, ¿qué otra trabajadora?
+- [35:16] La que se hizo rellena, ¿no?
+- [35:19] Bueno, la que se hizo rellena.
+- [35:20] ¿Se hizo rellena?
+- [35:23] Yo diría rellena, está en el relleno.
+- [35:43] Pero te arrepientes de eso, ¿no?
+- [35:45] Sí, que ya hay al medio.
+- [36:05] En este caso lo que me acabo de dar cuenta
+- [36:07] Es que, por ejemplo, pensando en que alguien no tenga acceso, por ejemplo, al libro de compras, si solamente tenga acceso a proformas, o no, al fin y al cabo, la mayoría de las áreas tienen acceso a compras, ¿verdad? Al módulo.
+- [36:24] No, a compras solamente la franilla.
+- [36:28] Ya, porque pensándolo, por ejemplo, en las mismas proformas, si alguien no tiene acceso al módulo de compras y quiere hacer la asociación, no le va a permitir. No sé si en ese caso sería bueno que también desde la proforma se pueda asociar a un documento, o que sea cargo solamente de la gente que vea compras.
+- [36:57] No, solo de la gente que vea compras, porque puede asociar mal.
+- [37:01] Ya.
+- [37:01] Ah, perfecto.
+- [37:03] Al parecer nos está funcionando la cadena de aprobación, lo que vendría a ser la asociación de los documentos.
+- [37:18] Ahora lo que deberíamos probar es la... porque el delante intentamos anular un DTE y no nos funcionó.
+- [37:26] Nos faltaría probar si es que nos permite editar.
+- [37:34] Y también de pasada aprovechar de ver, por ejemplo, esos que emitió la Mari desde ALM.
+- [37:41] ¿Te dice que hay que cambiarte de empresa, Fran? ¿Eso sí?
+- [37:45] Si es que te permite ver los de que emitió la Mari, no, no te permite.
+- [37:52] Ah, pero fueron desde ventas.
+- [37:53] Sí, no lo apareció.
+- [38:06] En este caso, por ejemplo, deberían poder ver de los demás usuarios.
+- [38:10] Sí.
+- [38:11] Ya, eso lo voy a corregir porque lo teníamos solamente para que uno pueda ver lo suyo y el administrador debería poder ver los de los demás.
+- [38:18] Y si mal no me equivoco, tu cuenta tiene el rol de administrador, Mari, ¿verdad?
+- [38:21] Sí, pero no puedo ver lo de...
+- [38:23] ¿Lo de la Fran?
+- [38:24] No.
+- [38:24] ¿No te aparece este que tiene ahí?
+- [38:26] No.
+- [38:31] Ventas, cifra de ventas.
+- [38:54] Ya, entonces vamos a, con los que tenemos disponible, a ver la edición.
+- [38:58] Por ejemplo, dice mismo el folio 83, en las acciones rápidas deberías tener un botoncito que te permite el rojo que está al final.
+- [39:07] Ese.
+- [39:08] Ahí la anulación.
+- [39:09] Y vamos a ocupar el 2 y el 3, porque el 1 ya lo probamos y ese está fallando.
+- [39:14] ¿Y en qué texto? ¿Cuál tomaría? ¿Ese?
+- [39:26] No, no está en texto.
+- [39:28] Pruebas, corrijamontos, eso.
+- [39:40] Proyecto de presión unitaria te debería permitir editarlo.
+- [39:57] ¿Editar?
+- [39:58] Sí.
+- [40:05] También aparece el mismo error del total, ya.
+- [40:07] Lo más probable es que entonces en el otro también vaya a aparecer, así que los voy a revisar.
+- [40:11] Torre libro de ventas...
+- [40:49] Ahora, aprovechando los 15 minutos que nos quedan antes del break,
+- [40:56] podríamos rápidamente el módulo de activo fijo, que es como uno de los más rápidos de probar,
+- [41:00] Y de asociar una factura, generar un activo fijo, y a ese activo fijo asociarle una factura.
+- [41:10] Igual no hay obligación al break, no sé de qué opinas, si era porque por talla que yo tomaba desayuno a las 10.
+- [41:16] No, si igual necesito ir a tomarme un café.
+- [41:26] Que ayer justo me tocó un examen para entrega hoy, y hoy tengo otro examen, así que ayer me tocó amanecida.
+- [41:36] Así que nos salimos los 15 minutitos para el coffee break.
+- [41:38] El primero genera un activo fijo, Fran, dame si es que te permite.
+- [41:55] Ah, hay que generar primero una orden de compra.
+- [42:11] Me manda a diciembre ahí.
+- [42:16] Esto es al generar una orden de compra, ¿cierto?
+- [42:21] Sí.
+- [42:21] Ya.
+- [42:35] No, sí.
+- [42:37] Que me tire...
+- [42:38] Este va a tirar...
+- [42:41] El de Dore.
+- [42:43] ¿Se lo tira la Jesús o tiramos los dos al tiro?
+- [42:54] Generamos dos, uno que sea solamente para el amarillo y otro que pase por los dos.
+- [43:19] Ah, yo había anotado en la prueba anterior de que la fecha aparece con la fecha actual erróneamente al generar una orden de compra, así que anotadito.
+- [43:33] ¿A qué elemento lo vamos a dejar así como que me dé igual la opción de todos los elementos o que lo filtre cuando es activo o fijo?
+- [43:41] Que lo filtres. Al final, si es activo fijo, debería pedirte la subfamilia y la descripción, ¿no?
+- [43:51] Está categorizado como activo fijo en el anterior, ¿cierto?
+- [43:54] Sí.
+- [43:56] Ya, esto es el orden de compras.
+- [43:58] Y el centro de costo y la nota de costo no irían.
+- [44:01] Entonces, debería mostrar familia y subfamilia, ¿verdad?
+- [44:15] Sí.
+- [44:17] Y desaparecer, centro y elemento.
+- [44:26] Perfecto, ya, ahí queda anotado.
+- [44:27] Y ahí podría haber un cuadro donde uno pueda poner un detalle.
+- [44:33] ¿En la referencia o en el ítem?
+- [44:35] En el... en cualquier lado.
+- [44:39] Puede ser en referencia.
+- [44:42] ¿Como un comentario?
+- [44:43] Claro. Porque al final la orden de compra es como...
+- [44:49] ¿Me pone un detalle distinto a lo que está comprando?
+- [44:52] Ya. Lo voy a replicar para las vistas de la orden de compra en compras y también de las que se pueden generar en bodega.
+- [45:02] Sí.
+- [45:03] Ya.
+- [45:18] Puede ser la rotación.
+- [45:21] Sí, lo probaré.
+- [45:23] No, no, no, no, no, no.
+- [45:26] Sí, envíe la aprobación.
+- [45:30] Sí, usted puede hacerlo en la cuenta de la web.
+- [45:43] Me voy a hacer el pegamento.
+- [45:45] ¿Puedo hacer la aprobación?
+- [46:24] Me sale Christian Medina.
+- [46:26] Porque siente mucho, o sea...
+- [46:28] Sí.
+- [46:29] Y ahí Christian Medina no tiene nada que ver en nada.
+- [46:33] Ah, pero yo tengo uno más y...
+- [46:35] Sí.
+- [46:35] Ah, no.
+- [46:35] Ah, porque Agustín tiene 8 millones, con 8 millones.
+- [46:43] Hay que corregir el reglamento superior entonces.
+- [46:46] Sí, Cristian, con suerte va a emitir orden de compra.
+- [46:49] Ya, ¿ahí quién tendría que ser?
+- [46:51] Ahí tendría que ser Gerencia General Nicolás Villela.
+- [46:55] Ah, es que no tengo configurada la Gerencia General.
+- [47:13] Y lo que mostró, no sé por qué lo mostró, porque no está en la escala superior.
+- [47:17] Lo voy a revisar igual.
+- [47:19] Entonces en órgano y grama.
+- [47:21] Ay, quedó anotado también el tema de lo que acaba de pasar con la persona que no debía aparecer ahí.
+- [48:41] ¿Qué está, Fran?
+- [48:46] Ahí la Jesús.
+- [48:51] ¿No te aparece aún la orden de compra?
+- [48:55] Pero ya la probó.
+- [49:01] Dice pendiente... Ah, es la de abajo, ¿cierto?
+- [49:03] Sí, porque dice las dos al tiro.
+- [49:06] Esa era la de Agustín y esa era la de la Jesús.
+- [49:08] Ya, mira, a lo mejor es porque no seleccionamos la... AlmaWeb en el otro... Revisemos nuevamente un activo fijo, Fran. Seleccionemos primero...
+- [49:24] Eh, yo creo que es el error. Aquí primero te debería... No, pues te debería listrar todas las órdenes de compra.
+- [49:36] Pero dice las aprobadas.
+- [49:39] Sí, la otra ya está aprobada.
+- [49:42] ¿La de Agustín?
+- [49:43] ¿La suya?
+- [49:43] Ah, la mía sí.
+- [49:44] No se me ha dado...
+- [51:49] ¿Puedo ponerle servicio? Sí. Salían otros datos. Mira, ponele ahora guardar cambios. Y ahí sigue aprobada, no pide la aprobación otra vez. No, no se actualiza, sí. Creo que hay un error al momento de generar lo que no se está guardando como activo fijo porque no se cambió. Si le pone editar datos se actualizó, ¿no? No.
+- [52:18] De hecho, si pongo servicio, salen otros datos.
+- [52:26] Mira, entonces ahora intentemos, como última prueba, generar una orden de compra, pero desde el módulo de insumos.
+- [52:33] Igual en esa parte, si ya está aprobada, debería pedir edición. Autorización para editar.
+- [52:41] Ah, para editar, sí, sí. O sea, está bien porque primero te tiene que pedir los datos, y después cuando uno ya tiene los datos, debería, en vez de ponerle guardar cambios,
+- [52:50] Solicitar aprobación debería ser.
+- [52:56] O sea, yo creo que el primer paso es pedir a editarla.
+- [53:00] ¿Y después que te aprueben...?
+- [53:02] Una vez que yo apruebe la edición, que yo pueda editarla.
+- [53:06] Y ahí que te pida de nuevo aprobar lo que editó vos, ¿verdad?
+- [53:09] Sí.
+- [53:12] ¿Y no sería mejor que te envíe como los datos de lo que editó y el permiso juntos?
+- [53:16] Me rechaza que quede igual, ¿no?
+- [53:21] Es que...
+- [53:25] Porque así, por ejemplo, en vez de primero pedirte permiso y después decirte lo que quiere cambiar, te pediría el permiso diciéndote al tiro lo que quiere cambiar.
+- [53:34] Y tú le dices sí, está bien, o le rechazas y le dices no, tiene que ser menos o tiene que ser más.
+- [53:45] Porque así te llegaría de inmediato el dato y tú puedes discriminar más allá de eso.
+- [53:48] O igual lo podemos dejar como tú dices, de que sean dos aprobaciones.
+- [53:53] Con la primera como pidiendo el permiso para editar y después la segunda aprobando la edición.
+- [53:57] Yo creo que fue la primera porque se ahorraría otra aprobación.
+- [54:14] Porque la idea es que no se equivocen.
+- [54:18] Porque si a Maya le digan 20 diarias, la versión que le harían es que hoy no intentan ganar la compra.
+- [54:25] Es que, por ejemplo, si te mandan 20 diarias, si son dos vistos buenos serían 40.
+- [54:31] En cambio, si es solamente uno con la edición, tú le puedes decir, oye, esto está...
+- [54:37] O sea, sería el menor de los casos, pues como tú dices, no tendrían por qué equivocarse.
+- [54:41] Pero en el caso que tú detectes que viene como una edición mala, te ahorraría igual un visto bueno.
+- [54:47] Pero si lo querías mantener con más control, como te digo, podemos dejarlo de que sea con los dos.
+- [54:52] Bueno, igual tenemos que pensar que la orden de compra ya la van a buscar los facturados.
+- [54:57] Y por ejemplo, cosa con la nueva edición.
+- [55:08] Ya.
+- [55:11] La calidad de queda de la cantidad.
+- [55:17] Es que por eso, porque yo me pongo en el caso de que la vida se pone a ser mi orden de compra.
+- [55:22] ¿Se lleva hasta cada rato? ¿No es así? ¿De qué invitan a la pregunta? ¿Cómo ella misma no va a saber lo que está comprando?
+- [55:29] No, sí, eso es verdad. Pero igual si le llega, viéndolo como del lado de aprobación de usted, él lo rechazaría nomás, en caso de que no, para que no apruebe como dos veces.
+- [55:40] Rechazado.
+- [55:43] Malo.
+- [55:44] Malísimo.
+- [55:46] Con un rosco intenso así.
+- [55:47] Entonces, en la orden de compra, al momento de generar un adjetivo activo fijo, no se guarda como activo fijo, no permite asociar dicho elemento.
+- [56:13] Y eso lo tengo que revisar.
+- [56:15] Voy a anotar también aquí un activo fijo.
+- [56:18] Lo que te iba a pedir es que en el módulo de insumos y bodegas, generemos una nueva orden de compra, que está más bajito.
+- [56:56] Deberías tener el que se llama... ese mismo.
+- [57:06] Ahí está. Aquí pasa lo mismo.
+- [57:14] Bueno, darlo de inmediato.
+- [57:30] Y démosle como activo fijo.
+- [57:53] A ver si es que estas se guardan...
+- [57:58] Ya, perfecto, aparece familia y subfamilia.
+- [58:04] Ahí, por ejemplo, me tiró la cuenta automática.
+- [58:43] En la aprobación esta parece que está pendiente, ¿cierto?
+- [58:46] Sí.
+- [58:47] ¿Y no te permite aprobarlo a ti?
+- [58:51] No, solo historializará, perfecto.
+- [58:53] Sí.
+- [58:53] ¿Puedo poner una de eso?
+- [59:06] ¿La de eso?
+- [59:07] Sí.
+- [59:07] Ah, y eso también, si te aparece el tipo.
+- [59:11] ¿Como el tipo viejo?
+- [59:12] Sí, mira, ¿cuándo te da órdenes de insumos?
+- [59:17] Ay, bueno, en la aprobación.
+- [59:20] ¿Y cómo? ¿Por qué no aparece?
+- [59:22] Eso no debería pasar.
+- [59:24] No.
+- [59:25] No voy a anotar.
+- [59:28] ¿Estás alistado a la orden de insumos?
+- [59:30] No aparece una orden de insumos.
+- [59:34] No hay que ver si al momento de aprobar vuelve a aparecer, si no, ahí lo tengo que revisar.
+- [59:50] Ay, me sigue apareciendo algo pendiente.
+- [59:51] A lo mejor está revisando desde...
+- [01:00:00] El otro módulo tiene que ser de aprobaciones de insumos.
+- [01:00:03] Pero hay aprobaciones de compras.
+- [01:00:05] Sí, tiene que ser de insumos.
+- [01:00:07] Vale, va a ser de...
+- [01:00:08] ¿Dónde está aprobaciones de insumos?
+- [01:00:18] Creo que abajo de orden de compra insumos.
+- [01:00:23] Está casi del último.
+- [01:00:24] Ah, se fue a insumos.
+- [01:00:28] Sí, más que nada para descartar desde que a lo mejor sea solamente el error de que no te deja guardarlo como activo fijo del módulo de compras.
+- [01:00:39] O si también se está basando acá en el módulo de insumos.
+- [01:00:42] Sí, pero en el de compra ya aprobé una de 8 millones, que fue la primera que mandó de Bailaria.
+- [01:00:49] Sí, faltaría Agustín.
+- [01:00:54] Esa la voy a aprobar mientras de acá.
+- [01:00:57] Pero esa es de las que no habían fallado, ¿cierto? De las que no dejó editar.
+- [01:01:00] Sí.
+- [01:01:01] Ah, ya sí. El problema está de insumo porque el otro sí efectivamente tiene un error.
+- [01:01:06] Y ahí la tengo aprobada.
+- [01:01:08] Te apareció ahora en la lista de órdenes de insumo. Ahora que está aprobada.
+- [01:01:14] Me debería aparecer acá.
+- [01:01:18] No, no en aprobaciones.
+- [01:01:20] Ay, verdad, no lo sé.
+- [01:01:23] Ya no importa. Revisemos ahora en activo fijo si es que te aparece para generarlo con esa orden que creamos desde acá.
+- [01:01:41] Nuevo activo. Está ocurriendo en los dos entonces el problema de activo fijo porque aquí los dos revisamos de que se había generado con el tipo activo.
+- [01:01:54] Así que ese lo tengo que revisar.
+- [01:01:57] A pesar de que sea insumo y compra, debería aparecer aquí, ¿cierto?
+- [01:02:01] Sí, en los dos. De los dos deberían aparecer ahí.
+- [01:02:04] De los otros módulos, perfecto. Insumos, listar.
+- [01:02:45] ¿Chiquillas, les parece? ¿Nos tomamos el coffee break?
+- [01:02:48] Ya.
+- [01:02:53] Volvemos a las 10.25.
+- [01:02:58] Ya.
+- [01:02:59] ¿Ya?
+- [01:03:03] Hablamos.
+- [01:03:04] Hablamos.

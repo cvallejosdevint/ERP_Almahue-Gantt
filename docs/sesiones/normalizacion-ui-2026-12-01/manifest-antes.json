@@ -1,0 +1,175 @@
+{
+  "phase": "antes",
+  "vw": {
+    "width": 1536,
+    "height": 960
+  },
+  "screens": [
+    {
+      "slug": "dashboard",
+      "path": "/",
+      "file": "antes-dashboard.png",
+      "boxes": [
+        {
+          "x": 280,
+          "y": 88,
+          "w": 1232,
+          "h": 32
+        }
+      ],
+      "pins": [
+        {
+          "x": 58.33,
+          "y": 10.83,
+          "t": "PageHeader / titulo C1",
+          "d": "Cabecera alineada al shell comun. Vista solo lectura; no se pulso ningun acceso rapido."
+        },
+        {
+          "x": 34.57,
+          "y": 22.19,
+          "t": "Tarjetas resumen",
+          "d": "Bloques KPI del dashboard sin banners emerald. Datos del API en modo real; sin drill que guarde."
+        }
+      ]
+    },
+    {
+      "slug": "bancos",
+      "path": "/catalogos/bancos",
+      "file": "antes-bancos.png",
+      "boxes": [
+        {
+          "x": 281,
+          "y": 319,
+          "w": 1230,
+          "h": 188
+        },
+        {
+          "x": 1249.28125,
+          "y": 278,
+          "w": 75.234375,
+          "h": 32
+        }
+      ],
+      "pins": [
+        {
+          "x": 22.53,
+          "y": 12.92,
+          "t": "PageHeader",
+          "d": "Titulo y acciones del catalogo en la barra superior. No se pulso Nuevo banco ni Guardar."
+        },
+        {
+          "x": 58.33,
+          "y": 43.02,
+          "t": "DataTable C3",
+          "d": "Listado con click fila para detalle y columna Acciones con iconos RowActions. Solo navegacion."
+        },
+        {
+          "x": 83.78,
+          "y": 30.63,
+          "t": "Exportar outline",
+          "d": "Boton enableExport de la tabla. No se descargo archivo."
+        }
+      ]
+    },
+    {
+      "slug": "libro-compras",
+      "path": "/compras/libro",
+      "file": "antes-libro-compras.png",
+      "boxes": [
+        {
+          "x": 293,
+          "y": 365,
+          "w": 1206,
+          "h": 112.65625
+        }
+      ],
+      "pins": [
+        {
+          "x": 45,
+          "y": 20,
+          "t": "filterBarExtra",
+          "d": "Filtros en la barra bajo el titulo, no sueltos en el cuerpo. Sin asociar factura ni contabilizar."
+        },
+        {
+          "x": 58,
+          "y": 38,
+          "t": "Badges estado / contabilizacion",
+          "d": "Dos columnas de estado con tokens del design system, sin emerald-50. Documentos reales de demo."
+        }
+      ]
+    },
+    {
+      "slug": "libro-ventas",
+      "path": "/comercial/libro",
+      "file": "antes-libro-ventas.png",
+      "boxes": [],
+      "pins": [
+        {
+          "x": 23.35,
+          "y": 12.92,
+          "t": "PageHeader libro ventas",
+          "d": "Cabecera normalizada F4. Sin emitir DTE ni contabilizar desde la lista."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "t": "Fila DataTable",
+          "d": "Click fila abre detalle; acciones en RowActions. No se abrio modal de cuentas."
+        }
+      ]
+    },
+    {
+      "slug": "asientos",
+      "path": "/contabilidad/asientos",
+      "file": "antes-asientos.png",
+      "boxes": [],
+      "pins": [
+        {
+          "x": 48,
+          "y": 42,
+          "t": "Lista asientos C3",
+          "d": "Sin franjas amber-50 en filas; tonos por token. No se pulso Anular ni Contabilizar."
+        },
+        {
+          "x": 50.29,
+          "y": 39.06,
+          "t": "Barra tabla",
+          "d": "Filtros y export en la barra del DataTable. Periodo session 2026-10 sin cambiar cierre."
+        }
+      ]
+    },
+    {
+      "slug": "conciliacion",
+      "path": "/tesoreria/conciliacion",
+      "file": "antes-conciliacion.png",
+      "boxes": [
+        {
+          "x": 293,
+          "y": 230,
+          "w": 1206,
+          "h": 77
+        }
+      ],
+      "pins": [
+        {
+          "x": 25.32,
+          "y": 12.92,
+          "t": "PageHeader conciliacion",
+          "d": "Titulo y filtros F6. No se importo cartola ni se concilio movimiento."
+        },
+        {
+          "x": 58.33,
+          "y": 27.97,
+          "t": "Resumen C2",
+          "d": "KPI en segunda fila con tokens, sin banner amber. Datos de cartola existente."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "t": "Tabla conciliacion",
+          "d": "Listado denso C3. Sin Vincular ni Pagar."
+        }
+      ]
+    }
+  ]
+}

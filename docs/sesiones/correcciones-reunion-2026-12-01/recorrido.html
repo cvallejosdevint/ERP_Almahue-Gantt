@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Correcciones 2026-12-01 - recorrido</title>
+  <style>
+    :root { --bg: #f4f1ea; --ink: #1c1917; --muted: #57534e; --line: #e7e5e4; --card: #fff; --compras: #9a3412; --ventas: #166534; --conta: #1d4ed8; --teso: #b45309; --param: #0f766e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.35 "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 16px 0; max-width: 1280px; margin: 0 auto; }
+    h1 { font-size: 1.05rem; margin: 0; }
+    .layout { display: grid; grid-template-columns: 230px 1fr; gap: 10px; max-width: 1280px; margin: 0 auto; padding: 6px 16px 10px; align-items: start; }
+    nav { position: sticky; top: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px; }
+    nav button.step { display: grid; grid-template-columns: 28px 1fr; gap: 8px; width: 100%; text-align: left; border: 0; background: transparent; border-radius: 8px; padding: 4px 6px; cursor: pointer; color: inherit; font: inherit; }
+    nav button.step.on { background: #f5f5f4; }
+    .n { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 13px; font-weight: 700; }
+    .mod { font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+    .ttl { font-weight: 650; }
+    .compras { background: var(--compras); }
+    .ventas { background: var(--ventas); }
+    .conta { background: var(--conta); }
+    .teso { background: var(--teso); }
+    .param { background: var(--param); }
+    main { min-width: 0; }
+    .bar { display: flex; align-items: center; gap: 12px; margin: 0; }
+    .bar h2 { margin: 0; font-size: 1rem; }
+    .actions { display: flex; gap: 8px; align-items: center; }
+    .actions button, .actions a.menu { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 6px 12px; color: inherit; text-decoration: none; }
+    .actions button:disabled { opacity: .4; cursor: default; }
+    .frame { position: relative; display: inline-block; max-width: 100%; }
+    .frame img { display: block; width: auto; max-width: 100%; max-height: calc(100vh - 168px); height: auto; border-radius: 10px; border: 1px solid var(--line); }
+    button.pin { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; padding: 0; border-radius: 50%; border: 2px solid #fff; color: #fff; font-weight: 700; font-size: 13px; box-shadow: 0 1px 3px rgba(0,0,0,.4); z-index: 1; opacity: .45; cursor: pointer; }
+    button.pin.on { width: 36px; height: 36px; margin: -18px 0 0 -18px; font-size: 16px; opacity: .85; outline: 3px solid #facc15; z-index: 2; }
+    .card { margin-top: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+    .card h3 { margin: 0 0 2px; font-size: 0.95rem; }
+    .card p { margin: 0; }
+    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } nav { position: static; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Recorrido fichas cerradas</h1>
+    <div class="bar">
+      <h2 id="title"></h2>
+      <div class="actions">
+        <a class="menu" href="comparacion.html">Comparacion</a>
+        <button type="button" id="prev">Anterior</button>
+        <button type="button" id="next">Siguiente</button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav id="rail"></nav>
+    <main>
+      <div id="stage"></div>
+      <div class="card" id="card"></div>
+    </main>
+  </div>
+  <script>
+    const steps = [
+      {
+        mod: "Compras", cls: "compras",
+        title: "1. OC detalle RICA",
+        img: "despues-oc-detalle.png",
+        alt: "Ficha OC-2026-MJ-010",
+        pins: [
+          { x: 23.7, y: 15.7, t: "Tipo Servicio", d: "Badge tipo en cabecera. Clic fila, sin Editar datos." },
+          { x: 50, y: 25.3, t: "Tipo de orden", d: "Grilla con Origen, moneda, proveedor e items." },
+          { x: 81.5, y: 25.3, t: "Origen", d: "Campo Origen en la misma grilla." }
+        ]
+      },
+      {
+        mod: "Ventas", cls: "ventas",
+        title: "2. Preview OV / DTE",
+        img: "despues-ov-preview.png",
+        alt: "OV-2026-446 preview",
+        pins: [
+          { x: 40, y: 35.4, t: "Vencimiento", d: "Fecha en cabecera. No Emitir ni Contabilizar." },
+          { x: 51.2, y: 56.1, t: "Bodega", d: "Columna Bodega en lineas del preview." },
+          { x: 32.2, y: 65.6, t: "Flete", d: "Linea tipo Flete en la grilla." }
+        ]
+      },
+      {
+        mod: "Activo fijo", cls: "param",
+        title: "3. AF ficha enlace OC",
+        img: "despues-af-ficha.png",
+        alt: "AF-0001 con OC",
+        pins: [
+          { x: 17.4, y: 15.2, t: "Enlace OC", d: "OC-2026-MJ-001 trazable desde ficha lectura. Sin Guardar." }
+        ]
+      },
+      {
+        mod: "Contabilidad", cls: "conta",
+        title: "4. Libro diario Origen",
+        img: "despues-libro-diario.png",
+        alt: "Libro diario columna Origen",
+        pins: [
+          { x: 58.3, y: 47.4, t: "Columna Origen", d: "Enlaces OC y documento en movimientos. Periodo 2026-08." }
+        ]
+      },
+      {
+        mod: "Tesoreria", cls: "teso",
+        title: "5. Cartola DataTable",
+        img: "despues-cartola.png",
+        alt: "Listado cartolas",
+        pins: [
+          { x: 62.3, y: 75.5, t: "Tabla cartolas", d: "Listado C3. Sin importar ni pagar." }
+        ]
+      }
+    ];
+    let step = 0, pin = 0;
+    const rail = document.getElementById("rail");
+    const stage = document.getElementById("stage");
+    const card = document.getElementById("card");
+    const title = document.getElementById("title");
+    const prev = document.getElementById("prev");
+    const next = document.getElementById("next");
+    function renderRail() {
+      rail.innerHTML = steps.map((s, i) => `<button type="button" class="step${i === step ? " on" : ""}" data-i="${i}"><span class="n ${s.cls}">${i + 1}</span><span><div class="mod">${s.mod}</div><div class="ttl">${s.title.replace(/^\d+\.\s*/, "")}</div></span></button>`).join("");
+      rail.querySelectorAll("button.step").forEach((b) => b.addEventListener("click", () => { step = Number(b.dataset.i); pin = 0; draw(); }));
+    }
+    function draw() {
+      const s = steps[step];
+      title.textContent = s.title;
+      const p = s.pins[pin] || s.pins[0];
+      stage.innerHTML = `<div class="frame"><img src="${s.img}" alt="${s.alt}"/>${s.pins.map((x, j) => `<button type="button" class="pin on ${s.cls}" style="left:${x.x}%;top:${x.y}%" data-j="${j}">${j + 1}</button>`).join("")}</div>`;
+      stage.querySelectorAll("button.pin").forEach((b) => b.addEventListener("click", () => { pin = Number(b.dataset.j); card.innerHTML = `<h3>${s.pins[pin].t}</h3><p>${s.pins[pin].d}</p>`; }));
+      card.innerHTML = `<h3>${p.t}</h3><p>${p.d}</p>`;
+      prev.disabled = step === 0;
+      next.disabled = step === steps.length - 1;
+      renderRail();
+    }
+    prev.onclick = () => { if (step > 0) { step -= 1; pin = 0; draw(); } };
+    next.onclick = () => { if (step < steps.length - 1) { step += 1; pin = 0; draw(); } };
+    draw();
+  </script>
+</body>
+</html>

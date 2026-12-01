@@ -52,8 +52,8 @@ Elementos tipicos de lista: C1 titulo/migas/acciones, C2 KPI, C3 buscador+filtro
 | Ruta | Archivo | Elementos | Desv |
 |---|---|---|---|
 | `/login` | `LoginPage` | Modal/form Field+Input | C1 N/A |
-| `/` | `DashboardPage` | DataTable, Badge; layout propio | D-PH, D-EXP, D-RA |
-| `/perfil` | `PerfilPage` | PageHeader, form | OK forma |
+| `/` | `DashboardPage` | PageHeader, KPI tokens, DataTable | OK F8 2026-12-01: C1; tablas dashboard con `tableKey`; D-RA en KPIs (sin export global) |
+| `/perfil` | `PerfilPage` | PageHeader, form C5 | OK F8 2026-12-01: sin fondo banner; texto PIN sin raya larga |
 | `/notificaciones` | `NotificacionesPage` | PageHeader, form | - |
 | `/mis-solicitudes` | `MisSolicitudesPage` | PageHeader, Badge | - |
 
@@ -61,13 +61,14 @@ Elementos tipicos de lista: C1 titulo/migas/acciones, C2 KPI, C3 buscador+filtro
 
 | Ruta | Archivo | Elementos | Desv |
 |---|---|---|---|
-| `/admin/empresas` | `EmpresasPage` | MockList | revisar D-CLK trio AD/Ed/Del |
-| `/admin/plantilla-documentos` | `PlantillaDocumentosPage` | C1, muchos Field, export | densidad C4 |
-| `/admin/usuarios` | `UsuariosPage` | MockList, `formExtra` below | D-CLK historico; banner viejo matriz 04/11 limpio en archivo pagina |
-| `/admin/organigrama` | `OrganigramaPage` | custom red | no forzar DataTable |
+| `/admin/empresas` | `EmpresasPage` | MockList | OK F8 2026-12-01: C1 C3 export viewFirst trio |
+| `/admin/usuarios` | `UsuariosPage` | MockList, `formExtra` below | OK F8 parcial: export viewFirst; sin hover red-50 |
+| `/admin/organigrama` | `OrganigramaPage` | custom red | OK F8: excepcion grafico; sin banner *-50 |
+| `/admin/aprobaciones` | `WorkflowAprobacionesPage` | EsquemaRamas | OK F8 parcial: backup C9 |
 | `/admin/vb-reversa` | `VbReversaParamPage` | form param | C4/C5 |
-| `/admin/roles` | `RolesPage` | C1, DT, Modal, RA | D-EXP si falta |
-| `/admin/configuracion-correos` | `ConfiguracionSmtpPage` | C1, Field | C5 |
+| `/admin/roles` | `RolesPage` | C1, DT, Modal, RA | OK F8: export C8 |
+| `/admin/configuracion-correos` | `ConfiguracionSmtpPage` | PageHeader tabs | OK F8 checklist: C1 C5; sin banner *-50; sin cambio de flujo |
+| `/admin/plantilla-documentos` | `PlantillaDocumentosPage` | tabs + preview | OK F8 checklist C1 C4 tabs; densidad custom justificada (preview print) |
 
 ### 1.3 Parametrizacion (primer lote Composer)
 
@@ -75,116 +76,127 @@ Patron: `MockListPage` = C1+C3+C5. Ficha corta. Pedido: click=detalle, Acciones 
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| `/catalogos/monedas` | `pages/parametrizacion/MonedasPage` (custom, App ya no usa Mock de CatalogosPages para esta ruta) | D-CLK parcial (auditoria 04/11); C1+C2+C3+C8 presentes |
+| `/catalogos/monedas` | `pages/parametrizacion/MonedasPage` (custom, App ya no usa Mock de CatalogosPages para esta ruta) | OK F1 2026-12-01: click=detalle, trio, export, C2; custom justificado (BCCH) |
 | `/catalogos/unidades` | `CatalogosPages` MockList | trio AD/Ed/Del |
-| `/catalogos/familias` | `FamiliasCatalogoPage` MockList | idem |
-| `/catalogos/temporadas` | `TemporadasPage` MockList | D-PH aparente (va por MockList) |
-| `/catalogos/bancos` | `BancosPage` custom | D-CLK / AD en fila |
+| `/catalogos/familias` | `FamiliasCatalogoPage` MockList | trio familias+subfamilias (2026-12-01) |
+| `/catalogos/temporadas` | `TemporadasPage` MockList | OK F1 2026-12-01: MockList trio + export + click=detalle |
+| `/catalogos/bancos` | `BancosPage` custom | OK F1 2026-12-01: patrón Bancos (detalle, trio, export) |
 | `/catalogos/centros-costo` | `CatalogosPages` | trio |
 | `/catalogos/elementos-costo` | `ContabilidadPages` Honorarios/elementos | trio |
 | `/catalogos/areas-negocio` | `AreasNegocioPage` MockList | trio |
 | `/catalogos/conceptos-flujo` | `ConceptosFlujoPage` | trio |
 | `/catalogos/codigos-financieros` | `CodigosFinancierosPage` | trio |
 | `/catalogos/tipos-documento` | `CatalogosPages` | trio |
-| `/catalogos/plan-cuentas` | `PlanCuentasPage` | **ref C4 buena**; D-PH (shell propio); D-HTML arbol; D-BAN/D-BTN residuos; click nodo |
-| `/catalogos/factor-honorarios` | `HonorariosPage` | C5 |
-| `/catalogos/indicadores-bc` | `IndicadoresBCPage` | N/A click; residuos D-BAN/D-BTN en matriz vieja |
+| `/catalogos/plan-cuentas` | `PlanCuentasPage` | **ref C4 buena**; D-PH (shell propio); D-HTML arbol (excepción); D-CLK OK 2026-12-01 click nodo=detalle |
+| `/catalogos/factor-honorarios` | `HonorariosPage` | OK F1 2026-12-01: MockList export + click detalle (sin AD; solo histórico) |
+| `/catalogos/indicadores-bc` | `IndicadoresBCPage` | OK F1 2026-12-01: C1+C2+C3 filtros en barra; tokens (sin CRUD fila) |
 | `/catalogos/proveedores` | `CatalogosPages` + ficha | click detalle OK; C4 `FichaContraparteModal` |
 | `/catalogos/productores` | `ProductoresPage` | click detalle OK |
-| `/catalogos/contratista` | `ParametrizacionContratistasPage` | varios MockList; trio |
-| `/catalogos/activo-fijo` | `ParametrizacionActivoFijoPage` | varios MockList; trio |
+| `/catalogos/contratista` | `ParametrizacionContratistasPage` | OK F1 2026-12-01: MockList trio + export por tab |
+| `/catalogos/activo-fijo` | `ParametrizacionActivoFijoPage` | OK F1 2026-12-01: MockList trio + export por tab |
 
 ### 1.4 Contratistas
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| `/contratistas` | `ContratistasPages` listado | `viewFirst`; C1+C3; revisar C2/C8 |
-| `/contratistas/ingreso-diario` | `IngresoLaborDiarioPage` | D-PH; C2 si hay; formExtra; densidad C5 (ref mala historica Editar Ingreso) |
-| `/contratistas/proformas` | `ProformasContratistaNivel1Page` | D-PH; D-HTML; formExtra below; items+adjuntos en ficha (regla skill) |
-| `/contratistas/aprobaciones` | `AprobacionesContratistasPage` | D-HTML parcial; D-BAN/D-BTN residuos |
-| `/contratistas/auditoria` | `AuditoriaContratistasPage` | D-EXP D-RA |
-| `/contratistas/traspaso` | `ContratistasPages` | C2 atajos; D-BTN/D-BAN historicos |
-| `/contratistas/reporte-ingresos` | `ReporteContratistasIngresoPage` | C2 semanas en **otra** fila (pedido); no KPI por dia; D-HTML dia |
-| reportes ccosto / produccion | `ReporteriaPages` | D-EXP D-RA |
+| `/contratistas` | `ContratistasPages` listado | OK F2 2026-12-01 parcial: viewFirst, trio AD (toggle), export, historial modal; sin C2 |
+| `/contratistas/ingreso-diario` | `IngresoLaborDiarioPage` | OK F2 2026-12-01: MockList C1+C2, formColumns 2 (C5), formExtra below, export |
+| `/contratistas/tarifas` | `TarifasContratistaNivel1Page` | OK F2 2026-12-01: filtros en barra, export, formCols 2 |
+| reporteria ccosto / produccion | `ReporteriaPages` | OK F2 2026-12-01: C1+C2+C3 export y filterBarExtra (sin cambio codigo esta tanda) |
+| `/contratistas/proformas` | `ProformasContratistaNivel1Page` | OK F2 2026-12-01: items DataTable en ficha + adjuntos; viewOnly |
+| `/contratistas/aprobaciones` | `AprobacionesContratistasPage` | OK F2 2026-12-01: export, RowActions, lineas proforma en DataTable (detalle modal) |
+| `/contratistas/auditoria` | `AuditoriaContratistasPage` | OK F2 2026-12-01: C2 KpiStatCard, export, RowActions ver/JSON, filtros en barra |
+| `/contratistas/traspaso` | `ContratistasPages` | OK F2 2026-12-01 parcial: KPI montos atajo > listas resumen; sin banner blue-50 re-centralizacion |
+| `/contratistas/reporte-ingresos` | `ReporteContratistasIngresoPage` | OK F2 2026-12-01: semanas 2a fila KpiStatCard; calendario total/dia text-sm; arbol sin flecha unicode |
 
 ### 1.5 Ventas
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| `/comercial/ordenes-venta` | `OrdenVentaPage` | C1 C2 C3 C8; D-BAN/D-BTN matriz 04/11 |
-| `/comercial/emitir` | `EmitirDocumentoPage` | wizard; D-HTML; D-BAN; descuento = `CollapsibleRightPanel` no C2 |
-| `/comercial/libro` | `ComercialPages` Libro | C3; D-HTML bloques; D-BAN; click=preview |
-| `/comercial/guias-despacho` | `GuiasDespachoPage` | D-EXP |
-| `/comercial/clientes` | `ComercialPages` | MockList / ficha; D-CLK si no viewFirst |
-| `/comercial/comex-import` | `ComexImportPage` | D-HTML D-BAN D-BTN; cifras `text-emerald-700` |
-| reportes SII / cliente-producto | `ReporteriaPages` | D-EXP D-RA |
+| `/comercial/ordenes-venta` | `OrdenVentaPage` | OK parcial 2026-12-01 t2: ficha `DocumentoVentaPreviewModal` completa; click carga detalle API; Editar datos en BORRADOR. |
+| `/comercial/emitir` | `EmitirDocumentoPage` | Parcial: wizard C4 paso 2 OK; picker solo OV (sin guias, reun. facturar guia). D-169 ref OC oculta en OV nueva OK; stock combo agregado solo modo OV (`ins.stock`), no en GUIA. |
+| `/comercial/libro` | `ComercialPages` Libro | OK parcial t2: click fila abre ficha; Contabilizar en pie ficha. `BillingSiiStatus` compartido. Contab modal `full` C4. |
+| `/comercial/comex-import` | `ComexImportPage` | Parcial C1 C2 C3: alert() errores; sin MockList; TC USD manual OK reun. |
+| `/comercial/guias-despacho` | `GuiasDespachoPage` | OK parcial t2: Badge estado/SII; click emitida = preview (PDF en acciones). Facturar+multi OK 189. D-188 acuse UI (depende partner). |
+| `/comercial/clientes` | `ComercialPages` ClientesPage` | Parcial: MockList viewFirst C5; breadcrumb `Comercial` vs menu Ventas (D-MENU). |
+| reportes SII / cliente-producto | `ReporteriaPages` | OK C1 C2 C3 export `BotonesExportarReporteria`; sin click fila detalle (D-RA reportes). |
 
 ### 1.6 Compras
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| `/compras/ordenes` | `ComprasPages` | C1 C2 C3 C7 C8; D-HTML detalle; D-BAN; formExtra; wizard aparte |
-| `/compras/ordenes/nueva` `/:id/editar` | `OrdenCompraWizardPage` | C1 + Field; no saltear (skill); densidad wizard |
-| `/compras/aprobaciones` | `ComprasPages` | bandeja C4 PIN |
-| `/compras/recepciones` | `RecepcionesComprasPage` | lista+detalle |
-| `/compras/registro` | `ComprasPages` libro | filtros C3; dos badges estado vs contabilizacion |
-| `/compras/notas-cobro` | `NotasCobroPage` | D-HTML D-BAN D-BTN D-RA |
-| reportes OC | `ReporteriaPages` | D-EXP D-RA |
+| `/compras/ordenes` | `ComprasPages` | OK 2026-12-01 subagente Compras: ficha clic = cabecera alineada wizard (depto, moneda, afecto, pago, TC, totales IVA); items+adjuntos; modal full C4 |
+| `/compras/aprobaciones` | `ComprasPages` | OK 2026-12-01: `OcAprobacionDetalleContent` cabecera OC alineada ficha ordenes; modal full |
+| `/compras/registro` | `ComprasPages` libro | OK 2026-12-01: contabilizar modal xl folio SII; col. contabilizacion; lineas OC DataTable en detalle |
+| `/compras/ordenes/nueva` `/:id/editar` | `OrdenCompraWizardPage` | OK 2026-12-01: `CollapsibleRightPanel` defaultWidth 248 (no 420); C4 densidad |
+| `/compras/recepciones` | `RecepcionesComprasPage` + `RecepcionesOcPage` en `ComprasPages` | OK 2026-12-01: ficha recepcion xl con OC enlace, lineas DataTable, adjuntos; formulario recepcion con `OcDetalleEnRecepcion` |
+| `/compras/notas-cobro` | `NotasCobroPage` | OK 2026-12-01: sin contabilizar borrador (solo aprobar+PIN); anular PIN/motivo C9; detalle full + PDF asiento; embarcador facturas DataTable |
+| reportes OC | `ReporteriaPages` | OK 2026-12-01 reunion: titulo Estado de OC, columnas solicitante/aprobador/CC, export; D-RA en KPI solo pendiente (aceptado) |
+| `/catalogos/proveedores` | `FichaProveedoresPage` | OK revisado: click fila ficha lectura `FichaContraparteModal`; editar aparte |
 
 ### 1.7 Insumos / Bodega
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| maestro / bodegas | `InsumosPages` MockList | formExtra stock = **sidebar permitido** si denso |
-| packings | `PackingsPage` | D-PH via MockList |
-| stock | `StockMantenedorPage` | C1 C2 C3; D-EXP D-RA |
-| movimientos | `InsumosPages` | detalle |
-| devoluciones | `DevolucionesProveedorPage` | D-HTML |
-| OA / consumo / recetas | `OrdenesAplicacionPage` | D-HTML parcial; C1 C2 C3 C8 |
-| cierre | `CierreBodegaPage` | D-HTML D-EXP D-RA |
-| ordenes insumos | `ComprasPages` ambito | igual OC |
-| recepciones / guias | `RecepcionesInsumosPage`, `GuiasInsumosRecibidasPage` | D-HTML en guias; resto alineado |
-| auditoria | `AuditoriaInsumosPage` | D-BAN D-BTN D-EXP D-RA (matriz) |
+| maestro / bodegas | `InsumosPages` MockList | OK F5 2026-12-01: `enableExport` maestro y bodegas; stock en ficha `InsumoStockDistribucionPanel`; P-11 backdrop OK (`formExtra` ~L258) |
+| packings | `PackingsPage` | OK F5: MockList C1 + `tableKey` + export (`PageAviso` flujo, no D-BAN) |
+| stock | `StockMantenedorPage` | OK F5: C1 C2 C3 export click producto |
+| movimientos | `InsumosPages` | OK F5 2026-12-01 parcial: D-DET resuelto (viewFirst, sin modal `dl`); etiqueta **Bodega destino** entrada proveedor `[11:13]`; col. **Bodega**; export + filtros barra |
+| devoluciones | `DevolucionesProveedorPage` | OK F5 2026-12-01: D-DET un modal `xl` (ficha = wizard solo lectura: proveedor, guia origen, lineas bodega/articulo/cant/precio, transporte 52, NC) |
+| OA / consumo / recetas | `OrdenesAplicacionPage` | OK F5 2026-12-01: D-DET 4 listas (click fila = mismo modal edicion con `disabled`; sin modales `dl` paralelos) |
+| cierre | `CierreBodegaPage` | OK F5: resumen export; mapeo y modal cierre DataTable; historial `CierreMesHistorialTable` |
+| ordenes insumos | `OrdenesInsumosPage` | OK F5: detalle OC lineas + adjuntos DataTable |
+| recepciones / guias | `RecepcionesInsumosPage`, `GuiasInsumosRecibidasPage` | OK F5 2026-12-01: listados C3; D-DET guias fisica/traspaso ficha ampliada (traspaso = modal emision DTE 52 lectura); electronica `GuiaRecibidaDetalleModal`; D-TAB modal asociar |
+| auditoria | `AuditoriaInsumosPage` | OK F5: C1 C2 C3 export filterBarExtra click detalle |
+| (producto) transversal ALM / AlmaWeb | - | Pendiente: maestro por tenant, sin sync articulos `[01:10]` 23/11 |
 
 ### 1.8 Activo fijo
 
-`ActivoFijoPages`: C1 C2 C3; D-RA; D-HTML posible. Param en catalogos. Aprobaciones = `BandejaReaperturaMes`. Auditoria propia.
+| Ruta | Archivo | Desv |
+|---|---|---|
+| maestro | `ActivoFijoPages` | OK F8 2026-12-01 checklist: C1 C2 C3 export `tableKey` click fila detalle; sin banner *-50 |
+| parametrizacion | `ParametrizacionActivoFijoPage` | OK F1 (trio export) |
+| traspaso / reporte | `ActivoFijoPages` | OK F8: export tablas; D-RA reportes |
 
 ### 1.9 Contabilidad
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| periodos | `PeriodosContablesPage` | D-BAN D-BTN D-RA D-EXP |
-| asientos | `AsientosPage` | D-HTML D-RA; **D-BAN vigente** `bg-amber-50` |
-| reversas | `SolicitudesReversaPage` | relativamente OK |
-| presupuestos | `PresupuestosPage` | D-BAN D-BTN **vigente** `bg-emerald-600` barra; D-RA |
-| libros / EEFF / balance | `LibroDiarioMayorPages`, `EstadosFinancierosPage`, `Balance8ColumnasPage` | C1 C2 C3; D-RA (reportes sin fila accion OK si no hay CRUD) |
-| auditoria | `AuditoriaContabilidadPage` | D-BAN D-BTN D-EXP D-RA |
-| modales TC / cierre anual | `RevaluacionTcModal`, `CierreAnualModal` | D-BTN emerald |
+| periodos | `PeriodosContablesPage` | OK F7 2026-12-01: C3 export; acciones RowActions; link ciclo token warning; historial sin flecha unicode |
+| asientos | `AsientosPage` | OK F7 2026-12-01: listado + modal comprobante lineas DataTable denso; C9 sin blue/amber-50; banda totales bajo grilla |
+| reversas | `SolicitudesReversaPage` | OK F8 2026-12-01: C1 C2 C3 C8 export; guion ASCII en modal |
+| traspaso contratistas | `CentralizacionMasivaPage` | OK F8 2026-12-01: C3 export preview; select moneda token warning (sin amber suelto) |
+| presupuestos | `PresupuestosPage` | OK F7 2026-12-01: listado C3 export; tokens success/danger/warning; D-RA |
+| auditoria | `AuditoriaContabilidadPage` | OK F7 2026-12-01: C2 KpiStatCard; C3 export; RowActions ver + click fila |
+| libros / EEFF / balance | `LibroDiarioMayorPages`, `EstadosFinancierosPage`, `Balance8ColumnasPage` | OK F7 C1 C2 C3; **D-345 cerrado 2026-12-01**: columna Origen C10 + OC en diario, modal movs en mayor; `OrigenLineaContableCell` |
+| modales TC / cierre anual | `RevaluacionTcModal`, `CierreAnualModal` | OK F0 2026-12-01 tokens (sin emerald/sky) |
 
 ### 1.10 Tesoreria
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| cartolas | `CartolaBancariaPage` | D-HTML preview; D-BAN D-BTN matriz |
-| conciliacion / pagos | `TesoreriaPages` | D-PH archivo (paginas internas); D-BAN D-BTN |
-| flujo | `FlujoCajaPage` | D-RA |
-| compromisos | `CompromisosAnticiposPage` | alineado C1-C8 |
-| nominas / aging | `NominasAgingPage` | D-RA |
-| estado cuenta | `CuentasCorrientesPage` | D-HTML D-RA |
+| cartolas | `CartolaBancariaPage` | C1 C2 C3 export OK. **D-TES-01 cerrado 2026-12-01:** detalle movs `DataTable` + modal contabilizar. Import en titulo. |
+| conciliacion | `TesoreriaPages` `ConciliacionPage` | C3 export; modal movs DataTable OK. **D-TES-02:** KPIs MockListPage = cajas custom, no `CollapsibleLibroSection`+`KpiStatCard`. **D-TES-04:** banco en form hardcode (no parametrizacion). |
+| pagos | `TesoreriaPages` `PagosPage` | MockListPage C3 export; overlays deeplink OK. **D-TES-05 cerrado 2026-12-01:** historial TC en modal `tesoreria.pago-tc-historial`. **D-TES-06:** columna Dif. TC `text-emerald-500` residual. |
+| flujo | `FlujoCajaPage` | C1 C2 C3 export; moneda chip + check en toolbar OK. **D-TES-07:** `text-[11px]` en aviso sin monedas. Sin PDF listado (solo Excel titulo). |
+| compromisos | `CompromisosAnticiposPage` | C1 C2 C3 C8 export; filtros en `filterBarExtra` OK. **D-TES-08:** varias celdas `text-[11px]`; modal Historial (overlay) separado OK. |
+| nominas / aging | `NominasAgingPage` | C1 C2 C3 C8 export. **D-TES-09 cerrado 2026-12-01:** filtros en `filterBarExtra`. **D-TES-10 cerrado:** `RowActionItem[]`. |
+| estado cuenta | `CuentasCorrientesPage` | Kardex + calces OK. **D-TES-11 cerrado 2026-12-01:** filtros en `filterBarExtra`. **D-TES-12 cerrado:** modal bancario banco/moneda (API `por-rut`). |
+| (legacy) | `AnticiposProductoresPage` | Fuera de menu (`/tesoreria/anticipos` redirige a Pagos). MockListPage antiguo; mismos `—` y sin export. |
+| lib | `tipo-cambio.ts` | **D-TES-13 cerrado 2026-12-01:** guard `isMonedaTcCode`. |
 
-## 2. Top 10 desviaciones (impacto x repeticion)
+## 2. Residual honesto (post F0-F8, 2026-12-01)
 
-1. **Tablas HTML en wizards y libros** (Emitir, COMEX, NC cobro, asientos, plan cuentas, proformas, OA, cartola, CC) - rompe C3 y export unico.
-2. **Click fila = edicion** en catalogos MockList / bancos / plan cuentas / clientes - auditoria 04/11; `viewFirst` default ya true, falta cablear trio AD/Ed/Del y pantallas custom.
-3. **Filtros fuera de `filterBarExtra`** (solo 18 archivos lo usan vs 47 DataTable).
-4. **Export PDF/Excel incompleto** en reportes, auditorias, roles, bancos, guias, stock (pedido 22/10 y 28/10).
-5. **Sin `RowActions`** en la mitad de listas con accion.
-6. **Color emerald/amber suelto** en Presupuestos, Asientos, COMEX, Revaluacion TC, Cierre anual, DteTracker, RowActions tone success.
-7. **Wizards densos mal (C4/C5)** Emitir, OC, ingreso diario: huecos, HTML, banners.
-8. **C2 mal aplicado o ausente** (totales arriba, wrap, o KPI no collapsible).
-9. **Historial / formExtra sidebar** (regla skill; sidebar solo stock denso).
-10. **Shell inconsistente** Dashboard, Empresas/Usuarios (si no MockList header), Plan cuentas, ingreso diario, proformas, TesoreriaPages internas.
+No es 100% C1-C10 en todo el ERP. Queda concentrado en:
+
+1. **Tablas HTML densas** (riesgo edicion): `GuiasInsumosRecibidasPage` modal asociar; wizards `OrdenesAplicacionPage` OA/receta (4 tablas); arbol `PlanCuentasPage` (excepcion documentada); NC cobro / proformas items si aun hay `<table>`.
+2. **COMEX / Emitir** residual de lineas o pasos no migrados (revisar antes de nueva tanda).
+3. **Export PDF** en reporteria y algunos modales (Excel C3 muchas veces ya OK).
+4. **Catalogos custom** sin trio AD/Ed/Del cableado (pantallas fuera MockList).
+5. **Plantilla documentos / SMTP**: shell OK; no se unifico FormGrid en toda la ficha (bajo impacto).
+6. **Dashboard**: tablas embebidas sin export (D-RA aceptado); KPI con componente `KPI` (no CollapsibleLibroSection).
+7. **Notificaciones / mis-solicitudes**: sin tanda UI.
+8. **DteTracker / modales billing**: tokens sueltos posibles (fuera alcance F8).
 
 ## 3. Que ya esta bien (no rehacer)
 

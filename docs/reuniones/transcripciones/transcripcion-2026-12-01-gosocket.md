@@ -1,0 +1,114 @@
+# Reunion GoSocket 2026-12-01 12:18 (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-12-01 121839.mp4 (inicio 12:18 Chile / 15:18 UTC)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:00] No va a quedar todo feo yo creo porque es un recuadro. Ah, no. No, no queda tan mal. Mira. Ahí te lo pasé.
+- [00:10] Es una tabla y en esa tabla al final está la forma en que lo deben construir. Ahí están los 11 campos.
+- [00:17] El que falta ahí es el tipo de despacho. Esta es la lógica que yo le estaba explicando a María Jesús.
+- [00:27] Acá, por ejemplo, en las facturas, según el Servicio Impuesto Interno, los campos del transporte solamente son obligatorios cuando el tipo de despacho se informa en dos o en tres.
+- [00:40] Entonces, si por ejemplo en esta factura nosotros vemos el PDF, nos vamos a dar cuenta que el recuadro no aparece.
+- [00:48] Y eso es porque el JASPER, la representación gráfica como es inteligente, va a mostrar el campo siempre y cuando el tipo de despacho vaya en dos o en tres.
+- [00:57] Si no, no lo muestra.
+- [01:42] Porque no... y observaciones acá, no sé también si se está conectando o no.
+- [02:01] Uy, se me cerró.
+- [02:20] En observaciones, si te fijas, aquí ya no dejé ningún campo.
+- [02:26] Entonces, no sé cómo lo vamos a conectar, esto debería ser un personalizado.
+- [02:35] No sé si es que tendrán como algún... predeterminado para observaciones.
+- [02:43] Observaciones.
+- [02:44] Lo dejamos tal cual.
+- [02:44] Observaciones. Sí, observaciones con la O en mayúscula. Así. Observaciones. Ahí sí, para construirlo necesito que me envíen un documento con ese personalizado ya construido.
+- [03:01] Ah, ya es genial. Entonces saliendo de la reunión, lo regularizo, genero uno y te notifico.
+- [03:07] Sí, ahí me dices, Pablo, mira, ya generé uno y yo lo voy a revisar al tiro. Aprovechando que voy a hacer aquí algunos cambios en la representación, me pongo a trabajar en eso.
+- [03:15] ¿De cualquier documento? ¿Tipo documento?
+- [03:19] Yo creo que para todos, o sea, porque exportación... Yo sé que exportación tiene más cositas que hay que cambiar.
+- [03:27] Ya.
+- [03:30] Esta es como, a diferencia de la otra, tiene algunas cositas más.
+- [03:34] Ya, esta se ve bien.
+- [03:43] Esta se ve bien, la verdad.
+- [03:45] Bueno, no veo mucha diferencia.
+- [03:50] Tipo bulto está saliendo bien.
+- [03:52] Acá es importante, María Jesús, que ya podamos ver.
+- [03:56] En este caso sí que le falta algún dato a ustedes.
+- [04:01] Eso tenemos que medirlo dentro de la misma plataforma, una factura de exportación.
+- [04:07] Sí, o sea, es que mira, en la plataforma tú ya has entrado, ¿cierto?
+- [04:12] Sí.
+- [04:12] Sí, ya. Acá en la misma plataforma tú puedes entrar a los documentos, ¿cierto? Y vas a ver esta pantalla. Y acá tú descargas el PDF, ¿cierto? Y en el PDF te va a salir el documento obviamente ya construido. Entonces lo ideal es que acá ya empecemos con las validaciones por parte tuya principalmente porque tú como eres la representante del negocio es la que sabe si finalmente falta o no algún dato en el documento.
+- [04:38] Por ejemplo, acá la caja de cartón, que esto vaya con la marca, por ejemplo, esto no sé si se está enviando con la marca, precisamente eso es lo que tienen que validar, ¿ya? Si es que la línea de detalle está acorde, si es que hay algo del PDF que no te gusta para yo poder, en este caso, modificarlo.
+- [04:56] Por ejemplo, marca, esto de acá abajo se está construyendo, está bien, pero están mandando un guión.
+- [05:09] Tipo de bulto se está convirtiendo, bulto 22, cantidad de bulto 5 y marca es un guión y se está construyendo bien acá.
+- [05:17] Lo que pasa es que en marca nosotros ponemos un guión.
+- [05:21] ¿Ya? Ah, lo ponen.
+- [05:22] Eh, sí. Yo digo, por eso se pone un guión, porque cuando nosotros emitimos los documentos en la acepta, ponemos en marca un guión, y es porque no podemos avanzar si no ponemos nada. O sea, para nosotros no es necesario que vaya, sino que sí el tipo de bulto y la cantidad. Pero la marca en realidad no.
+- [05:41] Ok, perfecto. Bien, entonces, si es así, entonces estamos perfectos. Estamos súper bien. Entonces, lo ideal es que valides, si es que efectivamente hay algo que no te guste de la representación gráfica, para poder ya hacer un reajuste, ¿cierto?
+- [06:00] ¿Cierto? Acá, Carlos, va a ser lo mismo. La sección de observaciones no está conectada. Yo voy a dejar un personalizado acá con el mismo nombre, observaciones, tal como te lo dejé en el chat. Acá sería construir otro documento ya con el personalizado de observaciones para ver que se muestra efectivamente. Y yo con eso ya creería que estamos listos realmente con la data del documento.
+- [06:30] Ya, super. Entonces empezaríamos con las validaciones.
+- [06:34] Sí, ya con lo último de las observaciones, ya ahí María Jesús, les tocaría a ustedes, ya como negocio y como facturación,
+- [06:43] validar que el documento esté acorde a lo que necesitan, bien, si es que necesitan algún dato, informárnoslo a Carlos y a mí para que podamos trabajar en este reajuste, bien.
+- [06:54] Perfecto.
+- [06:55] Si tenemos ahora el tema del contrato para mañana, recuerden que yo este viernes no estoy y desde el martes próximo hasta el 14 tampoco. Recién retomo el 14.
+- [07:13] Ya.
+- [07:13] Mi funcional. O sea, el único día disponible que estoy es el 7 y voy a trabajar solamente en cosas como para dejar listo o no dejar pendientes.
+- [07:24] Bien, entonces recién el 14 retomaría y sería bueno que en esta fecha, María Jesús, ya hagamos en este caso lo que es la capacitación de guía o facturo, ¿cierto? Y en este caso, si ustedes hacen las validaciones también de la documentación, de los documentos que ya están cargados, podemos también hacer el paso productivo de la API.
+- [07:46] Ya, mira, entonces yo me comprometo a que en la reunión que tenemos el 15, tener la observación en caso de tener de los documentos y el contrato ya finalizado.
+- [07:59] Perfecto, perfecto. Ya con eso, por lo menos esa semana, si está el contrato firmado, ya podemos trabajar mínimo en la habilitación de biofactura.
+- [08:08] Ya, buenísimo.
+- [08:11] Ahora, otro tema, no tan informado acerca de la carga de históricos.
+- [08:16] ¿No te han dicho?
+- [08:17] No, seguimos insistiendo con acepta, pero no hay caso que nos suelten los documentos.
+- [08:23] Sí, yo creo que vamos a tener que ver ya algo más legal.
+- [08:27] Porque ya llevamos de julio solicitando y han pasado cinco meses.
+- [08:31] Ya, yo voy a hablar con Cristian.
+- [08:32] O sea, ya no es un tema de plazos.
+- [08:35] Ya, yo voy a hablar con Cristian porque, o sea, yo tengo que finalizar el proyecto, ¿bien?
+- [08:42] Una vez que salga más productivo yo lo tengo que finalizar.
+- [08:46] Pero eso es un impedimento para yo poder finalizarlo ya que está dentro del scope general del proyecto.
+- [08:53] Entonces vamos a tener que hablar con Cristian para dejar ese pendiente en otra nota de venta.
+- [08:58] Y cuando ustedes tengan la información necesaria, podamos en este caso atenderla idealmente sin ningún costo.
+- [09:04] Bueno, eso lo va a validar Cristian, ¿cierto?
+- [09:08] Y una vez que ya estemos, ustedes tengan los documentos, podamos hacer la carga sin problema.
+- [09:14] Ya, buenísimo.
+- [09:15] ¿Ya?
+- [09:16] Así que, bueno, eso por el momento. Seguimos a la espera del contrato. Ya estamos casi listos ya con la salida productiva, la verdad. Yo lo veo súper, súper cercano. Bien. Tenemos pendiente eso entonces. Envíemos un documento con las observaciones. Ajustamos lo último que tenemos que ajustar. Y ahí María Jesús también valida si es que están los campos nuevos de la resolución 154 y si es que necesitan algo más.
+- [09:41] Ya.
+- [09:42] Bien.
+- [09:43] Bien.
+- [09:44] Así que eso, eso por el momento. No sé si hay alguna otra duda que tengamos que revisar.
+- [09:51] Al menos por mi parte no, yo teniendo ya listo y emitido los documentos con la observación y el ajuste de la guía de despacho, te mando un mensajito y te aviso.
+- [10:01] Ya, perfecto. Lo que te iba a comentar, Carlos, hay documentos que por ejemplo tú los mandas con fechas antiguas.
+- [10:10] Sí, sí.
+- [10:10] Esa es la fecha de emisión. Intentemos hacerlo con la fecha del día porque, por ejemplo, hay documentos que salen con esta. Por ejemplo, que están saliendo con que el timbre está fuera del rango permitido y esto es como un reparo.
+- [10:25] Entonces, para que tengamos un set de pruebas totalmente limpio, sin reparo, sin rechazo, lo ideal es que esto lo evitemos. Por ejemplo, este documento acá que es una guía de despacho salió sin ningún problema.
+- [10:36] Entonces las voy a generar emisiones actuales con fecha del día y esas te las dejo ahí como para tener el set de pruebas.
+- [10:46] Ya, perfecto. Estas pruebas igual María Jesús las tenemos que hacer en las dos empresas, en ALM y en AlmaWebExport. En ALM es lo mismo, esta imagen que está acá es completamente dinámico.
+- [11:04] Se va a mostrar el logo acorde al route con el cual ustedes trabajan, ¿bien? Así que es la misma representación para las dos empresas, salvo que en los documentos nacionales la razón social, el giro, los toma directamente del XML, ¿ya? Así que ahí, no sé si ustedes tienen un apartado, por ejemplo, para colocar esta información.
+- [11:25] Igual esta es una información que viaja en el XML, tiene que viajar, si no sería un rechazo, ¿ya? Así que bueno, igual de todas formas lo podemos ir validando, ¿bien?
+- [11:52] Pero por ejemplo ahí Pablo va a depender de, o sea, si yo estoy en AlmaWeb voy a poder emitir solamente documentos de AlmaWeb, ¿no me dan la opción de elegir ALM?
+- [12:00] Sí, claro. Lo que pasa es que es una información un poco más técnica. Este logo que está acá, acá hay dos imágenes, una de ALM Export y una de ALM. Si ustedes emiten por AlmaWeb, va a salir el logo de AlmaWeb.
+- [12:20] Ya. Si emiten por ALM, va a salir, en este caso, el logo de ALM. Sí. Es la misma representación gráfica para ambas empresas. Por lo que, si validan en este caso que falta algún dato, finalmente se va a mostrar en ambas empresas. Ah, perfecto. Ya. Y esto es lo que yo les comentaba. Por ejemplo, acá, esto es lo que va a salir finalmente en la parte alta, en los documentos nacionales, que serían estos de acá.
+- [12:48] Saldría, por ejemplo, en emisor Razón Social, aparecería, en este caso, AlmaWeb Export SPA. En el caso que sea LM, va a salir a LM, ¿cierto? Y en el giro, va a salir a exportación de fruta fresca y servicios de packing.
+- [13:08] Ya, ahí tendríamos un tema porque son distintos giros.
+- [13:12] Por eso yo le he comentado a Carlos si es que tienen un giro, si eso es configurable por empresa.
+- [13:20] Sí, debería ser configurable por empresa.
+- [13:22] Lo tenemos como parametrizado por cada una de ellas, pero tendría que revisar si es que creo que nos están enviando en el XML a la PIM.
+- [13:33] Ya. En el set de exportación, María Jesús, yo lo dejé fijo. Aquí va a aparecer solamente AlmaWebSport porque es la única empresa que trabaja con, en este caso, con exportación.
+- [13:43] Pero en el caso de los nacionales, yo lo dejé dinámico para que en el futuro no tengan que abrirnos tickets para hacer cambios de, en este caso, de razón social, por ejemplo, modificación de encabezado.
+- [13:57] Bien, esto está dinámico, entonces ustedes lo pueden manejar a lo que ustedes necesitan.
+- [14:03] Buenísimo.
+- [14:03] Bien, así que bueno, espero entonces el ejemplo con observaciones para yo trabajar en lo poquito que queda de la representación gráfica y ahí quedo atento en el caso que encuentres algún dato o María Jesús que esté faltando en los documentos.
+- [14:19] Ya, buenísimo, Pablo.
+- [14:22] Bien, así que eso, eso por el momento.
+- [14:26] Entonces la pelota queda en nosotros.
+- [14:29] Sí, un poquito, un poquito.
+- [14:32] Así que bueno, ahí queda la espera. Cualquier cosita, María Jesús, me puedes hablar por Instagram igual, Carlos. Bien. Así que eso.
+- [14:43] Ya, Pablo, muchas gracias.
+- [14:46] Bien, estimados.
+- [14:47] Muchas gracias, chicos.
+- [14:48] Muy buena tarde.
+- [14:50] Igual, hasta luego.
+- [14:51] Igual tú.
+- [14:52] Hasta luego. Chau, chau.
+- [14:53] Buenas vacaciones.
+- [14:55] Igual. Gracias.

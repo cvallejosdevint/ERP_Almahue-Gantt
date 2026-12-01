@@ -78,11 +78,12 @@ function validarRangoAlGuardar(cargo, todos, nivelRama, ramas = []) {
       return `El rango (${r}) debe ser menor que el del subordinado «${hijo.nombre}» (Rango ${rHijo}).`;
     }
   }
+  const esEmisor = r >= 3.999;
   const duplicado = todos.find(
     (c) => c.id !== cargo.id && mismaRama(c) && Math.abs(getRangoCargo(c) - r) < 0.001,
   );
-  if (duplicado) {
-    return `Ya existe «${duplicado.nombre}» con Rango ${r} en esta rama. Use un subrango (ej. ${r}.1) o otro número.`;
+  if (duplicado && !esEmisor) {
+    return `Ya existe «${duplicado.nombre}» con Rango ${r} en esta area. Use un subrango (ej. ${r}.1) o otro número.`;
   }
   return null;
 }
@@ -216,6 +217,27 @@ const todos = [ger, jef];
   assert.ok(!getRangoInfoLabel(2).includes('Gerencia'));
   assert.ok(!getRangoInfoLabel(3).includes('Jefatura'));
   console.log('PASS: labels solo número de rango');
+}
+
+// 7b) Dos R4 hermanos en la misma area: OK (emisores, no escala)
+{
+  const analista = {
+    id: 'A1',
+    nombre: 'Analista de Abastecimiento y Bodega',
+    rama: 'AGRICOLA',
+    rango: 4,
+    padreCargoId: 'J1',
+  };
+  const supervisor = {
+    id: 'S1',
+    nombre: 'Supervisor de Bodega',
+    rama: 'AGRICOLA',
+    rango: 4,
+    padreCargoId: 'J1',
+  };
+  const err = validarRangoAlGuardar(analista, [...todos, analista, supervisor], 2);
+  assert.equal(err, null, err);
+  console.log('PASS: dos emisores R4 en la misma area OK');
 }
 
 // 8) Usuario único por rama (simulación)

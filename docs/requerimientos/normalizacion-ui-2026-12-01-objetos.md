@@ -39,6 +39,8 @@ Mapear gaps al C padre.
 | Totales editables (descuento Emitir) | ya documentado | `CollapsibleRightPanel` (no C2) |
 | Historial / timeline | C10 | `HistorialDocumentoModal` / `EntityTraceTimeline`; tab Historial solo en `FichaContraparteModal` |
 | Adjuntos e items del documento | C4 | Mismos bloques en detalle y edicion; `AdjuntosDocumentoSection` en `formExtra` **below** |
+| Cabecera ficha solo lectura | C4 | `FichaCampo` + `FichaCampos` (misma tipografia que `Field`) |
+| Trigger select / input | C4/C5 | `control-tokens.ts` (`CONTROL_TRIGGER`, `DROPDOWN_PANEL`) |
 | Busqueda de catalogo | C3 | busqueda nativa DataTable; `SearchableSelect` en campos |
 | Filtro periodo global | C1 contexto | `PeriodoContableSelector` en Topbar; no repetir en pagina |
 | Error de query | C9 | `QueryErrorAlert` |
