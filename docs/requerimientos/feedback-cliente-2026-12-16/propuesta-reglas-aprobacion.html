@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Propuesta: reglas de tope (manual PDF) vs organigrama actual</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --paper: #fff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --line: #e7e5e4;
+      --brand: #1a4d2e;
+      --brand-2: #0f3d24;
+      --accent: #c45c26;
+      --warn: #fef3c7;
+      --ok: #dcfce7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 15px/1.45 "Segoe UI", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    header {
+      background: var(--brand);
+      color: #fff;
+      padding: 28px 32px 24px;
+    }
+    header h1 { margin: 0 0 6px; font-size: 22px; font-weight: 650; }
+    header p { margin: 0; opacity: .9; max-width: 72rem; }
+    main { max-width: 72rem; margin: 0 auto; padding: 24px 20px 64px; }
+    h2 { font-size: 17px; margin: 28px 0 10px; color: var(--brand-2); }
+    h3 { font-size: 14px; margin: 0 0 8px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 900px) { .grid2 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .hoy { border-top: 4px solid #a8a29e; }
+    .pdf { border-top: 4px solid var(--brand); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); text-align: left; padding: 7px 8px; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .tag { display: inline-block; font-size: 11px; font-weight: 650; padding: 2px 8px; border-radius: 999px; }
+    .tag-hoy { background: #e7e5e4; }
+    .tag-pdf { background: var(--ok); color: #14532d; }
+    ol.flujo { margin: 8px 0 0; padding-left: 18px; }
+    .mock {
+      background: #fafaf9;
+      border: 1px dashed #d6d3d1;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 13px;
+    }
+    .mock .bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .mock .btn { background: var(--brand); color: #fff; border: 0; border-radius: 999px; padding: 6px 12px; font-size: 12px; }
+    .mock input, .mock select {
+      width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; margin-top: 2px;
+    }
+    .mock label { display: block; font-size: 11px; color: var(--muted); margin-top: 8px; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; }
+    @media (max-width: 700px) { .cols { grid-template-columns: 1fr 1fr; } }
+    .aviso { background: var(--warn); border-radius: 8px; padding: 12px 14px; font-size: 14px; }
+    footer { color: var(--muted); font-size: 12px; margin-top: 28px; }
+    code { font-size: 12px; background: #f5f5f4; padding: 1px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Propuesta de reglas de tope (manual PDF)</h1>
+    <p>
+      Fuente: <em>Manual de creacion de usuarios, areas y aprobaciones</em> (10 paginas).
+      Principio del PDF: <strong>quien es</strong> (area y cargo), <strong>que puede</strong> (rol),
+      <strong>hasta cuanto</strong> (regla de tope) y <strong>segunda firma</strong> se configuran por separado.
+      Hoy el ERP mezcla “hasta cuanto” dentro del organigrama (tope en cada eslabon).
+    </p>
+  </header>
+  <main>
+    <p class="aviso">
+      Esto es una propuesta de pantalla, no codigo. El organigrama se queda para decir <strong>quien firma</strong>
+      (jefe, gerencia, backup). Los montos salen de una tabla de reglas. La matriz del PDF es ejemplo;
+      gerencia puede cambiar numeros, no el mecanismo. Carlos 17/12: usar 1M / 5M / 300M, OA 2M, pago 3M, ajuste 500k hasta nuevo aviso.
+    </p>
+
+    <h2>1. Que dice el PDF vs lo que hay hoy</h2>
+    <div class="grid2">
+      <div class="card hoy">
+        <h3><span class="tag tag-hoy">Hoy en el ERP</span></h3>
+        <p>Administracion &gt; Organigrama &amp; Aprobaciones. Cada cargo lleva <code>topeClp / topeUsd / topeCny</code> (y a veces tope por modulo). El motor arma la cadena recorriendo el arbol y comparando el monto del documento contra el tope del eslabon.</p>
+        <ul>
+          <li>El tope vive en la caja de la persona / cargo.</li>
+          <li>Cambiar un tope implica editar el organigrama.</li>
+          <li>No hay “rango desde-hasta” ni tipo de documento en esa caja.</li>
+          <li>La ficha de usuario mezcla visado con el eslabon.</li>
+        </ul>
+      </div>
+      <div class="card pdf">
+        <h3><span class="tag tag-pdf">Pedido del PDF</span></h3>
+        <p>“El tope no se guarda en la ficha del usuario, sino en la regla de aprobacion: tipo de documento + area + rango de monto.” Crear regla: Administracion &gt; Aprobaciones &gt; Reglas &gt; Nueva regla.</p>
+        <ul>
+          <li>Organigrama: jefe (1a firma), gerencia (2a), backup. Analistas no son cajas.</li>
+          <li>Montos en CLP neto de IVA; USD al observado del dia.</li>
+          <li>Si cambia un tope, se modifica <strong>una</strong> regla, no cada usuario.</li>
+          <li>Pestana Aprobaciones del usuario: <strong>solo lectura</strong>, calculada desde las reglas.</li>
+          <li>Admin del sistema no firma.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>2. Matriz de ejemplo del PDF (referencial)</h2>
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>Documento</th>
+            <th>Rango de monto</th>
+            <th>Aprobador 1</th>
+            <th>Aprobador 2</th>
+            <th>Aprobador 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Solicitud de compra</td>
+            <td>Cualquier monto</td>
+            <td>Jefe de area</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Orden de compra</td>
+            <td>$0 a $5.000.000</td>
+            <td>Jefe de area</td>
+            <td>Gerente de area</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Orden de compra</td>
+            <td>$5.000.001 a $300.000.000</td>
+            <td>Gerente de area</td>
+            <td>Gerente de Adm. y Finanzas</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Orden de compra</td>
+            <td>Mas de $300.000.000</td>
+            <td>Gerente de area</td>
+            <td>Gerente de Adm. y Finanzas</td>
+            <td>Gerente General</td>
+          </tr>
+          <tr>
+            <td>Orden de Aplicacion (OA)</td>
+            <td>Hasta $2.000.000</td>
+            <td>Jefe de Campo</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Orden de Aplicacion (OA)</td>
+            <td>Mas de $2.000.000</td>
+            <td>Jefe de Campo</td>
+            <td>Gerente Agricola</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Pago a proveedor</td>
+            <td>Hasta $3.000.000</td>
+            <td>Jefe de area</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Pago a proveedor</td>
+            <td>Mas de $3.000.000</td>
+            <td>Gerente de area</td>
+            <td>Gerente de Adm. y Finanzas</td>
+            <td>-</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin:10px 0 0;font-size:13px;color:var(--muted)">
+        El PDF tambien cubre nota de credito y ajuste de inventario (jefe hasta $500.000 en ajuste; gerencia como 2a firma).
+        Carlos 17/12: solicitud de compra = la OC; pago = el de tesoreria de hoy; NC tambien ventas; ajuste = movimiento de bodega que cambia plata.
+      </p>
+    </div>
+
+    <h2>3. Como quedarian las dos pantallas (propuesta)</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Organigrama (sin montos)</h3>
+        <div class="mock">
+          <div class="bar"><strong>Organigrama de areas</strong><span class="tag tag-pdf">Quien firma</span></div>
+          <p style="margin:0 0 8px;color:var(--muted)">Packing cuelga de Gerencia de Operaciones. Cajas: jefe, gerencia, backup 1 y 2. Sin campo de tope.</p>
+          <div class="cols">
+            <div class="card" style="padding:8px">Gerencia General<br><small>3a firma si aplica</small></div>
+            <div class="card" style="padding:8px">Gerencia Operaciones<br><small>2a firma</small></div>
+            <div class="card" style="padding:8px">Jefe Packing<br><small>1a firma</small></div>
+            <div class="card" style="padding:8px">Backup: Jefe Congelados</div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Nueva: Administracion &gt; Aprobaciones &gt; Reglas</h3>
+        <div class="mock">
+          <div class="bar"><strong>Nueva regla</strong><button class="btn" type="button">Guardar</button></div>
+          <div class="cols">
+            <label>Documento
+              <select><option>Orden de compra</option><option>OA</option><option>Pago</option><option>Nota de credito</option><option>Ajuste inventario</option></select>
+            </label>
+            <label>Area
+              <select><option>Todas</option><option>Packing</option><option>Bodega</option><option>Campo</option></select>
+            </label>
+            <label>Monto desde (CLP neto)
+              <input value="5000001" />
+            </label>
+            <label>Monto hasta (CLP neto)
+              <input value="300000000" />
+            </label>
+            <label>Aprobador 1 (cargo)
+              <select><option>Gerente de area</option></select>
+            </label>
+            <label>Aprobador 2 (cargo)
+              <select><option>Gerente de Adm. y Finanzas</option></select>
+            </label>
+            <label>Aprobador 3
+              <select><option>(vacio)</option><option>Gerente General</option></select>
+            </label>
+            <label>Moneda
+              <select><option>CLP (USD al observado)</option></select>
+            </label>
+          </div>
+          <p style="margin:10px 0 0;color:var(--muted)">El sistema rechaza un tope de gerente igual o menor al del jefe de la misma area (regla 6 del PDF).</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>4. Como arma la cadena un documento (sin elegir aprobador)</h2>
+    <div class="card">
+      <ol class="flujo">
+        <li>El analista crea la OC (no elige jefe). Quien crea no firma.</li>
+        <li>El motor busca la regla: documento = OC, area = Packing, monto neto en el rango.</li>
+        <li>Resuelve A1 / A2 / A3 contra el organigrama de esa area (titular del cargo, o subrogante si hay fechas, o backup si derivaron).</li>
+        <li>Bandeja secuencial: Pendiente 1/2, luego 2/2. Rechazo con comentario vuelve al creador y parte de cero.</li>
+        <li>Si cambia monto, proveedor, cuenta o centro de costo, vuelve a Pendiente y se recalcula la regla.</li>
+      </ol>
+    </div>
+
+    <h2>5. Que no entra en esta propuesta</h2>
+    <div class="card">
+      <ul>
+        <li>No se piden reportes otra vez en el organigrama (van en Control de aprobaciones).</li>
+        <li>Subrogancia en Mi perfil y Derivar a backup siguen pendientes de construir; el PDF los exige junto a las reglas.</li>
+        <li>No se reabre cotizacion ni cadena de OV (D11 / D4 vigentes).</li>
+      </ul>
+    </div>
+
+    <h2>6. Corte de implementacion (cuando se autorice codigo)</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>Ola</th><th>Que</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Modelo ReglaAprobacion (documento + area + desde/hasta + cargos A1/A2/A3). Quitar tope editable del organigrama (pasar a solo lectura heredada o esconder).</td></tr>
+          <tr><td>2</td><td>Semilla con la matriz del PDF. Pestana usuario solo lectura.</td></tr>
+          <tr><td>3</td><td>Motor: OC, OA, pago tesoreria, NC compras y ventas, ajuste de bodega.</td></tr>
+          <tr><td>4</td><td>Subrogancia + derivar + validacion gerente &gt; jefe.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>
+      Almahue ERP · propuesta 18/12/2026 · no reemplaza el codigo hasta que se autorice esta ola.
+      Caracteres: sin raya larga ni flecha Unicode.
+    </footer>
+  </main>
+</body>
+</html>
