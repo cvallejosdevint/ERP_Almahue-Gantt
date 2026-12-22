@@ -24,7 +24,7 @@ Fuente extra: [`docs/qa/resultados/2026-12-22-logs-comex-nc-nd-mari.md`](../qa/r
 |---|---|---|---|---|
 | **173** | `Rechazado` Alta. "No permite ingresar una observacion" | Feedback sheet (Emitir Factura) | En `EmitirDocumentoPage` hay textarea **Comentario** (`observaciones`), hint "GoSocket Observaciones / ExtraInfoDoc". Sale en paso 3, o antes si es EXPORTACION. Se manda en el payload. | **En revision.** El control existe con otro nombre y en el ultimo paso. No falta el campo. Retest con Mari/Fran: paso 3, label Comentario. Si piden el texto "Observacion", es UX. |
 | **174** | `Rechazado` Alta. Feedback: no llama el articulo del 110. Obs **vieja**: "se listan los items". | Fran 01/12 `[16:39]` + Mari PTT 12:21 | `aplicarOrigenErpCargado` copia `lineasNcONeto`. Si la FA no tiene `insumoId` (FLETE/SERVICIO Comex), el combo de catalogo queda vacio. NC 75 cargo SKU Cereza, no la linea origen. Al elegir origen, CodRef default **3** y `rebajarPrecioNcCodRef3` (x0.5). | **Abierto / a revisar.** No cerrar por la obs. Hereda texto/monto; no un producto maestro si el 110 no lo tenia. Fran tambien pidio editar texto de servicio. |
-| **175** | `Rechazado` Alta. "NC y ND emite el documento contrario" | Mari PTT 12:21 + sheet | `mapTipoDte` / `mapTipoDteErp`: NC export = **112**, ND export = **111**. Logs 21/12: NC 74 SII dice Credito; ND 64 dice Debito. PDF lo sirve GoSocket, no el ERP. | **En revision.** No hay swap 111/112 en I/O. Si el PDF se lee invertido, es representacion del partner (G-3) o se abrio el PDF del ND (2 min despues). |
+| **175** | `Rechazado` Alta. "NC y ND emite el documento contrario" | Mari PTT 12:21 + sheet | `mapTipoDte` / `mapTipoDteErp`: NC export = **112**, ND export = **111**. Logs 21/12: NC 74 SII dice Credito; ND 64 dice Debito. El visor local titula `tituloVisorPdfDte` (ya no "Factura"). El sello del PDF lo pinta GoSocket. | **Local cerrado 22/12.** I/O 112/111 correcto. Visor ERP: NC 61 dice 112. Sello GoSocket de ese PDF sigue en Debito: G-3 / partner, sin plantilla inventada. |
 
 **M-03 / M-04 (no estan en la sheet; salen del PTT):**
 
@@ -74,7 +74,7 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 |---|---|---|---|
 | **S-173** | Sheet fila 173 Alta | Emitir factura: no permite observacion | **En revision.** Campo "Comentario" = observaciones, paso 3. Retest. |
 | **S-174 / M-01 / V-1** | Sheet fila 174 Alta; Fran 01/12 `[16:39]`; Mari PTT 12:21 | NC: al elegir la factura 110 no trae el articulo (ni texto de servicio editable) | **Abierto.** Obs sheet = error anterior. No cerrado. |
-| **S-175 / M-02** | Sheet fila 175 Alta; Mari PTT 12:21 | NC/ND "emite el contrario" (PDF) | **En revision.** I/O 112/111 correcto. PDF partner / G-3. |
+| **S-175 / M-02** | Sheet fila 175 Alta; Mari PTT 12:21 | NC/ND "emite el contrario" (PDF) | **Local cerrado 22/12.** Visor ERP ya no dice Factura. Sello GoSocket sigue invertido (G-3). |
 | **S-01** | Sheet fila 1 Alta | Alta empresa: solo rut, razon, giro, direccion; opcional afecta/exenta | **Abierto.** Pedido de alcance (simplificar ficha), no crash. |
 | **S-05** | Sheet fila 5 Alta | Plantilla documentos: todos los tipos; guias con mas datos | **Abierto.** Alcance / plantilla. |
 | **S-07** | Sheet fila 7 Alta | Cambiar informacion de la vista de usuarios. REVISAR EN REUNION | **Abierto.** Cruza ficha 16/12 (RUT, telefono, cargo, jefe). |
@@ -139,7 +139,7 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 
 1. **S-174 / M-01** - NC/ND no hereda el articulo del 110 (a revisar; obs vieja no cuenta).
 2. **M-04** - Mitad de monto (CodRef 3 x0.5); evidencia ND 64.
-3. **S-175 / M-02** - PDF NC/ND invertido (I/O OK; representacion / G-3).
+3. **S-175 / M-02** - **Local cerrado 22/12.** Visor ERP titula 112/111. Sello PDF GoSocket sigue G-3.
 4. **M-03** - USD se ve en pesos.
 5. **M-07** o **C-2** - Cuentas: existencia vs consumo, y articulo ligado a cuenta.
 
