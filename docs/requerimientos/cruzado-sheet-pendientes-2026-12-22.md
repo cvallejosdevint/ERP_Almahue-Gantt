@@ -28,7 +28,7 @@ Fuente extra: [`docs/qa/resultados/2026-12-22-logs-comex-nc-nd-mari.md`](../qa/r
 
 **M-03 / M-04 (no estan en la sheet; salen del PTT):**
 
-- M-04 mitad 68k/34k: `rebajarPrecioNcCodRef3` factor 0.5. ND 64 = 34.000 (CodRef 3). NC CodRef 1 folio 74 **no** se partio.
+- M-04 mitad 68k/34k: **Local cerrado 22/12.** El wizard ya no llama `rebajarPrecioNcCodRef3`.
 - M-03 USD en pesos: **Local cerrado 22/12.** UI `fmtMontoSegunDocumento`. `montoOtraMoneda` persiste CLP (USD * TC) para OtraMoneda PESO CL.
 
 ---
@@ -73,7 +73,7 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 | Id | Origen | Pedido | Estado actual |
 |---|---|---|---|
 | **S-173** | Sheet fila 173 Alta | Emitir factura: no permite observacion | **En revision.** Campo "Comentario" = observaciones, paso 3. Retest. |
-| **S-174 / M-01 / V-1** | Sheet fila 174 Alta; Fran 01/12 `[16:39]`; Mari PTT 12:21 | NC: al elegir la factura 110 no trae el articulo (ni texto de servicio editable) | **Abierto.** Obs sheet = error anterior. No cerrado. |
+| **S-174 / M-01 / V-1** | Sheet fila 174 Alta; Fran 01/12 `[16:39]`; Mari PTT 12:21 | NC: al elegir la factura 110 no trae el articulo (ni texto de servicio editable) | **Local cerrado 22/12.** SERVICIO/FLETE heredan texto editable; PRODUCTO hereda catalogo. |
 | **S-175 / M-02** | Sheet fila 175 Alta; Mari PTT 12:21 | NC/ND "emite el contrario" (PDF) | **Local cerrado 22/12.** Visor ERP ya no dice Factura. Sello GoSocket sigue invertido (G-3). |
 | **S-01** | Sheet fila 1 Alta | Alta empresa: solo rut, razon, giro, direccion; opcional afecta/exenta | **Abierto.** Pedido de alcance (simplificar ficha), no crash. |
 | **S-05** | Sheet fila 5 Alta | Plantilla documentos: todos los tipos; guias con mas datos | **Abierto.** Alcance / plantilla. |
@@ -84,16 +84,16 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 | **S-39** | Sheet fila 39 Alta | Temporada: anular, no eliminar | **Abierto.** Misma familia que S-35 (hard delete vs inactivar). |
 | **S-43** | Sheet fila 43 Alta | No grabar banco sin cuenta y contabilizacion | **Abierto.** Validacion de ficha. |
 | **S-44** | Sheet fila 44 Alta | Cuentas bancarias no se traspasan entre empresas | **Abierto.** Alcance 16/12 (no es crash). Cruza C-1. |
-| **S-166** | Sheet fila 166 Alta | OV listado: monto solo CLP aunque la OV sea USD | **Abierto.** `OrdenVentaPage` usa `fmtCLP` en total. Cruza M-03 (no es el mismo arreglo). |
+| **S-166** | Sheet fila 166 Alta | OV listado: monto solo CLP aunque la OV sea USD | **Local cerrado 22/12.** Total por fila con `fmtMontoSegunDocumento`. |
 
 ### 2.2 PTT Mari 22/12 (no estan en la sheet)
 
 | Id | Origen | Pedido | Estado actual |
 |---|---|---|---|
 | **M-03** | PTT 12:21 | Ingresa USD y aparece en pesos | **Local cerrado 22/12.** Ficha/libro en USD nativo. Otra moneda = CLP. |
-| **M-04** | PTT 12:21 | NC 68.000 USD trae 34.000 | **Abierto.** `rebajarPrecioNcCodRef3` x0.5 (CodRef 3). |
+| **M-04** | PTT 12:21 | NC 68.000 USD trae 34.000 | **Local cerrado 22/12.** CodRef 3 ya no parte a 0.5; bloquea 100%. |
 | **M-06** | PTT 12:35 | Duda codigo familia 1-2-3 vs correlativo articulo | **Responder.** Carga uso codigo Agrosoft 8 d. Sin 4xx. |
-| **M-07** | PTT 12:58 | Cuenta Existencia insumo del alta vs consumo de bodega | **Abierto (acordar).** Maestro vs mapa por tipo de movimiento. |
+| **M-07** | PTT 12:58 | Cuenta Existencia insumo del alta vs consumo de bodega | **Local cerrado 22/12 (UI).** Alta = Cuenta de existencia. Consumo = mapa cierre bodega. Sin segundo campo ni ventaBajoCosto. |
 | **M-05** | PTT 12:33/12:58 | Cargar maestro ALM en ALM y AlmaWeb | **Cerrado** (179). No es hueco. |
 
 ### 2.3 Reuniones (sin fila sheet, o sheet ya no Rechazado)
@@ -110,7 +110,7 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 | **G-2** | 16/12 F-02 | Aviso 8 dias en listado de recepciones | **Abierto.** |
 | **G-3** | Mari 18/12 `[50:28]` | Todos los DTE + PDF antes de productivo | **Abierto.** Cruza S-175. |
 | **C-1** | 16/12 | Traspasar maestro: check, correlativo, Multiempresa | **Abierto.** |
-| **C-2** | Fran 18/12 `[55:57]` | Articulo ligado a cuenta | **Abierto.** Prioridad. La carga 179 no cierra esto. |
+| **C-2** | Fran 18/12 `[55:57]` | Articulo ligado a cuenta | **Local cerrado 22/12 (UI).** Alta exige cuenta de existencia; el articulo la lleva. Consumo sigue el mapa. |
 | **C-3** | Mari 18/12 `[03:14]` | Plantilla Excel cuentas desplazada (5 como 4) | **Abierto.** |
 | **C-4** | 18/12 `[10:14]` | CC tipo / especie / variedad / hectareas | **En revision.** Schema en prod 22/12; falta validar UI. |
 | **C-5** | 18/12 `[45:21]` | Codigo empresa 1/2/3 | **En revision.** `Empresa.codigo` en schema/prod; falta validar UI. |
@@ -137,10 +137,10 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 
 ## 3. Cinco huecos criticos (orden)
 
-1. **S-174 / M-01** - NC/ND no hereda el articulo del 110 (a revisar; obs vieja no cuenta).
-2. **M-04** - Mitad de monto (CodRef 3 x0.5); evidencia ND 64.
+1. **S-174 / M-01** - **Local cerrado 22/12.** Hereda texto/catalogo del origen.
+2. **M-04** - **Local cerrado 22/12.** CodRef 3 no parte el monto.
 3. **S-175 / M-02** - **Local cerrado 22/12.** Visor ERP titula 112/111. Sello PDF GoSocket sigue G-3.
 4. **M-03** - **Local cerrado 22/12.** USD nativo en UI; CLP en `montoOtraMoneda`.
-5. **M-07** o **C-2** - Cuentas: existencia vs consumo, y articulo ligado a cuenta.
+5. **M-07** o **C-2** - **Local cerrado 22/12 (UI).** Existencia en alta; consumo en mapa; articulo ligado a esa cuenta.
 
 No recargar el maestro 179. No reabrir D4/D11. No borrar EMP-3.
