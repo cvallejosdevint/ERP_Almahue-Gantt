@@ -218,7 +218,9 @@ module.exports = async function runPOrg0113(page, opts = {}) {
   }
 
   // --- P-ORG-08 selector destinatario ---
-  try {
+  // CORTE 2026-12: asume usuarios en eslabon organigrama. Cadena viva = Admin > Cadenas por rol.
+  record('P-ORG-08', 'SKIP', 'Cadena viva = rol (Admin > Cadenas). No usuarios en eslabon packing/organigrama.');
+  if (false) try {
     await login(page, 'bastian', BASE);
     await go('/compras/ordenes/nueva');
     await page.waitForTimeout(800);
@@ -239,7 +241,8 @@ module.exports = async function runPOrg0113(page, opts = {}) {
   }
 
   // --- P-ORG-09 cadenas distintas por modulo (API preview misma empresa) ---
-  try {
+  record('P-ORG-09', 'SKIP', 'Cadena viva = rol (Admin > Cadenas). Preview packing/rama ya no arma escala.');
+  if (false) try {
     await login(page, 'mj', BASE);
     const ramaComex = await findRamaId(page, /comercio exterior|comex/i);
     const ramaCtr = await findRamaId(page, /contratista/i);

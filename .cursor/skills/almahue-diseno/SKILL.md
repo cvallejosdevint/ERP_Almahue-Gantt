@@ -138,6 +138,15 @@ Una sola tipografia de cuerpo en tablas:
 - Codigos/folios: `font-mono` al mismo `text-sm` (no `text-xs` suelto ni italic salvo vacio «No asignada»).
 - No mezclar `text-[11px]` / `text-xs` en el cuerpo de la lista.
 
+## Menus flotantes (cadenas, combos, acciones)
+
+El menu o popover de un eslabon, fila o combo no puede:
+
+- quedar detras de otras cajas de la grilla
+- ensanchar la pagina ni forzar scroll horizontal
+
+Regla: renderizar en portal a `document.body` con `position: fixed` (mismo patron que `SearchableSelect` y `AccionConNombre`). El `overflow-x` / `overflow-auto` del canvas recorta un `absolute` interno: no lo uses para el menu. z-index encima del canvas (`zIndexAboveModalStack`). En cadenas: `EslabonMenuPortal`. No reestilar el grafo lineal (colores/cajas) para salir del recorte.
+
 ## Acciones de fila
 
 Una sola columna Acciones.
@@ -194,6 +203,7 @@ Recorrela en este orden y anota lo que no coincida. No des por bueno un bloque s
 8. Export PDF/Excel presente en listas (salvo excepcion documentada).
 9. Historial fuera de la ficha (modal/tab propio). Sin `formExtra` sidebar vacio.
 10. Tras el cambio, actualizar `normalizacion-ui-2026-12-01-inventario.md` (codigos D-*).
+11. Click en eslabon / fila / combo: el menu se ve entero, encima, sin scroll horizontal de pagina.
 
 Pruebas: Playwright (`almahue-playwright`), ventana completa, sin viewport chico. No Guardar / Pagar / Contabilizar / Emitir solo para la foto.
 

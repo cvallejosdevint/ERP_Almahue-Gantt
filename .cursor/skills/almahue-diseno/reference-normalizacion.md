@@ -29,6 +29,7 @@ Matriz historica: [`docs/requerimientos/matriz-ui-normalizacion-2026-11-04.md`](
 3. Lista = `DataTable` (filtros en `filterBarExtra`, chips en `toolbarExtra`).
 4. Modal: si >= 5 campos visibles usar densificacion Plan de cuentas; si < 4, max 2 columnas.
 5. Estados = `Badge`. Acciones = `RowActions`.
+   Menu de eslabon/fila/combo: portal `fixed` a body (`EslabonMenuPortal`); no `absolute` dentro de un canvas con overflow (queda detras y fuerza scroll horizontal).
 6. Sin banners sky/amber/emerald ni `className` emerald en `Button`. Aviso = `PageAviso` (C9) o `afterField` muted.
 7. Export PDF/Excel disponible en listados (pedido transversal).
 8. Click fila = detalle; edicion con «Editar datos». Parametrizacion: Activar/Desactivar + Editar + Eliminar.

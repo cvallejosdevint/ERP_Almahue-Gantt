@@ -1,0 +1,627 @@
+# Reunion Almahue 2026-12-18 13:15 (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: dos partes unidas (`Screen Recording 2026-12-18 131516.mp4` + `131847.mp4`).
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+## Parte 1
+
+Fuente: `Screen Recording 2026-12-18 131516.mp4` (inicio 13:15 Chile / 16:15 UTC, 4379s). Timestamps absolutos desde el inicio de la Parte 1.
+
+- [00:22] ¿Cómo están? Bien, ¿y tú? Bien, estábamos Mari, Fran y yo, ¿verdad? Sí. ¿Mario escucha? Sí, voy a escuchar a Mario. ¿Mario no? Ah, ok. ¿Cómo están? ¿Qué tal la semana? Pucha, ayer tuve, entre comillas, un día de descanso. ¿Entre comillas? Así que para mí es hoy el lunes. No, entre comillas nomás, porque igual lo usé para hacer trámites y aproveché de revisar algunas cositas de la página. Igual trabajaste.
+- [00:52] Sí, pero muy relajado.
+- [00:54] Ah, bueno, eso es lo bueno.
+- [00:57] Sí, eso es bueno.
+- [00:59] Oigan, ¿y vieron que Portomón le está ganando en cuanto a nivel de tornado?
+- [01:04] ¿En cuanto a tornado?
+- [01:05] Sí.
+- [01:05] Sí, que nos da el robo.
+- [01:09] Oye, pero súper fuerte, ¿y cómo fue allá?
+- [01:13] Lo que creo que son como casas de madera, por eso estaban diciendo que quedó mal la emperra.
+- [01:18] Ah, que son pencas.
+- [01:19] ¡Gracias por ver este video!
+- [01:51] Sí, ojalá que si pasa, que pase en un lado donde no hayan casas, no haya nada.
+- [01:56] Sí, que no haya ni animales.
+- [01:58] Sí, que te ríen.
+- [01:59] O la vida, el desierto, alguna cosa así.
+- [02:04] Ya, yo al menos estoy cotizando ya para hacer el container aquí en la casa, así que...
+- [02:09] Su bunker.
+- [02:10] Sí.
+- [02:14] Voy a aprovechar de compartir pantalla, para que vayamos viendo las cositas importantes.
+- [02:20] O no sé si quieren compartir pantalla ustedes para revisar.
+- [02:26] Voy a compartir pantalla.
+- [03:04] El nivel.
+- [03:06] Sí.
+- [03:07] Y en ayuda vi que era como que era otra planilla.
+- [03:11] Entonces no entendí.
+- [03:14] Ah, como que la planilla que está no está representando toda la información, está como desplazada.
+- [03:20] Claro.
+- [03:20] Entonces ahí no sé qué pude haber hecho mal, porque por lo que caché en la planilla solamente se baja hasta el código financiero.
+- [03:30] Y lo no imputable y el molo de gestión se parametrizan directamente en la página.
+- [03:37] Mmm, no viene en el Excel para poder parametrizarlo.
+- [03:41] No, y lo otro es que yo puse las cuentas 5, pero al momento de cargarlo me di cuenta que, por ejemplo, caja banco, que son puestas 5, las tiene como 4.
+- [03:52] Perfecto. María, ¿me podrías mandar el Excel que cargaste?
+- [03:56] Sí, te lo mando al estilo.
+- [04:01] Así, en base a ese lo cargo y...
+- [04:05] Mira, te lo voy a mandar por el grupo.
+- [04:07] Sí, dale nomás.
+- [04:12] Y ahí reviso uno, de que se cargue bien con el código, y dos, de que venga también la representación de la demás información que hace falta en la planilla.
+- [04:29] Mira, te voy a mandar los tres que hoy día cargué.
+- [04:32] Vale.
+- [04:35] Ya veo.
+- [04:45] Dándome cuenta.
+- [04:46] Ya veo.
+- [04:47] En elementos de costo, no tuve ningún problema.
+- [04:53] Genial.
+- [04:55] Sí, y en centro de costo...
+- [04:57] Ah, ya.
+- [04:59] Y en centro de costo lo iba a cargar.
+- [05:01] Bueno, igual lo cargué, pero solamente para probar.
+- [05:04] Pero igual necesitamos que el centro de costo tenga más información.
+- [05:07] Que es lo que me habías mostrado en la imagen del otro sistema, ¿verdad?
+- [05:11] Sí, sí. Ahora, no llenamos todo. Por ejemplo, para nosotros, lo que es variedad no es relevante.
+- [05:19] Y la hectárea tampoco, para la que es el mundo de la exportación.
+- [05:25] Pero para el mundo agrícola, la especie, la variedad y la hectárea son importantes.
+- [05:32] ¡Gracias por ver este video!
+- [06:02] Y eso es lo que funciona más o menos en las bases de datos.
+- [06:05] Ya, porque yo recuerdo que habíamos compartido los archivos de elementos de costo, centros de costo, y ahí salía la información de la hectárea, si era productivo o administrativo.
+- [06:17] Exacto, sí, por eso tenemos que discutirlo bien.
+- [06:18] Mira, lo que pasa es que a nivel de lo que está visualmente acá, hay mucha información que, por concepto más que nada, corresponde que viajen desde otra parametrización.
+- [06:29] Más que nada, ¿por qué? Porque, por ejemplo, acá al momento de crear un centro de costo, si te das cuenta, te piden la información de la empresa y viene con esta particularidad que viene con una lupita.
+- [06:41] Sí.
+- [06:42] Eso es porque esa información ustedes no la imputan desde acá. Ustedes la van a buscar a otra base de datos donde se imputó esa información.
+- [06:50] ¿Ya?
+- [06:50] ¿Ya? ¿Cuál es la idea de eso? Es que, por ejemplo, si necesitan crear diferentes centros de costos para una empresa, evitemos de que, por ejemplo, alguien escriba AlmaWeb con mayúscula, alguien escriba AlmaWeb con minúscula, alguien escriba AlmaWeb Service.
+- [07:05] ¿Ya? Entonces, hay harta parametrización que viene de otros lados, que eso es lo que tenemos que discutir. Por ejemplo, acá, bueno, esto es un ejemplo bien básico, pero es como más o menos para que se entienda cómo funciona la base de datos.
+- [07:16] Que en el caso actual que nosotros ya tenemos, por ejemplo, nosotros ya tenemos un lugar donde parametrizar la empresa como tal.
+- [07:24] Que en este caso, esta parte de acá, la primera columna que se llama ID, es una columna interna, que por lo general ustedes no la ven, que es para que el sistema la pueda identificar, y que ese por lo general es un código que va sumándose 1, 2, 3, 4, 5, 6, que es a nivel de sistema para organizar las tablas.
+- [07:44] Que por lo general ustedes no suelen verlo en el sistema. Si te das cuenta, por lo general la información que ustedes ven vendrían a ser como de la tabla B en adelante en empresas.
+- [07:52] Y actualmente nosotros estamos controlando el root y el nombre, pero nos faltaría este de acá, que vendría a ser el código de la empresa, que es importante agregarlo a la parametrización, porque así también tendríamos el código correlativo que habíamos hablado el otro día, que es de los centros de costo.
+- [08:09] Entonces ahí ya no tendríamos que inventarlo o, ponte tú en el caso de que se agreguen más empresas, de que obedezcan al orden que viene cada código con la empresa.
+- [08:19] Entonces ahí tenemos que tener de acuerdo desde dónde viene la información y a dónde viaja.
+- [08:23] Más que nada, por ejemplo, en el caso de mañana que alguien no vaya a ingresar un código de empresa que no existe.
+- [08:30] Entonces, por ejemplo, acá hice como la tabla que recopila la información del centro de costo, donde, por ejemplo, acá le puse como el nombre interno.
+- [08:39] Que vendría a ser, por ejemplo, el ID empresa, que se lo saca desde la tabla empresas, la columna ID es como la referencia y de ahí no trae el ID, por así decirlo, trae el dato del nombre, pero lo busca con su ID.
+- [08:55] Por ejemplo, acá en el caso del root, como ya viene el ID 01 y al lado viene el root, ya trae la información directamente del root y la empresa.
+- [09:04] Y así también, por ejemplo, con las especies, con el fondo. Entonces, si necesitan esa información, en cualquiera de las dos empresas, la idea es que tengamos un lugar donde parametrizarlo y que no sea un ingreso manual para que evitemos que haya duplicidad de datos, diferencias con mayúscula, minúscula, que alguien le vaya a agregar un punto.
+- [09:23] Y donde se nota casi siempre en estos casos que la información viene de otra base de datos es porque viene con una lupa para buscar.
+- [09:30] Ya, entiendo.
+- [09:32] Por ejemplo, nosotros ya, para crear el centro de costo, lo que vendría a ser la información de la empresa, ya la podríamos recopilar, solamente que en el mantenedor de empresa nos faltaría agregar el código.
+- [09:43] ¿Ya?
+- [09:45] Eso es como lo único que nos faltaría.
+- [09:47] Ya, entiendo.
+- [09:49] Entonces, por ejemplo, acá, del tipo de centro de costo, tendremos que tener un mantenedor para colocar el tipo.
+- [09:56] Tenemos que tener, por ejemplo, ya, de la empresa ya lo tenemos listo, ya va a estar ese mantenedor.
+- [10:01] Entonces, del fondo, me imagino que eso tendría que ver más con lo que vendría a ser la parte de ganadería. Entonces, me imagino que eso tendría que ser como una parametrización dentro de contratistas, ¿verdad?
+- [10:14] No, pero el fondo no es necesario.
+- [10:16] ¿Para ninguna empresa?
+- [10:18] No.
+- [10:19] Ya, perfecto. Entonces, el fondo lo descartamos.
+- [10:20] No, si lo que importa, sí, lo que importa es, por ejemplo, guiar el código de la empresa para hacer el código automático del centro de costo.
+- [10:29] Claro.
+- [10:30] O el ID de la empresa, ya. El centro de costo en sí, el nombre, aquí lo estoy viendo, lo que realmente usamos.
+- [10:45] Sí, dale, no hay problema.
+- [10:47] Así que se me pierde el... cuando entro a reuniones siempre se me pierde una página.
+- [10:56] Esa es mi vida diaria, ves que entro a reuniones y se me pierde todo.
+- [11:00] Ya mirá, necesitamos ya el tipo de centro de costo, si es productivo, administrativo, de inversión o cosecha.
+- [11:10] Bueno, ¿podrías dictar de nuevo? Productivo, administrativo, inversión, estarían los tres. Productivo, administrativo, de inversión.
+- [11:28] Esos son los tipos de centro de costo.
+- [11:31] Perfecto.
+- [11:32] Ya. Bueno, después la empresa, la empresa que la estamos creando.
+- [11:35] La especie, si es que es productivo, ¿a qué especie corresponde?
+- [11:45] Puede ser manzana, cereza, nectarín, ciruela.
+- [11:49] Y ahí, por ejemplo, eso ya también estamos parametrizando el tipo de fruta, si mal no me equivoco.
+- [11:57] Tendríamos que buscar dónde se parametriza para listarlo acá.
+- [12:00] Ya.
+- [12:01] Perfecto.
+- [12:02] Ya la variedad no importa.
+- [12:04] Ok.
+- [12:05] Ok. Bueno, para nosotros exportación no importa, pero yo creo que para un productivo sí importa.
+- [12:14] Igual podríamos dejarlo y que sea como un dato no...
+- [12:17] Sí, mejor, que tenga un mantenedor de variedades.
+- [12:21] Ya, perfecto. Y ese se lo dejamos como dato opcional, en caso de que no ocupe en toda la empresa.
+- [12:26] Sí, dato opcional. Y lo otro es la cantidad de hectáreas.
+- [12:30] Que no sé si esto... porque la ficha técnica en realidad no debería ser de ningún mantenedor,
+- [12:38] ¡Suscríbete al canal!
+- [13:08] Puedes poner cuáles sí son las que se usan, porque por ejemplo los que tienen lupa sí vienen de mantenedores.
+- [13:14] Claro, que de hecho el de unidad de medida ya lo tenemos en parametrización.
+- [13:20] Sí, lo tenemos. Está actualizado.
+- [13:22] Eso. Perfecto. Entonces, en ese caso, si gustas, podría dejar todos los datos que aparecen ahí y en una instancia más adelante, como cuando no son de estos datos con lupita, es súper fácil eliminarlo.
+- [13:34] Ya, perfecto. Y entonces lo único que teníamos que editar era el tipo de terreno, o quizás dejarlo, pero como para poder escribirlo.
+- [13:41] Que no venga de otro mantenedor.
+- [13:43] Claro.
+- [13:44] Ya, sí, perfecto, perfecto.
+- [13:47] Ya, buenísimo.
+- [13:51] Genial.
+- [13:53] ¿Qué otra cosita tenía aquí pendiente?
+- [13:58] Bueno, eso con el tema de cómo se registra la información, yo creo que ya nos va a servir mucho como van a agilizar varias conversaciones a futuro.
+- [14:05] Si tiene lupita en el sistema antiguo es porque viene de otro mantenedor.
+- [14:10] Y eso también hay que tener en consideración, como uno está codeando el sistema, lo tiene bien presente,
+- [14:19] de que si ya existe una parametrización o algún lugar donde se ingresa la información,
+- [14:24] para evitar la duplicidad hay que traer esa info que ya existe, a menos que, por ejemplo,
+- [14:29] No sé, necesitas una info que ya existe, pero necesitas un campo nuevo, en vez de agregarlo a, por ejemplo, a centro de costo, algo que ya viene de otro lado, se agrega en el mantenedor correspondiente y este trae la información solamente.
+- [14:42] Sí, eso mismo.
+- [14:45] Cachaitos, así no evitamos problemas de tipeo, mala información, etcétera, etcétera.
+- [14:53] Ya, buenísimo.
+- [14:54] Con respecto a lo que vendría a ser el organigrama, todavía no tengo lista la propuesta, he estado revisando el documento y yo creo que lo más rápido es tomar la versión anterior que había de los topes de aprobación y adaptarla a las solicitudes que hicieron.
+- [15:14] De hecho, en la página me adelanté un poquitito de trabajo y estoy compartiendo o no, no lo estoy compartiendo.
+- [15:22] Ahora, eh, no, es que justo estaba en la página, así que no me fijé, siempre hay como...
+- [15:26] Ahora sí.
+- [15:28] Ya.
+- [15:29] Que acá, aquí estoy en el local, acá que, mientras lo dejé aquí en administración,
+- [15:44] que en algún momento, que justo acá no me aparece, no, entonces no se aplicó, lo voy a dejar en el local.
+- [16:04] La aprobación, estoy seguro que lo había actualizado.
+- [16:06] La aprobación es. No sé si te aparece este nuevo módulo en administración.
+- [16:21] Deja verlo.
+- [16:22] Está bajito de organigrama.
+- [16:26] Sí.
+- [16:28] Ya, aquí dejé como la reportería que nos pidieron en el documento.
+- [16:36] Ya, buenísimo.
+- [16:38] Entonces hay harta información de que ya se está registrando, por ejemplo, las derivaciones y subrogancia es parte del sistema que se tiene que implementar con el antiguo sistema de aprobaciones,
+- [16:50] así que ahí no te va a aparecer data, eso tengo que actualizarlo en el otro sistema, pero ya, por ejemplo, con el modo demo dejé igual un poquitito de información de cómo se vería la reportería.
+- [17:02] Acá tengo una duda, porque dice cerca del tope, y por ejemplo, será una orden de compra que dice monto 8 millones, tope 5 millones.
+- [17:09] ¡Gracias por ver el video!
+- [17:43] ¿En el modo real?
+- [17:52] ¿En el modo real?
+- [17:54] Toda la razón.
+- [18:07] Bueno, esto es porque sí se pidió, claro, la orden de compra 003, tiene un monto de 8 millones y el tope es de 5 millones.
+- [18:17] Pero, claro, aquí debería estar mostrando a quién le debió pasar la información, no de cuánto se pasó del tope que tiene autorizado.
+- [18:26] O sea, aquí en vez de tener el porcentaje de tope debería ser solicitante, aprobador 1, aprobador 2.
+- [18:30] Porque en este caso debería haber tenido aprobador 2.
+- [19:04] Entonces, puse que estábamos en prueba porque la idea es que como ya estamos cargando la información real del sistema, ahora hagamos pruebas reales.
+- [19:12] Exacto.
+- [19:13] Ah, y lo otro que tenía duda es que, por ejemplo, yo he eliminado lo que estaba antes, por ejemplo, los centros de costo, los elementos de costo, las temporadas.
+- [19:24] Entonces, eso yo no sé cómo impacta en la información que ya había cargado.
+- [19:27] Mira, si por ejemplo, es como el mismo concepto de la lupita la verdad, si por ejemplo está eliminando algo que al momento de crear el formulario no busca información en otro lado, no debería afectar de ahí para abajo.
+- [19:43] Y como hicimos hace poco un borrado de la base de datos, lo más probable es que no hayan operaciones como proforma o algo que dependa, entonces el sistema por eso te ha permitido.
+- [19:54] Ya, porque nosotros igual habíamos hecho hartas pruebas de órdenes de venta con compras actuales en mi AlmaWeb. Entonces, eso yo creo que tiene que haber tenido algún cambio.
+- [20:08] Mira, voy a revisar, porque claro, si se realizaron cambios en los centros de costo, debería haber pasado la información. Voy a revisar la data que está, tanto las proformas, las órdenes de compra, a ver si es que hay alguna incongruencia y ahí actualizarlo.
+- [20:26] Y si, por ejemplo, encuentro alguna que no pueda actualizar, vemos si es que la eliminamos o la actualizamos por debajo.
+- [20:33] Porque como te había dicho, igual de momento estamos con datos pruebas, así que no...
+- [20:38] Mientras la data como importante, que vendría a ser como la de origen, como los centros de costo, elementos de costo, eso, esté correcta y la tengamos respaldada, realmente la base de datos siempre la podemos resetear.
+- [20:52] Mientras no pasemos como a productivo a casos reales.
+- [20:56] Así que en eso no habría problemas. Al menos yo creo que de aquí al martes más o menos tendría listo el sistema nuevo de... a las finales yo creo que va a quedar, el organigrama va a quedar, pero el organigrama va a quedar solamente para ver quién es el jefe de quién.
+- [21:15] Ya.
+- [21:45] de creación de usuarios, ¿cierto? Sí. Ya, igual, obviamente, yo me ayudé con ella. Sí. No soy tan creativa. Ya, ¿y qué pasó? Que encontré buena la idea de que al momento de crear el, al momento de crear el usuario, o sea, como el rol de la persona, en el rol se pusiera el tope, y en el rol también se pusieran las jefaturas como, como los backup, que en el rol se creara. Porque después, en caso de poder
+- [22:17] De que, no sé, la persona se ha reemplazado o cambia de rol, se modifica solamente su rol, pero no es como el usuario en sí.
+- [22:32] Al final, no es que María Jesús tenga el permiso, sino que lo tiene el jefe de contabilidad, sea quien sea el jefe.
+- [22:41] Perfecto. Entonces, en ese caso, más o menos como entendiéndolo, sería, primero tendría que crear lo que vendría a ser los...
+- [22:48] Porque cuando tú dices rol, ¿te refieres a la parte de acá de rol y permiso?
+- [22:55] No, a la parte de rol cuando yo, ese mismo, que por ejemplo yo creo el rol de analista contable, el rol de creador de orden de compra, el rol de jefatura contabilidad, el rol de jefatura control de gestión.
+- [23:10] Y ahí lo voy poniendo a que tiene acceso y a que no, ¿cierto?
+- [23:13] Claro, y ahí también, como estás definiendo roles, ahí también tendrías como saber qué persona tiene qué cargo y dónde se ubican los topes.
+- [23:24] Exacto, entonces aquí mismo en roles y permisos, poner el tope, si es que puede aprobar, el tope de aprobación, y aquí también adicionarle, si puede enviarle a otras jefaturas, órdenes de compra y seleccionar a cuáles.
+- [23:37] Entonces, el día de mañana, por ejemplo, la Fran ya no es analista contable y es, no sé, analista, jefe de contabilidad.
+- [23:53] Y llega otra persona analista contable y yo a esa persona le asigno solamente el rol y no tengo que andar cambiando por ser otra persona.
+- [24:02] Como que, en realidad, el cargo es el que manda.
+- [24:05] Sí, sí, me calza perfectamente.
+- [24:08] En ese caso, entonces, ya no ubicaríamos a las personas dentro de una cadena de aprobación, sino que serían los roles.
+- [24:16] Los roles.
+- [24:17] Y las personas van a tener roles asignados.
+- [24:20] Sí. Entonces, aquí yo voy a tener que hacer un cambio porque, por ejemplo, yo en vez de crear los roles así, voy a tener que crearlos como los cargos que existen en la oficina.
+- [24:30] Y ahí, irlos cruzando entre sí. Por ejemplo, la única persona que tiene como un rol más transversal es la Fran, que es la analista contable.
+- [24:37] Entonces, a ella yo le voy a tener que asignar otra jefatura, que va a ser jefatura cómics, jefatura logística, jefatura planificación, que ella le pueda enviar ordenes de compra en caso de ser backup.
+- [24:52] Claro. Y por ejemplo, en el caso de los backups, sí tengo una duda.
+- [25:00] ¿Ya?
+- [25:00] Porque como vamos a asignar roles, y estos roles los va a poder tener más de una persona, ¿cómo asignarías al rol un respaldo?
+- [25:10] ¿Cómo?
+- [25:11] ¿Por qué? Porque el respaldo me imagino que es más que nada en caso de que la persona no esté disponible, ¿verdad?
+- [25:17] Exacto.
+- [25:18] Vacaciones, licencia, etc.
+- [25:21] Sí.
+- [25:22] Ya. Entonces, en ese caso, el reemplazo, si me lo preguntas a mí, yo ahí lo haría en el usuario y no al rol.
+- [25:31] Ya, te entiendo.
+- [25:33] ¿Por qué? Porque así yo, si por ejemplo, si lo hago al rol, todas las personas que están dentro de ese rol van a caer en el reemplazo.
+- [25:40] Claro.
+- [25:40] En cambio, si lo hacemos directamente al usuario, la tenemos como un panel de suplencias, se configuraría ahí y afectaría solo a su usuario y en el periodo que yo le diga desde, hasta.
+- [25:53] Sí.
+- [25:55] Y ahí tendríamos, no nos generarían desórdenes lo que vendría a ser la propuesta que dijiste, que la encuentro súper buena, de que los topes vayan al rol.
+- [26:03] Sí, y lo otro que también salía importante, que por ejemplo, si en caso de que la Roxy, que es de insumo, ella siempre le va a pedir a José Tomás que la apruebe la orden de compra y que el jefe de abastecimiento.
+- [26:21] Claro.
+- [26:21] Entonces salía que ella me la podía enviar a mí, pero poniendo un comentario, que podía ser cierre de mes, como poniendo contingencia, y que quedaba el registro de que era por contingencia.
+- [26:37] Entonces, sí, no era necesario poner como un reemplazo.
+- [26:41] Como que el usuario que va a solicitar, igual de todas formas puede solicitar a alguien más.
+- [26:46] Claro, pero igual va a estar dentro de los backups del usuario.
+- [26:51] ¿Del rojo?
+- [26:52] Sí, sí, porque ahí, por ejemplo, yo lo veo más que nada que si, por ejemplo, aquí mismo, si por ejemplo tengo a alguien como analista contable, y arriba, por ejemplo, fuera el rango de aprobador, aprobador contable, por así decirlo.
+- [27:11] ¿Ya?
+- [27:11] En ese caso, a la persona no le va a salir un usuario, le van a salir los roles que están dentro de, o sea, las personas que están dentro del rol de aprobador de órdenes de compra.
+- [27:21] Pero por ejemplo, Carlos, consulta, ¿se podrá crear que en el rol, o en el, si tendría que ser el rol, salga como suplencia y uno pueda seleccionar jefe contable?
+- [27:34] Es que ahí, por ejemplo, si tienes, eh, a una persona no influye, pero si son varias, influye.
+- [27:40] Claro, claro. Por ejemplo, si tienes a tres personas en aprobador y el analista contable a ellos les va a pedir permiso, a él le deberían aparecer las tres personas disponibles para solicitar el permiso.
+- [27:53] Claro.
+- [27:53] Y ahí él podría seleccionar, pero ahí en caso de, no sé si es que por ejemplo, si igual estaría como un poquitito fuera de control, porque por ejemplo, si la persona le aparece tú y Mario y realmente tenía que pedírselo a ti y lo pidió sin querer a Mario, no sé si es que eso tendría alguna dificultad en sí, si lo ponemos en el mundo ideal, no debería ocurrir y esa persona debería seleccionarte a ti.
+- [28:21] Pero al darle la opción siempre va a estar la posibilidad de equivocarse, entonces ahí tengo la duda si es que a lo mejor igual es permisivo por rol.
+- [28:33] Pero por ejemplo, si lo hacemos por usuario, ¿cómo quedaría? Porque ahí quedaría como fijo que si la firma hace un orden de compra me caiga a mí.
+- [28:42] Eso estoy pensando, cómo ordenarlo, porque si cada persona tuviera un solo rol, no ocurriría eso, pero perdería el sentido de tener controles de rol.
+- [28:56] Que por cada uno de los usuarios se tenga que ganar un rol.
+- [29:00] Claro, porque actualmente no sirve porque somos una empresa chica, pero el día de mañana hay que pensar en grande.
+- [29:05] Exactamente. A nivel de lo que es micro, es fácil de controlarlo porque en algún punto, si es que no existen más personas con el mismo rol, va a ser un rol a cada usuario.
+- [29:18] Pero claro, si lo ponemos a nivel macro, si por ejemplo tenemos varios aprobadores de órdenes de compra, le dejaríamos al analista que va a solicitar la orden de compra, la aprobación, le dejaríamos la opción de que él seleccione, entonces ahí igual no...
+- [29:33] Es como está actualmente, que al final todos los que le aparecen ella puede seleccionar.
+- [29:40] Quizás ahí podríamos tener como una fusión, no sé si te suena como algo más justo, ¿por qué?
+- [29:49] Porque al fin y al cabo lo que vendría a ser organigrama yo lo pienso conservar solamente como para reportería saber a qué persona corresponde cada...
+- [30:00] Transcripción de reunión de ERP agrícola en español de Chile. No separes modismos.
+- [30:00] Transcripción de reunión de ERP agrícola en español de Chile. No separes modismos.
+- [30:01] Ànque jefe le corresponde a cada trabajador?
+- [30:03] Como que lo dejaría solamente como una guía para eso, pero nos podríamos aprovechar de que vamos a tener esa parametrización
+- [30:08] de saber quién es el jefe de cada persona y que uno puede tener más de un jefe para usarle el organigrama
+- [30:14] y que la primera opción que le aparezca sea el jefe...
+- [30:16] Mira, me leíste la mente, estaba pensando en lo mismo, pero no sabía que esto podía salir como automático
+- [30:22] el jefe, y cuando fuera opcional de cambiarlo que le aplicara un motivo.
+- [30:29] O sea, si por ejemplo a la Fran en vez de ella le caigo yo. O sea, automáticamente yo. Pero ella por X motivo tiene que seleccionar a Mario, que al momento de seleccionar a Mario tenga que poner el por qué.
+- [30:42] Claro, y ahí en ese caso, para que no le salgan todos los demás, sería que tú y Mario tengan el mismo rol.
+- [30:49] Exacto.
+- [30:50] Entonces ahí les saldría como las personas que están dentro del rol, pero seleccionado el jefe y la alternativa de los demás, y cuando sean los demás, con motivo.
+- [31:00] Sí, ahora, lo único que habría que tener ojo es que, por ejemplo, en el caso de que Abastecimiento, por X motivo, me pida a mí aprobar,
+- [31:07] Y aprobar, si yo no tengo el monto, que no se me vaya a mi jefatura, sino que se mantenga en la gerencia comercial.
+- [31:19] Ahí sí me dejaste un poco pillo, porque viéndolo así, a ver si es que me puedo ordenar un poquitito la idea con algo más visual.
+- [31:31] Al final yo estoy reemplazando solamente al cargo que está en mi jerarquía, pero no estoy reemplazando al que viene.
+- [31:36] Como para definirlo entonces un poquitito, aquí me va a ayudar de, no se burlen de mi mal pulso para dibujar líneas.
+- [32:01] Acá, al momento de crear, o sea, lo primero que se tendrían que crear serían en sí los roles.
+- [32:10] ¿Los roles por qué? Porque los roles nosotros vamos a colocar los topos que van a tener cada uno de estos, ¿verdad?
+- [32:15] Sí.
+- [32:17] Ya. Y ahí, por ejemplo, vamos a tener el rol de la persona que va a solicitar.
+- [32:27] El solicitante, y acá abajito vamos a tener el rol del aprobador.
+- [32:30] Y lo más probable es que también tengamos un rol de gerencia.
+- [32:37] Que este aprobador puede ser la jefatura, puede ser una jefatura, dos jefaturas, y ya este sería gerencia como el tope máximo, por así decirlo.
+- [32:45] ¿Ya?
+- [32:46] Entonces yo por ejemplo cuando creo un usuario, en este caso me voy a crear por ejemplo a mí, me va a pedir indicar a qué rol corresponde Carlos, ¿sí o sí?
+- [32:59] Claro.
+- [32:59] Entonces yo voy a decir que Carlos va a ser un solicitante y acá en el solicitante yo voy a tener que el solicitante debe pedir permiso al aprobador desde el tope cero.
+- [33:14] ¿Por qué? Porque dijimos que íbamos a controlar todas las solicitudes, ¿verdad?
+- [33:17] Sí.
+- [33:17] Y acá yo configuraría que el aprobador va a ir después, si le pasa de un monto de, por ejemplo, 10 millones, va a pasar a gerencia.
+- [33:27] ¿Sí?
+- [33:28] ¿Sí? Perfecto. Y acá dentro de, por ejemplo, estos solicitantes, perdón, dentro de los aprobadores, puede que esté, por ejemplo, vamos a tener a dos personas que en este caso serían las tuyas, Mario, ¿verdad?
+- [33:53] ¿Verdad? Sí. Y aparte, vamos a tener, vamos a ser parte del organigrama, donde en el organigrama yo salgo como el eslabón más bajo, después viene Mari y Mario, y después vendría gerencia, ¿verdad? Sí.
+- [34:16] En este caso, yo si solicito algo y sale que en el organigrama mi jefatura eres tú, me vas a salir tú y de manera opcional me va a salir Mario, ¿verdad?
+- [34:30] En este caso, ustedes tendrían los mismos topes de aprobación, solamente que yo tendría la opción de seleccionar a uno u otro.
+- [34:40] O sea, automáticamente te debería salir yo y en caso de urgencia tú podrías poder seleccionar a Mario.
+- [34:47] Y ponerle un motivo del por qué selecciona a Mario.
+- [34:51] Exacto, que sea el motivo. Porque ahí en caso de que fuese error, a ti te va a saltar que lo estás seleccionando mal.
+- [34:58] Exacto. Y ahí también tendríamos el doble check de que te está pidiendo sí o sí el motivo de que estás solicitando a alguien que no es tu jefatura.
+- [35:05] Entonces ahí también tendrías como el aviso.
+- [35:06] Y aquí tengo una duda con lo que dijiste, porque en este caso, si yo, por ejemplo, ya configuro los roles, ¿quién va a ser el siguiente que viene? Eso sería automático.
+- [35:17] Entonces, por ejemplo, si yo selecciono aquí, que voy a, yo como Carlos, como solicitante, a mi aprobador, que es Mari, o podría ser Mario, si yo excedo un monto va a pasar directamente a la gerencia,
+- [35:31] Pero en la gerencia, ahí está mi duda, en la gerencia pueden existir una o dos personas. Entonces, al momento de que el monto pase de ti o de Mario, que por ejemplo podría ser justo 10 millones, porque si elijo 9.999, va a pasar hasta ustedes y ahí va a quedar la aprobación.
+- [35:51] Exacto.
+- [35:52] Al momento de pasar el top y pasa gerencia, y por ejemplo en gerencia también existen dos personas, ¿a quién se lo tendría que solicitar?
+- [35:58] Ya, es que ese es el pero, porque en este caso, por ejemplo, nosotros pertenecemos a la misma gerencia, pero existe el caso que, por ejemplo, Insumos no pertenece a mi gerencia.
+- [36:15] Es que si yo apruebo como suplencia de José Tomás por X motivo, que nunca ha pasado, pero igual puede pasar.
+- [36:31] Bueno, la gerencia de él, por ejemplo, es Martín. Martín es gerente comercial. Entonces, en ese caso, si yo la apruebo, como segundo aprobador, no se debería ir a Agustín, se debería ir a Martín. Porque en sí, la persona que creó es comercial. ¿Se entiende?
+- [36:51] Sí. Yo creo que lo más justo...
+- [36:56] Es que no existe este...
+- [36:57] No, mira, yo creo que lo más justo es darle igual un poquitito de responsabilidad a la persona que va a ser aprobador, si es que pasa el monto a gerencia, que tenga que seleccionar a qué gerente le quiere pedir.
+- [37:14] Ah, perfecto, ya.
+- [37:17] Y así nos ahorraríamos al estar adivinando.
+- [37:20] Ya, buenísimo.
+- [37:21] Entonces, por ejemplo, si yo sigo la cadena normal, vamos a elegir el color azul para la cadena del bien.
+- [37:28] Por ejemplo, si yo selecciono como Carlos, paso como solicitante a los aprobadores, me va a preguntar a cuál de los dos yo te elijo a ti, por ejemplo.
+- [37:37] Y acá, si pasas de los 10 millones, tú vas a aprobar, porque tiene que pasar por tu aprobación, y a ti te va a salir para seleccionar de la gerencia,
+- [37:45] Si por ejemplo existe un usuario y otro usuario, ¿a cuál de los dos quieres solicitarle su aprobación de eso?
+- [37:52] Ya.
+- [37:54] ¿Sí?
+- [37:55] Y si por ejemplo en caso de que te lo rechace el 2, porque te equivocaste, te va a dar cuenta de inmediato, ah, y va a tener que rehacer la solicitud al 1.
+- [38:03] Sí, está bueno. Una vez que esto esté operativo me tenéis que pasar todas las facturas a mí.
+- [38:11] Todas. Ya no hay seleccionar a Agustín.
+- [38:13] Y eso solamente si es que te pasas del tope, porque si no te pasas del tope, tú apruebas y va a quedar listo.
+- [38:24] Exacto.
+- [38:25] ¿Te parece que lo dejemos así?
+- [38:27] Sí, me parece.
+- [38:28] Entonces ahí nos basaríamos en el organigrama, porque si por ejemplo yo te pido algo a ti, tú tendrías que pasarlo a alguien, ya sea de un rol que sigue o de los que están arriba del organigrama, por así decirlo, de ti.
+- [38:40] Claro, o sea, en mi caso, en los casos de jefatura no quedaría estandarizado quién es su jefe, quién es su gerencia.
+- [38:47] Te va a aparecer, por ejemplo, si estás en el organigrama, te va a salir como su gerencia el que sigue en el organigrama, pero va a poder seleccionar a cualquier gerencia.
+- [38:55] Ya, te entiendo. No, sí, está bien.
+- [38:58] Por ejemplo, si tenemos de material que es yo, y es menos de 10 millones, y generalmente se lo tiran a Agustín.
+- [39:06] Es que ella va a tener que soltar la mano, ¿no? Pues si tenemos la proforma.
+- [39:09] ¿Sí? Tiene que ser un interno.
+- [39:39] Exacto, o sea, te va a salir si es que, por ejemplo, esto va a pasar un tope mayor, uno, te va a decir esto pasa sobre mí, y dos, tengo que pedirle a alguien de gerencia que me lo apruebe, va a ser como súper alarmante.
+- [39:51] Sí, está bien.
+- [39:52] ¡Gracias!
+- [40:22] Ah, orden de rol y todo. ¿Te sirve que yo elimine y vaya creando los roles?
+- [40:30] Sí, sí, sí, porque los roles al fin y al cabo van a ser como la base para saber quién va a quién.
+- [40:38] Así que por mientras puedes definir como todos los roles, dejándole el acceso que va a tener a cada página,
+- [40:43] y cuando ya lo tengas más o menos como listo, ese lo respaldamos ante cualquier eventualidad,
+- [40:47] y ahí vemos si es que borramos la base de datos y cargo de nuevo con el nuevo sistema,
+- [40:51] Pero eso lo podría ir avanzando y cuando ya tengas como un estado estable, lo respaldamos y lo dejamos de ahí en adelante para las siguientes modificaciones también.
+- [41:03] ¿Qué más? ¿Qué más?
+- [41:08] Lo que yo estaba viendo los usuarios, por ejemplo, el bastión todavía me sale.
+- [41:13] Ah, sí, ese no lo he eliminado.
+- [41:17] Sí, es acusete.
+- [41:19] Lo vamos a eliminar de inmediato, de hecho.
+- [41:22] De hecho, yo creo que deberíamos como eliminar todos los que existen y volver a crearlos de nuevo.
+- [41:26] ¿Cuáles dejo que son seguros? Sí o sí que tú y Franco, ¿cierto?
+- [41:31] Sí. Sí porque al final nosotros estamos haciendo las pruebas. Lo que sí, con la nueva actualización de los roles y permisos y usuarios, ahí va a cambiar como la información que tenemos que rellenar.
+- [41:50] Porque ahí tendría que incluir los topes, como que va a cambiar un poco la creación de los usuarios.
+- [41:58] Exacto.
+- [41:58] Hay, por ejemplo, lo que podríamos hacer, como tú llamabas, tener configurados los roles y eso lo vamos a utilizar. También podríamos generar los usuarios y quizás, por mientras que no lo tengo como implementado en el sistema, me podrías dejar en un Excel como esa información y yo después me encargo de pasarlo por debajo para no tenerte como a espera de esta implementación.
+- [42:24] Ya, entonces habría que eliminar actualmente roles y usuarios y dejaros solamente a la frena y a mí.
+- [42:31] Los roles también, los borro y...
+- [42:34] Los roles, dejaré los roles.
+- [42:36] Por mientras, como para que puedan hacer las pruebas, las podría dejar a las dos con el rol de administrador para que no tengan problemas de acceso y puedan probar con las dos cuentas.
+- [42:45] Claro, o sea, es que, por ejemplo, el rol de analista contable y el rol de administrador, que creo que el que yo tengo, hay que dejarlo.
+- [42:55] Ya, ya.
+- [42:56] Habría que eliminar a aprobador, órdenes de compra, creador, y esos roles al final van a pasar a ser los cargos.
+- [43:03] Claro.
+- [43:03] Sí.
+- [43:04] Bien, mira, lo que voy a hacer, te voy a dejar como dos roles, por mientras, como bien, como por defecto, donde uno va a ser solicitante y otro va a ser aprobador, pero van a ser solicitante y aprobador de todos los conceptos para que puedan usar estas dos cuentas para aprobar en todos los módulos.
+- [43:23] Ya.
+- [43:24] Cosa de que la FRAN tenga siempre los permisos para solicitante y tú puedas aprobarlo.
+- [43:28] Ya.
+- [43:30] Perfecto.
+- [43:38] ¿No saben el rol? Igual podríamos mantener analista, contable y administrador, pues esos son los roles que tenemos actualmente.
+- [43:44] Ya, perfecto. Analista, contable y administrador, ¿verdad?
+- [44:02] Administrador. Lo demás va a juego.
+- [44:20] ¡Ah, me dejó eliminarlo!
+- [44:22] ¿Lo eliminó?
+- [44:25] Mira, yo voy a eliminar los usuarios que son más. Eso lo voy a hacer aquí por debajo en el sistema, que eso estaba haciendo ahora.
+- [44:37] Ya, estaríamos ahí con los roles. Queda analista, contable y administrador.
+- [44:40] Entonces, lo que sería como la próxima semana y lo que resta del día de hoy, me voy a dedicar a uno, dejar la parametrización como habíamos conversado, también dejar activos estos traspasos de información de los formularios con Lupita que salían en el Agrosoft, también lo voy a dejar intercalado.
+- [45:10] A la empresa, mira, de momento le voy a agregar el campo de código, pero lo voy a dejar como 1 y 2, o 1 y 2 o 3, creo que tenemos 3 empresas, ¿verdad?
+- [45:19] Tenemos 3 empresas.
+- [45:21] Sí, ya, entonces voy a dejar ALM como 1, AlmaWeb como 2 y la Agrícola como 3.
+- [45:27] De todas formas, en caso de que se necesite regularizar después, es súper fácil para que quede como lo tenían en el sistema anterior.
+- [45:33] Lo voy a dejar así, bien estándar por mientras, y fijarme también de que viajen los códigos a la parametrización.
+- [45:42] Ya.
+- [45:43] Teniendo eso, que yo creo que es lo más rapidito que puedo sacar, me pongo de lleno a sacar este nuevo sistema de aprobaciones donde los roles van a definir las escalas,
+- [45:54] Y la idea es que nos juntemos para que igual hagamos una prueba y una revisada en vivo
+- [46:00] para ver si es que a lo mejor hay algún ajuste o algo que se nos escapó dentro de esta parametrización nueva.
+- [46:08] Ya.
+- [46:09] De hecho, bueno, la próxima semana...
+- [46:19] No, ya empiezan las últimas dos semanas del año.
+- [46:22] Sí.
+- [46:25] Ay, Dios, qué horrible este año, qué terrible.
+- [46:28] Sí.
+- [46:31] Miren, yo creo...
+- [46:31] De hecho, yo hoy día pensaba que estábamos en enero, no sé por qué.
+- [46:35] ¡Suscríbete!
+- [47:21] Hasta el momento, para la próxima semana, el lunes de contingencia, así que el lunes no se considera.
+- [47:32] Marte y miércoles estaría con disponibilidad.
+- [47:35] Ya, déjame ver cómo va el lunes y ahí cuadramos bien qué día.
+- [47:40] Ya, porque de hecho, bueno, martes solamente en la tarde.
+- [47:45] Ya, ya, sí, sí, totalmente en la tarde.
+- [47:49] Y miércoles puede ser mañana y tarde.
+- [48:19] Comunidad, cómo funciona, si es que está funcionando bien todo lo que vendría a ser el módulo activo fijo, de compras, ventas, insumos.
+- [48:26] Hasta el momento ha funcionado bien, pero el tema, yo creo que cuando cambiamos el orden va a ser como más amigable.
+- [48:35] Eso mismo, porque me acuerdo que me habían dicho de que había muchos submenús y varios que se podían fusionar.
+- [48:41] Sí, de hecho, me sigue pasando que no sé cuál afrán solicita una aprobación de orden de compra, entonces yo me voy a orden de compra y no, pues me tengo que ir a aprobación de orden de compra. Entonces, como a mí me aparecen todos los módulos, ahí me confundo un poco, porque igual he hecho las pruebas con el usuario de la afrán y con el mío.
+- [49:01] Claro, claro, ahí por ejemplo quizás lo que podríamos hacer, no eliminar el módulo de aprobaciones, pero que por último en órdenes de compra te salga como un aviso de que tienes una aprobación pendiente en el otro módulo, como accesos directos por último.
+- [49:18] Ah, claro, ahí vamos viendo, bueno ahí te voy a ir comentando cuando volvamos a las pruebas.
+- [49:25] Sí, y por ejemplo, hoy día, esos ajustes chiquititos, los podría revisar en el momento y haciéndolos súper rápido, así que esos también los podríamos dejar así cuando pille una cosita chiquitita.
+- [49:36] Ya.
+- [49:36] Lo vemos por WhatsApp, me avisa, lo corrijo, te aviso y probamos el tiro, esos ajustes también los podemos hacer súper rapidito.
+- [49:42] Ya, bacán.
+- [49:43] Y ahí no es cativar en qué tipo de ajustes, porque por ejemplo, si es algo muy complejo, te aviso de inmediato que eso tenemos que verlo con más tiempo, o si es un ajuste chiquitito, se puede ver rápido, también lo podemos ver.
+- [49:55] Pero eso, y bueno, no he podido conversar con el Sergio, yo creo que ya, porque no hablamos el tema de cuándo íbamos a ir como tal,
+- [50:07] y ya estas últimas dos semanas yo creo que es imposible, así que ahí tampoco para que sientan presión por eso.
+- [50:12] Ya, ya sé, ahora ya está hablando punto por punto el tema de la parametrización, para ir cargando la información que realmente tenemos en el sistema,
+- [50:21] Y ya con eso empezar de nuevo las pruebas para poder seleccionar bien, hacer bien las selecciones de las órdenes de compra.
+- [50:28] Bacán. Ah, y lo otro, Mari, que también tenemos que tenerlo como relativamente listo luego, es realizar emisiones de todos los tipos de DTE en el mismo RP y revisar de que uno se esté enviando bien la información en el PDF y de que en todas quede la representación visual bien aplicada.
+- [50:51] Para que lo podamos reportar a GoSocket en caso de...
+- [50:54] Sí, de hecho debería tenerlo antes del martes o...
+- [50:58] Sí, así que lo ideal es que igual vayamos viendo esas pruebas y en caso de que tengas también cualquier tipo de falla con eso, me manda un WhatsApp y lo vamos revisando de inmediato para que salgamos luego de eso.
+- [51:08] Más que nada para que después no tengamos problemas, porque lo que dijo Pablo de que las representaciones gráficas solamente se modifican antes de productivo, para que no tengamos problemas después.
+- [51:16] Pero por ejemplo acá, yo en el ERP, ya por ejemplo quiero emitir una venta, al final en la orden de venta nomás yo pongo la información porque en emitir DTE, selecciona y listo.
+- [51:35] Exacto, si, había quedado parametrizado en algún punto de que si o si las facturaciones se iban a generar desde una orden de venta.
+- [51:43] Si, no, si está bien.
+- [51:44] Así que ahí tendríamos que generar una orden de venta, después en emitir DTE te va a aparecer la orden de venta y ahí habría que darle facturar y ahí debería traerte la representación gráfica del PDF que te debería caer en el libro de ventas.
+- [52:00] Como esas pruebas ir revisando.
+- [52:02] Yo creo que le voy a dar impetu a lo que es exportación porque ahí te piden más datos.
+- [52:07] Sí, de hecho importación y guía de despacho son las más cototas por así decirlo.
+- [52:12] Sí, ya, voy a hacer las pruebas.
+- [52:45] Pablo ya no habría sido reportado, así que a ver si he pillado algo. De verdad hay que darle como prioridad, como tú dices, a las de exportación y a las guías de despacho.
+- [52:53] Sí, entonces, por mi parte, estaría pendiente la emisión de los DTE, la creación de los roles.
+- [53:00] Sí.
+- [53:01] ¿Cómo urgente? ¿Y qué más?
+- [53:06] En este momento no recuerdo nada, pero en caso de que me acuerde algo, ahí te aviso también por WhatsApp.
+- [53:12] Ya, entonces le voy a dar la emisión de los DTE y la creación de roles.
+- [53:17] Y voy a ver también, porque ahora que vi el módulo de AlmaWeb, que tenemos la carga de la emisión de orden de venta del Excel de Comex.
+- [53:25] Entonces voy a darle una vuelta ahí para que eso también quede listo.
+- [53:28] Sí, de hecho, de ese Excel creo que no teníamos el ejemplo para poder cargarlo.
+- [53:33] Estaba como el botón de carga, pero estaba como visualmente solamente ahí en el sistema.
+- [53:39] Pero ese lo teníamos que crear porque se hacía como de dos Excel, por lo que recuerdo.
+- [53:44] Entonces había que crear como la planilla.
+- [53:45] Ya, sí, sí, sí, eso era. Entonces teniendo la planilla me la mandas y yo la implemento para poder realizar la carga.
+- [53:52] Ya. Esto es como urgente, ¿cómo fue?
+- [53:58] Ah, consulta Carlos. Lo que pasa es que hoy tenemos un tema que cuando estamos en temporada,
+- [54:09] como caen como cinco facturas por contenedor, de las cuales tres son como muy automatizables,
+- [54:16] ¿Existe la opción de que también tengamos como una carga masiva para poder emitir órdenes de compra?
+- [54:31] Sí, sí, yo creo que podríamos hacerlo, porque al fin y al cabo es un Excel con todos los campos que podría tener una orden de compra.
+- [54:38] Exacto, porque al final, por ejemplo, de las 400 que caen en el mes, 300 son iguales.
+- [54:44] ¿Y de esas, por ejemplo, vienen con varias líneas cada una?
+- [54:47] No, de hecho es una cuenta, o sea, es un artículo, un elemento de costo, un centro de costo, y lo que habría que agregarle sería el número de factura.
+- [54:59] Mucho más fácil si es solamente DA1.
+- [55:02] Sí, es DA1, es todo DA1.
+- [55:04] Mira, si siempre van a ser DA1 y me lo confirmas, ¿puedo generar el módulo de carga masiva?
+- [55:11] Ya, no, te confirmo que te da uno porque la idea de la orden de compra masiva es que sean las que son realmente, en realidad, como, claro, que son iguales.
+- [55:23] Ahora, si hay que, obviamente, ponerle más información, se tiene que hacer manual, ¿no?
+- [55:28] Sí, sí, yo creo que sí se podría, Mario, porque lo que me complicaba de eso era que fueran con más de una línea de cómo se podría hacer el Excel,
+- [55:39] Pero si viene solamente cada una con su propia línea de detalle y no más, está facilito.
+- [55:46] Sí. Y lo otro que vamos a tener que ver, que voy a revisar ahora, que hablamos de artículos, es la parametrización de los artículos.
+- [55:55] Ya. ¿Falta info?
+- [55:57] Sí. Lo que pasa es que teníamos el problema de que actualmente no podemos asociar el artículo a la cuenta contable.
+- [56:04] Sí.
+- [56:05] ¿Cómo descargar esa información?
+- [56:07] No sé si existirá quizás la forma de hacer la carga de artículos relacionada a la cuenta contable.
+- [56:16] ¿La carga de artículos relacionada a la cuenta contable?
+- [56:20] Igual eso no lo he revisado.
+- [56:24] ¿Tú te refieres como a hacer el consumo de la existencia? Me perdí.
+- [56:30] No, lo que pasa es que cuando nosotros hacemos una orden de compra,
+- [56:34] Proveedor, dentro de la orden de compra, ya te pide el proveedor, te pide el giro, la dirección, ya perfecto, tipo de servicio, y acá tenemos un tema, que por ejemplo, cuando nosotros emitimos la orden de compra,
+- [57:00] Ahora, nosotras no seleccionamos la cuenta contable, seleccionamos el artículo, que es como una subcuenta contable.
+- [57:10] ¿Y el artículo tiene cuentas contables?
+- [57:13] Lo que pasa es que el artículo está asociado a una cuenta contable, pero pueden haber 10 artículos diferentes para una cuenta contable.
+- [57:23] Ese es el fin del artículo. Que pueda agregar valor en el detalle de lo que estamos comprando, pero sin afectar el plan de cuenta.
+- [57:33] Ya. ¿Faltaría entonces un mantenedor para poder asociarlos?
+- [57:42] Faltaría un mantenedor de artículo, porque ahora que vi la orden de compra, claro, pues la orden de compra como la estábamos haciendo como prueba nomás, no nos fijábamos que imputábamos.
+- [57:51] Entonces, nosotros no imputamos la cuenta contable, nosotros imputamos el artículo. ¿Por qué? Porque, por ejemplo, supongamos que la cuenta contable es flete.
+- [58:05] Pero el artículo puede ser flete materia prima, flete envase, flete contenedores, flete X.
+- [58:17] Entonces el artículo nos entrega un detalle de lo que realmente estamos computando,
+- [58:21] pero en el plan de cuentas nos agrupa todos esos artículos en flete.
+- [58:27] Ah, ya, entonces me imagino que el plan de cuentas es como el general y el otro el detalle solamente.
+- [58:31] Exacto. Entonces la idea es que en el mantenedor de artículos nosotros podamos seleccionar la cuenta contable y ahí mismo agregar el artículo. Que todo artículo esté relacionado a la cuenta contable.
+- [58:44] Sí, sí. Ya, sí, sí. Déjame validar más o menos cuánto me tardaría en aplicar eso. Yo igual lo dejaría como prioridad, sí.
+- [58:53] Sí, es prioridad.
+- [58:55] Ya, perfecto, perfecto. Déjame ver cómo me va aplicando eso. Eso sí, no sé si es que tengo un ejemplo visual que no estoy viendo su pantalla.
+- [59:08] Ah, perdón.
+- [59:09] No lo estaba imaginando todo.
+- [59:11] Ahora se desvaneció la reunión.
+- [59:14] ¿Ya ahí estamos?
+- [59:19] Ahí sí.
+- [59:21] Ya. Por ejemplo acá, nosotros la orden de compra, acá en vez de seleccionar la cuenta, seleccionamos el artículo.
+- [59:30] Vale. Y el artículo, ya como viene con su detalle de que pertenece a una cuenta, se hereda automáticamente.
+- [59:42] Sí.
+- [59:46] Perfecto. Y ese módulo, al fin y al cabo lo que haría sería la asociación de un artículo a la cuenta contable, ¿verdad?
+- [59:56] Sí, el artículo a la cuenta contable.
+- [59:58] Y una cuenta contable puede tener...
+- [01:00:00] Muchos artículos. Sí. Perfecto. Y como tú me dijiste, solamente el fin es detallar qué es lo que se va a hacer en ese movimiento, por así decirlo.
+- [01:00:11] Sí, es como un detalle de la cuenta contable. En el artículo, ¿qué información se guarda aparte del nombre y la cuenta contable a la que pertenece? ¿Alguna descripción?
+- [01:00:23] El código y el nombre. Código y nombre. Sí.
+- [01:00:28] Déjame ver algo.
+- [01:00:52] Ya, por ejemplo, acá nosotros seleccionamos qué estamos comprando.
+- [01:00:57] Ya.
+- [01:00:58] Y en el artículo me sale, por ejemplo, me sale servicios de reparación de activos, reparación de vehículos.
+- [01:01:06] Dame un segundo, Carlos, ¿sí?
+- [01:01:09] Estamos con tu amigo, Carlos.
+- [01:01:14] No, porque estamos viendo el RP.
+- [01:01:16] Ah, ya.
+- [01:01:17] ¿Pero qué necesitas?
+- [01:01:17] No, le voy a apuntar acá.
+- [01:01:19] Aquí no te sirve de nada mi cliente.
+- [01:01:21] Te lo puedo ir pasando sin cliente.
+- [01:01:22] ¿Y dónde saben a qué cuenta contable pertenece ese artículo?
+- [01:01:52] Eso es lo que actualmente no nos sale. Pero cuando nosotros creamos el artículo, nos pide seleccionar la cuenta contable en la que va.
+- [01:02:02] Ah, te preguntaba más que nada, para que en el momento de que en el RP le coloques el artículo, te salga el apellido de a qué cuenta contable pertenece.
+- [01:02:10] Lo ideal es que, por ejemplo, si en el RP nosotros estamos seleccionando acá un artículo, o la cuenta nos salga aquí, por ejemplo, al tiro, ¿a qué artículos puedo seleccionar?
+- [01:02:22] Yo creo que eso es mejor. Primero seleccionar la cuenta y después, en base a esa cuenta, seleccionar a qué artículo.
+- [01:02:28] Sí, y que sea un filtro en la cuenta contable.
+- [01:02:32] Sí, sí, eso mismo estaba pensando.
+- [01:02:35] Y ahí, por ejemplo, en ese formulario que estaba en el otro sistema, vi también que tenían el tema de familia, subfamilia. Eso no aplicaría, ¿verdad?
+- [01:02:44] O sea, acá aplica.
+- [01:02:47] ¿Por qué? ¿Te acuerdas que teníamos también la parametrización de familia y subfamilia?
+- [01:02:50] Sí.
+- [01:02:52] Ya, entonces al momento de crear el artículo también tiene que tener relación con la familia o la subfamilia.
+- [01:02:58] Sí.
+- [01:03:00] Perfecto, tiene el código.
+- [01:03:04] La unidad de medida también la estamos controlando, también podría viajar por ahí.
+- [01:03:08] ¿Los ingredientes? Eso sí no lo teníamos parametrizado.
+- [01:03:13] No, eso no está. No, tranquilo.
+- [01:03:15] Ya, ya. Al menos lo demás que veo...
+- [01:03:17] Creo que nada tiene ingredientes.
+- [01:03:20] El tipo de compra, el primero que aparece a la izquierda.
+- [01:03:24] Sí.
+- [01:03:24] Ese también deberíamos controlarlo, ¿verdad?
+- [01:03:27] Sí, porque si yo pongo artigo fijo, me aparecen otros artículos.
+- [01:03:34] Ah, se cambia el 2, mira. Si pones el otro, debería también actualizarse ese.
+- [01:03:39] Exacto, se cambia a otros artículos. Bueno, aquí como hay existencia, te viene más detalle, porque aquí no se crean las órdenes de compra de existencia.
+- [01:03:46] Ya, ya. Perfecto.
+- [01:04:02] Oye, no se escucha el ruido de fondo, ¿verdad?
+- [01:04:06] ¿O sí?
+- [01:04:06] ¿Se abrió? ¿Nada que hay?
+- [01:04:11] No.
+- [01:04:12] Ay, aquí justo está pasando el camión de la basura.
+- [01:04:18] Y está pasando con todo el movimiento de año nuevo. Están con música y todo.
+- [01:04:25] No, no se escucha nada.
+- [01:04:27] Menos mal.
+- [01:04:28] Oh, qué vergüenza.
+- [01:04:29] No lo sé.
+- [01:04:32] ¿Vos qué estás escuchando? ¿Cómo pillan?
+- [01:04:34] Si fue muy...
+- [01:04:38] Deben estar vestidos de viejos para cuero.
+- [01:04:40] Uy, ya perdón. Miren, de este, claro, sí, tendríamos que tener un mantenedor, hay otras cositas que se tienen que hacer como en el tema de la lupita que se tienen que derivar en este artículo, pero la mayoría ya lo tenemos controlado en el sistema, solamente habría que hacer esas relaciones nomás.
+- [01:04:59] Oye, aquí no me acuerdo, acá no me acuerdo dónde creo el artículo.
+- [01:05:06] Maestro de artículos.
+- [01:05:07] Eso también te iba a preguntar, ¿dónde dejamos el mantenedor?
+- [01:05:11] Yo igual lo dejaría en parametrización porque así después cuando creé los usuarios no les doy acceso a eso nomás.
+- [01:05:23] Sí, mire, igual de todas formas, todo lo que sea como un submódulo es posible moverlo o también es posible que exista en dos lugares, así que lo podríamos dejar esas definiciones como hasta el final, no hay problema.
+- [01:05:35] O sea, yo lo que es, todo lo que es mantenedor de la página en sí lo dejaría en parametrización, porque después, cuando yo cree los roles, es algo que no doy acceso nomás.
+- [01:05:46] Claro, claro, sí.
+- [01:05:48] Ya, sí, sí, perfecto, ningún problema.
+- [01:05:52] Ya, mira, acá es la creación del artículo, cachái, y me pide familia y subfamilia.
+- [01:05:58] Sí, y cachái que se cumple la regla que te decía, que si viene de otro lado, tiene una lupita.
+- [01:06:02] Con la lupa, claro. Y acá yo lo relaciono a la cuenta contable. Yo, por ejemplo, ahí puse materiales de embalaje y dentro de materiales de embalaje está todo lo que es la clasificación del material de embalaje. ¿Cachái? Por eso es importante la familia y su familia.
+- [01:06:31] Vale.
+- [01:06:31] Ya, supongamos que es una etiqueta. Pero esto ya está parametrizado a la...
+- [01:06:41] Ah, pero acá no estoy, espérame.
+- [01:06:47] Acá este es de materiales, pero este es de bodega.
+- [01:06:56] Y acá es de servicio, ¿no? Sí, acá.
+- [01:07:04] ¿Ya cachái que es diferente?
+- [01:07:05] Sí.
+- [01:07:07] Y entonces acá tipo de compra, acá yo selecciono el tipo de compra.
+- [01:07:10] Supongamos que es un servicio que voy a crear. La familia acá me pide lo que ya existe.
+- [01:07:16] ¿Y la familia tiene la cuenta contable?
+- [01:07:19] Sí.
+- [01:07:19] ¿La familia trae la cuenta contable?
+- [01:07:30] Y acá viene la subfamilia y acá yo puedo crear la subfamilia. Por ejemplo, veo cuál es la última, que es el 7, sería el 8, y acá le agrego la información.
+- [01:07:42] De esta forma igual no me gusta mucho, siento que hay mucho paso para la creación.
+- [01:07:46] Sí.
+- [01:07:48] Y al final acá también quedo colgada, no puedo seleccionar nada, no puedo ver cuál es el último.
+- [01:07:57] Sí, y te vuelvo a preguntar la cuenta contable al debe también.
+- [01:08:01] Sí.
+- [01:08:02] Sí, pero como que la info de las cuentas las trae de las familias, no sé si es que tendrá un mantenedor de familias, subfamilias para que lo revisemos.
+- [01:08:10] No, no tengo de familias, subfamilias.
+- [01:08:29] Claro, porque en el artículo no te permitía seleccionar la cuenta, te la traía.
+- [01:08:33] No la tengo. Quizás no tengo tanto acceso acá, tendría que ver.
+- [01:08:42] Porque, que yo me acuerde, no...
+- [01:09:27] Y ahí te deja la cuenta del bebé.
+- [01:10:06] Y el usuario y la clave.
+- [01:10:09] ¿Sí?
+- [01:10:10] Ya, genial. ¿Por qué?
+- [01:10:11] Porque también me doy cuenta de que los códigos se van construyendo,
+- [01:10:17] como lo habíamos visto del tema del código de la empresa,
+- [01:10:20] que se va agregando a los demás.
+- [01:10:21] Entonces ahí podríamos revisar cómo está la página
+- [01:10:24] y ver si es que podíamos también duplicar ese sistema.
+- [01:10:27] Sí, estaría bueno.
+- [01:10:28] Y lo otro que también pueden revisar es la reportería.
+- [01:10:30] Ya.
+- [01:10:30] Entonces les mando el usuario y les mando la página.
+- [01:10:39] Sí, bueno, y al fin y al cabo lo usaríamos solamente como para navegar, no ingresaríamos ningún dato.
+- [01:10:50] Cualquier cosa fui yo.
+- [01:10:55] Sí, con eso ahí ya tendríamos como un poquito más de revisión.
+- [01:11:00] Sí, lo único que me va a gustar es que, por ejemplo, acá, si yo estoy trabajando con mi usuario,
+- [01:11:05] ¿No es que yo dije que a Carlos se cerraba la sesión? ¿Carlos? No perdí el tiempo. Se desmayó. ¿No lo escuchamos por si acaso? ¿Todavía no?
+- [01:12:04] No, no, aún no.
+
+## Parte 2
+
+Fuente: `Screen Recording 2026-12-18 131847.mp4` (inicio 13:18 Chile / 16:18 UTC, 185s). Timestamps absolutos desde el inicio de la Parte 1.
+
+- [01:12:59] ¿Me escuchan ustedes?
+- [01:13:01] No.
+- [01:13:03] ¡Ja, ja, no!
+- [01:13:05] Y me decían algo de nuevo.
+- [01:13:07] ¡Ja, ja, ja!
+- [01:13:09] Y yo estaba urgido hablando acá.
+- [01:13:11] ¡Ja, ja, ja!
+- [01:13:13] ¡Oh, no! Pero fue mi computador
+- [01:13:15] que me traicionó.
+- [01:13:17] ¡Ja, ja, ja!
+- [01:13:21] Ya no sé en qué quedamos. ¡Ah!
+- [01:13:23] Yo te estaba explicando que, ¿no ves que acá se cierra
+- [01:13:25] cada rato la sesión?
+- [01:13:27] Sí, eso te estaba explicando, ¿sí?
+- [01:13:29] Estamos los dos metidos en mi usuario, y yo estoy trabajando en el EM y tú revisas al MAUE, cuando uno de los dos nos cierre la sesión y vuelva a abrir, te va a aparecer la empresa en la cual el otro está trabajando.
+- [01:13:44] Ah, ok.
+- [01:13:46] Es como lo único que hay que tener, pero como tú lo habías de revisar, no mata lo mismo.
+- [01:13:49] Mira, sí, eso me gustaría decir porque como voy a estar solamente viendo las páginas y la información que ya tienen, no me debería afectar.
+- [01:14:01] Y como tal, yo tampoco voy a andar cambiando de la empresa, así que tampoco te debería afectar a ti.
+- [01:14:05] Sí, como recomendación te recomiendo que revises más ALM, que tiene más información, más reportes, más todo.
+- [01:14:14] Ya, genial.
+- [01:14:19] Eso.
+- [01:14:19] Sí, mira, entonces vayamos conversando el lunes para ver cómo fue con los avances, a ver si es que lo hacemos en la reunión el martes, en la tarde o el miércoles.
+- [01:14:29] Ya.
+- [01:14:30] Y, bueno, cualquier cosita nos vamos comunicando por WhatsApp para ir entregando más o cualquier duda que vayamos a tener.
+- [01:14:38] Ya.
+- [01:14:39] Así que eso, chicas, no sé si es que les quedara alguna cosita pendiente o algo.
+- [01:14:45] No creo que vimos todos los temas, al menos que está revisando ahora.
+- [01:14:48] Ah, y el tema del banco, porque ahora voy a revisar que me aparezcan las dos cuentas contables.
+- [01:14:53] Sí, y eso también lo estaba corrigiendo de que no te deje escribir la moneda, de que te de las selecciones de las que existen en la parametrización.
+- [01:15:01] Sí, pero ojo que, por ejemplo, si es un banco que tiene dos cuentas, o sea, dos tipos de moneda, yo tengo que poner dos cuentas contables distintas.
+- [01:15:09] Sí, también voy a dejar esa restricción de que te deje una moneda o una cuenta.
+- [01:15:14] Sí.
+- [01:15:14] Ya, genial. Y eso también, Mari, si por ejemplo, como en ese caso de que se tenía que escribir la moneda manual y ya tenemos una parametrización de monedas, si encuentras algún dato que ves que ya tenemos un mantenedor y se está escribiendo manual, si lo pillas me avisa y lo corregimos porque es lo que te digo, salvar de que no hayan datos duplicados, si ya lo estamos escribiendo, heredar los datos, no ingresarlos nuevamente.
+- [01:15:40] En caso de que te pilles como algún campo de que no tenga como esa regla.
+- [01:15:43] Ya. Y eso, chicas, quedamos listos. Ahí vamos hablando el lunes y vamos como planificando la semanita. Ya, bacán, Carlos. Estamos en contacto. Ya, pues que tengan buena tarde, buen fin de semana. Igual, chao. Chao, chao.

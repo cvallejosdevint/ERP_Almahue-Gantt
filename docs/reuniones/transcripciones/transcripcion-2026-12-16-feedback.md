@@ -1,0 +1,463 @@
+# Reunion Almahue 2026-12-16 15:30 Feedback (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-12-16 153004.mp4 (inicio 15:30 Chile / 18:30 UTC, 01:13:22)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:32] ¿Cómo están, chicas? Bien, ¿y tú? Bien, bien, gracias. Acá estoy con la Fran. ¿Cómo está, Fran? Bienito. Bien, bien. Bienito, yeah.
+- [00:49] Estoy revisando los comentarios que nos dejaron en la planillita y tenía un par de dudas con respecto a eso, más que nada.
+- [01:04] Y también, bueno, la reunión más que nada, saber también cómo les fue haciendo las pruebas, sus comentarios generales.
+- [01:11] Ya, estuve haciendo las pruebas y tenía la duda con el tema de tesorería hasta que contabilicé la factura y ahí recién se pudo visualizar la tesorería.
+- [01:19] Ya.
+- [01:20] Tengo algunas, yo creo que van a ser como algunas mejoras de cambio en el orden de los módulos internos.
+- [01:30] Ya, como el orden que aparecen en el menú.
+- [01:32] Sí, porque siento que a veces es como muy enredado ir a un módulo para hacer otra cosa, como que igual quizás se podrían unir ciertas funciones en un solo ítem, o cambiar de orden.
+- [01:47] Perfecto.
+- [01:51] Eso por mi lado.
+- [01:55] No sé si por ejemplo eso ya más o menos lo tendrán claro, o tendrían que trabajarlo y quizás dejarlo como en un documento.
+- [02:02] No tendríamos que trabajarlo.
+- [02:03] Ya, perfecto, perfecto.
+- [02:05] Y lo otro, que por lo que me había comentado Mario, había conversado con ustedes de que todo fuera transversal.
+- [02:14] Sí, sí, sí.
+- [02:17] Menos los centros de costo, parece.
+- [02:19] Exacto, de que como que la información se pudiera traspasar de una a otra, pero que estuvieran como separadas, que no estuvieran en comunidad.
+- [02:30] Y ahí me quedó la duda.
+- [02:32] ¿Qué duda leí tú?
+- [02:34] Porque yo vi que en la página salía una parte que salía como sincronizar a la otra empresa y tú podías seleccionar a qué empresa.
+- [02:41] Exacto, sí, eso es como lo que se piensa dejar.
+- [02:44] Ah, perfecto. Entonces, ya, cuando yo cree, tengo que ver si lo creo para la exportadora o lo creo para la agrícola.
+- [02:50] Claro, ahí por ejemplo también se podría dejar, porque se implementó, si te diste cuenta, parece solamente en lo que vendría a ser la parametrización.
+- [02:57] Es como el único módulo y sus submódulos lo tienen, pero hay unas parametrizaciones que por conveniencia de los permisos que se van a dejar,
+- [03:04] Los dejamos fuera del módulo de parametrización, que también podríamos agregárselos, por ejemplo, cuando haya un usuario que esté en dos empresas y, por ejemplo, quiera trasladar los datos de un contratista de una a la otra, lo puede hacer también.
+- [03:23] Ya, por ejemplo, yo dejaría todo lo que es proveedor y cliente transversal.
+- [03:28] Ya, ya.
+- [03:29] Si se creen una, que se creen todas.
+- [03:31] Y lo que sí dejar... Ah, y tengo una duda con eso.
+- [03:34] Eh, ya, por ejemplo, yo voy a crear un centro de costo y voy a poner que lo quiero para el M y el MAUE, pero ese va a tener una nomenclatura.
+- [03:42] Exacto.
+- [03:43] Entonces, ¿qué pasa? Actualmente nosotros ocupamos los 1 para el M, los 2 para el MAUE, los 3 para Santa Pilar, los 4 para los palos y así.
+- [03:52] Ese es como en el ID, ¿verdad?
+- [03:54] Sí, es como el código del centro de costo.
+- [03:57] Perfecto. En ese caso, miren lo que podríamos hacer, porque al fin y al cabo van a estar relacionados solamente que el ID va a ser diferente, ¿verdad?
+- [04:03] Claro, pero mi duda es, ya yo voy a crear, porque trabajamos muy en paralelo ya, no sé, Ceres ALM, Ceres AlmaWeb, y le ponemos el apellido en caso de cualquier cosa.
+- [04:14] Entonces, Ceres ALM me queda, por ejemplo, código 1000, y Ceres AlmaWeb me va a quedar código 2000.
+- [04:21] Cuando yo lo cree, ya esté en AlmaWeb, ponga duplicar en ALM, se me va a crear con el mismo código.
+- [04:28] Exacto, ahí entonces lo que tendríamos que hacer sería definir que, por ejemplo, tenga el primer dígito que no sea como editable, o lo otro que podríamos hacer sería que la relación se vea, pero que al momento de, por ejemplo, realizar el traslado, te permita editar la información y que aún así como que, a pesar de que tenga como ese código diferente de la una a la otra, se sepa de que, a simple vista, de que existen las dos empresas,
+- [04:58] Como informativo solamente.
+- [05:01] No sé si me hice entender.
+- [05:02] La otra opción sería que realmente no fuera transversal los centros de costo y se tuvieran que crear por empresa.
+- [05:10] Claro. Lo que te digo, mira, por ejemplo, es como que nosotros los vamos a dejar relacionados a nivel de lo que vendría a ser lógica del sistema solamente,
+- [05:19] pero los códigos van a poder ser diferentes.
+- [05:21] Que es lo bueno de esto, de que por ejemplo podríamos dejar la columna, que creo que la dejamos en alguno de los módulos, de que si existe más de una empresa como informativo solamente, y a pesar de que por ejemplo se le cambie quizá el nombre y el código en algún dígito o carácter, va a tener como igual esa relación de que se originó creándose desde la otra empresa y en las dos empresas se podría visualizar de que ya existe con su respectivo código en cada una de las, por ejemplo AlmaWeb y ALM.
+- [05:54] Así quedaría cada uno con su ID y nombre diferente, pero tendrían aún relación solamente con un dato informativo de que existe en la empresa y ahí se podría ver quizás con qué nombre también existe en la otra empresa.
+- [06:09] Sí, creo que le vamos a tener que dar una vuelta, quizás no es tan mala idea que el centro de costo sea por empresa nomás, y que lo que sea transversal sea el plan de cuentas y los elementos de costo.
+- [06:20] Ahí, por ejemplo, también surge la duda porque en el plan de cuentas se pueden relacionar centros de costo, elementos de costo. Ahí, en ese caso, si se duplican de una empresa a otra, esa información no se trasladaría porque esa información sería de cada empresa.
+- [06:38] Claro.
+- [06:41] Perfecto.
+- [06:41] O sea, el plan de cuenta va a ser transversal. Todas las empresas prácticamente ocupan el mismo plan de cuenta. Unas ocupan algunas cuentas y otras obviamente ocupan más o menos. Pero lo que es elementos de costo también son transversales. Lo que no es transversal serían los centros de costo. Porque ahí nosotros sí lo hacemos por nomenclatura de la empresa.
+- [07:03] ¿Por qué? ¿Qué pasa? Hay veces que, no sé, en la agrícola le hacen una factura y lo tienen que dividir en los otros campos. Entonces, es necesario que, por ejemplo, en Santa Pilar pueda usar el centro de costo en los palos.
+- [07:18] Perfecto. Mira, en ese caso vamos a hacer la modificación y si gustas también y si tienen como la opción de poder extraer cuál es la información que tienen diferentes las dos empresas para poder cargarla y dejarla arriba y así nos pueden validar de que se están representando bien en la empresa, sería ideal.
+- [07:33] Es que sabéis que actualmente es todo transversal.
+- [07:36] Ya.
+- [07:37] Y nosotros cuando creamos un centro de costo tenemos que bajar la planilla, ver cuál es la nomenclatura de la empresa que queremos crear y hacerle como una nomenclatura relacionada con la empresa.
+- [07:51] Claro, que ahí le cambian el nombre un poquito, imagino que le ponen lo que me decían que la 1 era para uno y el 2 era para el otro.
+- [07:56] Claro.
+- [08:00] Sí, porque si es tan poca la diferencia que se pueda copiar a la otra igual sería bueno porque así no tendrías que reingresar como toda la info.
+- [08:07] Claro, ¿no? Y prácticamente cambia la pura nomenclatura y el apellido de la cuenta.
+- [08:13] Cereza al M y le ponemos Cereza al Mauwe.
+- [08:16] A ver si es que igual les conviene esto que se me ocurre.
+- [08:50] Se ve, ¿verdad?
+- [08:52] Sí.
+- [08:56] Entonces serían los centros de costo. Mira lo que me imagino.
+- [09:00] Voy a sacar esto.
+- [09:05] Acá, por ejemplo, ya tenemos la columna multiempresa y tendríamos la columna código nombre, que son las que se varían, ¿verdad?
+- [09:12] Claro.
+- [09:12] ¿Qué te parece si le agregamos una columna más, que sea ID, que ese sí podrían compartirlo entre empresas, porque ese vendría a ser solamente como el que va, se vendría como el root, por así decirlo.
+- [09:26] Entonces, podríamos dejarle como el root en común en las dos empresas, y que el código sea como el nombre, y el nombre sea como el apellido, por así decirlo.
+- [09:34] Y se pueda modificar entre las dos.
+- [09:42] No entendí.
+- [09:42] Que por ejemplo si le agregamos una forma de identificarlas, que no sea usando los datos que varían, la podríamos hacer como de que se puedan duplicar, de que se edite el código, se edite el nombre, y aún así saber que están relacionadas, y aquí te podría salir que están multi-empresas, a pesar de que el código y el nombre sean diferentes.
+- [10:04] Como un llamado de centro de costo.
+- [10:08] Claro, que vendría a ser como un, por darle así como, solamente un número, un número más acá, como un ID, un identificador.
+- [10:16] Ya, pero por ejemplo si fuera a ser ese el M y el MAUE, ¿yo vuelvo a saber que están las dos?
+- [10:21] Exacto, a pesar de que por ejemplo acá sea la 1002 y en la otra sea la 2002, si por ejemplo tú lo creas desde acá trasladándolo para allá, van a quedar la relación independiente, le cambiamos el código o el nombre.
+- [10:32] Bueno, sería lo mismo ahora que nosotros creamos cualquier empresa y creamos todas las empresas.
+- [10:36] Claro, así por ejemplo, ¿cuál es la idea de esto? Es que le den la opción así como de traspasar a otra empresa, y en esto de traspasar los datos, se elisten todos y les puedas como dar el correlativo que le corresponde a la otra empresa de forma automática solamente. Y puedas como editarle el nombre.
+- [11:02] Yo creo que le han quedado una vuelta también.
+- [11:05] Porque lo podemos hacer, de hecho ese código es como invisible nomás, es como...
+- [11:09] Sí, pero por ejemplo, si yo creo un centro de costo y pongo traspasar a otra empresa, y el anterior no lo quería traspasar, se me va a traspasar igual, al final todo lo que yo vaya creando ahí y vaya traspasando a otra empresa se va a traspasar, no va a ser como es el activo del centro de costo.
+- [11:26] No, por eso te decía, aquí en el traspasar podríamos listar todos los que tú quieres, y seleccionarlo y cambiarle el nombre al tiro, y el código se generaría automáticamente con el correlativo de la otra empresa.
+- [11:37] Entonces aquí te diría, te listaría todos los códigos, tú seleccionas cualquiera, le das siguiente, te saldrían como los nombres para editar, siguiente y ahí se trasladarían.
+- [11:50] Pero por ejemplo, ¿no se podría quizás crear como una planilla donde yo ponga, no sé, Cereza y me sacan todas las empresas que yo lo quiero crear? Un ejemplo, ponga a Leeme, AlmaWeb, Los Palos y se vaya como automático a la nomenclatura?
+- [12:05] Sí, por ejemplo, yo creo que más que nada para control, Cereza LM, Cereza AlmaWeb, porque ya tienen un código de instinto. Es más que nada como para poder buscarla más rápido.
+- [12:27] Ok, pero aquí como estarían en...
+- [12:32] Pero, en teoría, ¿no debería yo tener centro de costo de AlmaWeb si estoy en ALM?
+- [12:37] Eso mismo te iba a decir.
+- [12:38] Si quedan rígidos, igual sería como un control para no equivocarnos en el centro de costo, que actualmente igual pasa.
+- [12:44] Y cambiaría solamente el código para saber de qué empresa es.
+- [12:48] Claro.
+- [12:50] Eso podría ser.
+- [12:52] Y a ti solamente a nivel informativo te marcaría acá que es multiempresa, pero por ejemplo, el día de mañana, si en alguna empresa le llegasen a editar el nombre o el código,
+- [13:04] ¿Me escuchan?
+- [13:07] ¿Sí?
+- [13:08] ¿Sí?
+- [13:09] Le llegan a editar el nombre o el código, van a quedar igual relacionados.
+- [13:15] Va a quedar así como que está en multiempresa.
+- [13:17] Y el nombre y el código va a depender de la empresa donde estén.
+- [13:21] No se van a como cruzar esa información.
+- [13:24] Ya, mira, lo voy a tomar como apunte, para irlo como aprobando con el gerente,
+- [13:28] para que no tengamos como después bajas de ideas.
+- [13:35] Igual, por ejemplo, existen...
+- [14:24] Te deja una planilla Excel con el código, el nombre, y después tú puedes cambiar de empresa y portar esa planilla.
+- [14:30] Entonces también tienes como la opción de descargar el Excel, editarlo y subirlo con la información que necesitas.
+- [14:35] ¿Qué es lo que pasa, Carla, actualmente?
+- [14:36] Como tenemos tanto rubro metido, no sé, pues si nosotros queremos ver un artículo,
+- [14:41] nos sale un paño gigante de artículos que en realidad nosotros ya como exportadora no utilizamos.
+- [14:46] Entonces quizás tampoco sería mala idea que no fuera transversal.
+- [14:50] Pero al final el que lo va a ocupar lo cree para su empresa.
+- [14:54] Y que tengan que coincidir con el código de nombre, pero que sea a control de la persona que lo va a crear.
+- [15:00] Claro, o sea, quizá seguir respetando que, por ejemplo, ALM sea la empresa 1, AlmaWeb la empresa 2 y todo el tema,
+- [15:06] pero si yo lo creo en los palos, que automáticamente la nomenclatura de ese centro de costo sea 3 no sé cuántos los palos.
+- [15:14] Vale.
+- [15:15] ¿Cachái?
+- [15:18] Vale, ahí.
+- [15:19] Que si yo digo que el centro de costo en ALM sea 1 ALM.
+- [15:22] Y por ejemplo, para no dejarlo fijo, porque si lo dejamos fijo, se tiene que editar el sistema cada vez que se crea como una nueva empresa. Tendríamos que parametrizar por empresa, acá, cuál vendría a ser como el correlativo que van a tener los códigos.
+- [15:42] Y eso se podría pasar, por ejemplo, a lo que vendría a ser parametrización, si más adelante, por ejemplo, necesitan que ese código se utilice en la generación, no sé, de las proformas o los ingresos diarios, también lo podríamos utilizar.
+- [15:56] Ya, mira, al final los códigos que son como estrictos son los puros centros de costo porque los elementos de costo y las cuentas contables son transversales.
+- [16:03] Ya, entonces tendría que ser como...
+- [16:07] Y otro que va a ser transvers... bueno, ahí hay que verlo. Bueno, no, el plan de cuenta y los elementos de costo transversales.
+- [16:14] ¿Hay algunos que puse de revisar en reunión para que los conversáramos? No sabía cómo describirlo tanto.
+- [16:35] Eso mismo. Por ejemplo, de la configuración de correos.
+- [16:41] Ya. La configuración de correos. Ahí tengo una duda porque nosotros estábamos haciendo las pruebas y le llegó un correo a la Fran automático.
+- [16:56] Que le llegó de mi cuenta, ¿verdad?
+- [16:58] Sí, que se había, si no me equivoco, se había enlazado la factura con la proforma.
+- [17:02] Sí, sí, sí. Que aquí, como no teníamos el correo que va a quedar como fijo, probé con el mío.
+- [17:10] Ah, ya, pero fue automático. Entonces, nosotros igual pensábamos en temporada y eso va a ser terrible.
+- [17:17] Que lleguen tantos correos.
+- [17:19] Sí. Sí, porque la idea del correo es como avisarle quizás a los contratistas o los pagos de tesorería, pero que les llegue a ellos, no que nos llegue un respaldo a nosotros.
+- [17:31] Perfecto, mira, en ese caso voy a dejar de que todo lo que sea envío de correo tenga una casilla de enviar al emisor, que vendría a ser la persona que lo está generando, pero que venga desmarcada, cosa de que si lo necesitan realmente, lo marquen.
+- [17:45] Ya, pero claro, que el receptor sea, por ejemplo, los controlistas y los proveedores, los pago, yo creo que eso sí va a ser automático porque la idea es que le llegue a cada persona si se pagó la factura o si se aprobó la proforma, pero que nos llegue a nosotros como que estamos conciliando, no.
+- [18:05] No, ya, ya, para no llenar la casilla. Ya mira, en ese caso, por ejemplo, esos que me acabas de mencionar, los voy a dejar para que vengan con una casilla desactivada, y los que me dijiste que sí o sí que me tienen que hacer los que le llegan a los contratistas y todo eso, que también tengan su casilla y que venga por defecto activa, o que sí o sí se envíen sin como tener la opción.
+- [18:25] No, que igual venga para poder desactivarla o activarla.
+- [18:28] Ya, ya, perfecto. Voy a revisar.
+- [18:30] Dejemos como bien flexible esa parte.
+- [18:35] Sí, maniable el sistema.
+- [18:37] Ya, mira, voy a revisar todo lo que sea, que gatille lo que sea el envío de correos y voy a agregarle esas dos opciones.
+- [18:43] Y hay cosas de que en caso de que pillen alguna que no les convenga que esté activada por defecto, me avisen y yo le hago como el cambio.
+- [18:50] Ese cambio se podría hacer como más ágil ya teniéndolo implementado.
+- [18:55] Ya.
+- [18:55] ¿Con respecto a esto de la configuración de correos, era solamente eso del envío o también había otra cosita de aquí de la configuración de administración?
+- [19:06] No, eso era de los correos.
+- [19:09] Perfecto. Por si acaso estoy aprovechando de grabar, así que después se va a generar la transcripción y voy anotando los puntos con más detalle.
+- [19:16] Ya.
+- [19:17] También aquí de la forma del organigrama desde el usuario, ¿verdad? Desde la creación de usuario era.
+- [19:27] Sí, ya, eso lo estuvimos revisando con gerencia y no sé la aprobación.
+- [19:40] Complicado.
+- [19:41] Sí, lo encargaron complicado.
+- [19:43] Ya.
+- [19:46] Entonces, quizás...
+- [19:54] Si tiene una idea y me ilumina, yo feliz.
+- [19:57] Lo que pasa es que estaba viendo el formulario de creación del usuario.
+- [20:04] Ok.
+- [20:05] Ya, y yo creo que ahí deberíamos retroalimentar todo lo que pueda hacer el usuario.
+- [20:12] Porque acá, por ejemplo, tenemos para asignar en el organigrama, por así decirlo, pero quizás la vista no es tan legible.
+- [20:23] Claro.
+- [20:27] Yo acá lo que había pensado era como... ¿sí?
+- [20:32] Con el tema del organigrama en sí, de las ramas y eso, es mareado.
+- [20:38] Ah, del organigrama, más que de la creación desde el usuario.
+- [20:40] Sí, del organigrama, porque se supone que ahí yo tengo que ir creando los aprobadores y los topeos, ¿no?
+- [20:49] Claro, claro, de acá se configura.
+- [20:51] Entonces la idea es que en el organigrama yo no aparezca en dos ramas.
+- [20:54] La idea es que yo aparezca como jefe de contabilidad y que mi usuario en sí pueda aprobar, un ejemplo,
+- [20:59] contratistas, insumos y órdenes de compra hasta tope tanto.
+- [21:09] Ok, lo que pasa es que, claro, ahí tenemos una confusión, porque de hecho en una reunión yo la había consultado,
+- [21:14] ¿El organigrama se respetaba como en la cadena de aprobación?
+- [21:19] ¿El organigrama se respeta en la cadena de aprobación?
+- [21:22] Pero ahora me estás diciendo que no puedes estar en dos...
+- [21:25] Ahí como que quedó como medio pillo.
+- [21:27] Es que por eso, porque mi cadena de aprobación, por ejemplo, es...
+- [21:30] La Fran emite la orden de compra, yo la apruebo por ser su jefatura.
+- [21:34] Claro.
+- [21:35] Y de ahí yo me salto a Agustín que me aprueba a mí y a todos los que están en mi línea.
+- [21:40] Claro.
+- [21:41] Ya, pero yo no puedo, por ejemplo, aparecer en la jefatura de Agustín y en la jefatura de Comercial, ¿cachái?
+- [21:52] Sí, porque queda ahí transversal, pero la idea es que en el organigrama no aparezca, hay que depender de otra línea, ¿cachái?
+- [21:58] Porque si no, cuando tú hagas una orden de compra, no se va a saber a quién se la va a mandar.
+- [22:05] Es que ahí, por ejemplo, habíamos hablado de que al momento de generar una orden de compra te va a salir un selector y te va a mostrar a quién se lo puedes mandar,
+- [22:12] No a cualquier persona. Te van a salir como los que... las dos líneas, por así decirlo.
+- [22:17] Y entonces, por ejemplo, en el organigrama la frana aparecería en dos partes.
+- [22:22] Podría, si es que se necesita así.
+- [22:25] Cualquier, como... visiblemente, claro.
+- [22:29] Quizá eliminar el organigrama.
+- [22:31] Por eso le había consultado si es que el organigrama se respetaba como, por ejemplo, la aprobación.
+- [22:37] La visualización de la empresa.
+- [22:38] Sí, sí, yo creo que quizá eliminar el organigrama, Carla.
+- [22:42] Porque al final se confunden a lo mejor.
+- [22:44] Si lo que a mí me importa es cuando creo el usuario,
+- [22:47] ¿qué le voy a mandar y qué permisos tiene?
+- [22:50] Podríamos dejar entonces, no sé si se acuerdan,
+- [22:52] el sistema anterior que teníamos que era como lineal
+- [22:54] y uno podía estar como en diferentes grupos.
+- [23:01] Porque ese era como súper flexible.
+- [23:10] Uno generaba líneas
+- [23:11] y podía generar dentro de esas mismas líneas
+- [23:15] En los que iban a estar como en el primer nivel eran todos los que iban a solicitar y de ahí hacia la derecha eran todos los aprobadores y cada uno tenía su propio monto y ahí podía, no sé, un usuario estar en una, dos, tres y cada una de esas líneas va a tener su nombre y las va a poder seleccionar y les va a mostrar la cadena de aprobación.
+- [23:34] Pero igual que todo lo que es permiso y topes quedaría en la creación del usuario.
+- [23:38] Claro, esa como sería solamente, lo que pasa es que los topes, ahí por concepto, te podrían salir como, bueno, así es como uno por lo general lo genera, pero por orden de concepto, si vas a tener como un orden de organigrama,
+- [23:56] La idea es aprovechar como esa interfaz visual para definir los topes y tú al momento de crear el usuario le seleccionarías como la rama y el cargo dentro de eso y ahí te va a salir como la cadena de aprobación y los topes que va a tener configurada la cadena.
+- [24:10] Pero si quieres configurarlo por usuario, lo podríamos hacer, pero eso quedaría de que, si por ejemplo, hay una persona que por X motivo se modifique y quede en otra área, y lo generas desde el campo de usuario, no tengas la información de los topes a donde lo vas a ir a cambiar, entonces tendrías que adivinar cuál va a ser el tope.
+- [24:39] Porque el sistema te va a decir, no puedes configurar un tope menor a esto porque ya una persona lo tiene. No sé si me explico.
+- [24:45] Pero ¿sabes qué? Mira, actualmente, haciendo memoria como está en Agrosoft, cuando yo creo el usuario o como el cargo, yo puedo poner si es gerencia o si es jefatura.
+- [24:59] Entonces cuando, por ejemplo, la Fran hace una orden de compra, independiente de que ella me la manda a mí, ella me selecciona.
+- [25:06] Pero a ella le aparecen todas las jefaturas.
+- [25:07] ¿Le aparecen todas, independiente de que la hayan configurado así como anteriormente?
+- [25:16] Sí, le aparecen todas.
+- [25:18] Mira, por ejemplo, yo ya aprendo el departamento, en este caso sería administración.
+- [25:27] Pero mira, si crees que la puedes compartir conmigo, abre acá primero.
+- [25:32] Voy a meterlo primero, que me voy a perder la reunión.
+- [25:51] Y ahí se ve, ¿cierto?
+- [26:00] Sí, ahí se ve.
+- [26:00] Ya mira, acá nosotros cuando creamos la orden de compra, ya no se rellenan estos campos. Acá en solicitado por ni siquiera por estar en mi usuario, salgo yo automática. Entonces esto es una mejora, porque al final si yo estoy en mi usuario, no debería poder seleccionar otro usuario.
+- [26:19] Claro, de hecho ahora vamos a volver a la Fran. Ya, acá selecciono la fecha y me sale el jefe de área y ahí me sale igual, me sale Agustín y salgo yo, porque somos los únicos que actualmente aprobamos.
+- [26:37] Claro, pero ahí por ejemplo me surgía una duda que entonces no sería con topes ni con nada, porque aquí no hay sistema de...
+- [26:44] No, acá igual hay tope porque, por ejemplo, si la FRA me selecciona a mí y la orden de compra tiene un monto mayor a 5 millones, a mí me aparece para aprobarla, pero me sale al tiro el mensaje de que yo la tengo que reenviar a Agustín por tope.
+- [27:00] ¿Y ella, por ejemplo, podría mandárselo directo a Agustín?
+- [27:03] Ella se la puede mandar directo a Agustín.
+- [27:06] ¿Y eso lo tendríamos que igual permitir acá en el RP?
+- [27:09] Sí, bueno, eso es también una mejora. ¿O se supone que no debería enviarle directo a Agustín?
+- [27:16] ¿En qué debería ser como automático? ¿Si es mayor a tanto?
+- [27:22] No, que igual debería yo revisar la previa que se envía a la orden de compra.
+- [27:26] Pero ahí sería como lo mismo de aprobación, pero en la recepción.
+- [27:29] Ahí sería lo mismo de aprobación. Una vez que yo acepto, ahí le llega al Agustín como para aprobarla.
+- [27:37] Ahora, ¿por qué hacemos esta diferencia? Porque como son facturas fijas, mensuales,
+- [27:42] la Fran me entrega un montón a mí y le entrega el otro montón directo al Agustín.
+- [27:46] Pero la idea es que esas figuras se vayan eliminando, que es que directo a la jefatura.
+- [27:58] O sea, si es por tope, como que no debería pasar por ti, porque igual va a pasar por Agustín.
+- [28:02] O sea, por ejemplo, en este caso, eliminamos a Agustín porque Agustín te ha creado porque partió el programa.
+- [28:08] Pero acá la idea es que aparezca yo, aparezca la Pía, aparezca Mario, todos los que están en el rango de jefatura.
+- [28:16] Mira, a lo mejor a nivel de conceptos no sonaba igual, pero es muy coincidente con cómo estaba el primer sistema de aprobación.
+- [28:24] Lo que pasa es que por tiempo más que nada de desarrollo, generar como un nuevo sistema nos devolvería mucho para atrás.
+- [28:33] Entonces, lo más prudente en este caso sería como, porque ahí podríamos rescatar desde el historial de versiones que tenemos como ese fragmento donde está este sistema de aprobación y quizás darle un par de ajustes.
+- [28:47] Pues yo lo que recuerdo cuando creamos el usuario era que lo primero había que crear el perfil del usuario y ahí yo seleccionaba a qué tenía permiso cada usuario, ¿cierto? Y eso sigue estando.
+- [28:59] Y lo que pasa es que eso ya es parte de los roles, pero esto vendría a ser solamente tu vez de aprobación.
+- [29:05] Sí.
+- [29:05] No modificaría el sistema de roles.
+- [29:08] Ya, perfecto. Entonces seguiríamos, por ejemplo, creando primero los roles de cada cargo.
+- [29:13] Claro.
+- [29:14] Y después cuando yo creo la persona le asigno el rol.
+- [29:16] Exacto.
+- [29:16] Sí, igual, perfecto. Entonces acá lo único que habría que cambiar es el tema de los topes por jefatura y que al momento de emitir una orden de compra a todos los analistas le aparezcan los jefes.
+- [29:28] Sí, mira, de hecho, déjame ver si tengo por acá alguna imagen de eso.
+- [29:31] Un segundito.
+- [30:14] Un segundo, que en la carpeta de capturas de pantalla tengo llenísimo.
+- [30:49] Y mira, por ejemplo, acá yo estoy viendo los roles y permisos.
+- [30:55] Sí, sí, nos está compartiendo pantalla.
+- [30:58] Ah, no, que pensé que tuvieras el de pantalla.
+- [31:01] Sí, al tiro, al tiro, al tiro.
+- [31:05] Dame un segundo.
+- [31:06] ¿Esto se mantiene para la creación de usuarios?
+- [31:09] Sí, roles y permisos se mantienen.
+- [31:15] Oye...
+- [31:18] Aquí tengo la foto.
+- [31:20] En la parte de usuarios, de la sección de parametrización, acá puede haber quizá una agrupación por área, como que haya, no sé, contabilidad, cómics, bodega.
+- [31:44] ¿Como un organigrama?
+- [31:45] No, no, no, no, no, como, como, es como carpetas.
+- [31:53] ¿Con un organigrama?
+- [31:55] No, no, un organigrama porque así yo me puedo meter, no sé, a abastecimiento y saber quiénes están creados en ese, en ese, en ese departamento.
+- [32:06] Lo que pasa es que esa información como que ya existe, solamente tendríamos que hacer una representación de eso.
+- [32:11] Ya, sí, como un despliegue, porque si yo me meto a usuario, me salen todos creados y el día de mañana cuando seamos 50 y quiera editar uno.
+- [32:21] Sí, sí, se podría, se te saldría desplegable por áreas, por así decirlo.
+- [32:26] Claro, como para irlo creando en el área.
+- [32:29] Sí, sí, sí, lo voy a tener presente para las correcciones para la próxima entrega.
+- [32:36] Miren, acá teníamos, así no sé si se acuerdan cómo era antes, la configuración de las reglas de aprobación.
+- [32:41] Dame un segundo que no se ve chiquitito.
+- [32:44] Si es que la usamos ahí.
+- [32:47] Que esto es una captura de pantalla, no es la web.
+- [32:49] Sí, me acuerdo de esto.
+- [32:52] Por ejemplo, es muy coincidente con lo que tú decías. ¿Por qué?
+- [32:54] Porque esto perfectamente podría ser, por ejemplo, por darte un ejemplo, la carpeta que necesitas que tenga ahora la visibilidad.
+- [33:04] Y aquí podrías tener todos los cargos dentro de esa carpeta.
+- [33:09] Y aquí vendrían a ser como los básicos, los integrantes.
+- [33:12] Ya, ahora sí.
+- [33:13] Y aquí, por ejemplo, sería por órdenes de compra, proforma, insumos, que es como la división que ya teníamos, y aquí sería solamente organizar grupos, y van a ser esos grupos de que, por ejemplo, ustedes le van a pedir permiso a esta persona.
+- [33:27] Y, por ejemplo, si llegase a estar en el caso de que alguien pueda tener, por ejemplo, acceso a dos páginas, por ende necesita tener dos aprobaciones. Si una de esas aprobaciones no está en los dos grupos, por así decirlo, él podría estar en un tercer grupo diferente, pero eso sería configurable por ustedes.
+- [33:47] Y ahí tengo una duda. Por ejemplo, en este caso, ¿qué lo dejaríamos así? Ya supongamos que Andrés, integrante 3, diga administración y finanzas.
+- [33:59] ¿Cómo es la coincidencia para que sea bien?
+- [34:01] ¿Qué vendría a ser aquí arriba? ¿Qué diría? Poder e insumos, diría administración y finanzas.
+- [34:05] Pero lo que pasa es que, ahí por ejemplo, si quieres hacer como administración y finanzas como tal,
+- [34:10] Eso sería como un grupo que va a tener como personas que solicitan y aprobadores, ¿verdad?
+- [34:19] Sí.
+- [34:21] Ya, porque por ejemplo acá lo que esto limita es que no pueda existir una gerencia general para todos, que se tenga que generar como por ejemplo este verde de acá, para todas las gerencias, pero podríamos dejarlo de que sea automático que se añada al final y ustedes si quieren lo eliminan o lo dejan.
+- [34:34] Ya te entiendo.
+- [34:34] Por ejemplo, podríamos dejar acá en la configuración, definir un nivel predeterminado que pueda salir acá al final, por ejemplo, que sea gerencia general, que pueda ser 1, o 2, o 3, y aquí en esta misma configuración, cuando se agregue como un nuevo grupo, eso siempre se agrega aquí al final, y ustedes vayan editando lo que vendría a ser como los integrantes, que son los solicitantes, y las escalas de aprobación antes de gerencia.
+- [35:00] O por ejemplo, si hay una que no va a estar en gerencia, que solamente va a tener un aprobador final que no es ninguno de la gerencia, aquí poder eliminar la gerencia que se va a agregar automáticamente.
+- [35:16] Y así podrían tener como el control 1, de esas como subcarpetitas que me decías, que podrían tener como, esto acá de los niveles, podrían ser como por ejemplo los cargos, por así decirlo.
+- [35:27] Claro, por ejemplo el nivel 1 que sea analista, jefatura y gerencia.
+- [35:34] Aquí, por ejemplo, el nivel 1 tendría que ser este de acá. Aquí como que está mal. Que vendría a ser la lista de los integrantes. Esto es como un desplegable.
+- [35:44] Sí, sería como el grupo.
+- [35:46] Claro.
+- [35:48] Y ahí, por ejemplo, si yo los tengo todos agrupados, yo no voy a ver el saco de gente que trabaja acá.
+- [35:53] Yo, si lo despliego, por ejemplo, en bodega, voy a ver las tres personas que trabajan en bodega.
+- [35:58] Claro, exactamente. Y de hecho, esa misma vista la podríamos trasladar a los usuarios con la vista de las carpetas que tú querías.
+- [36:03] Y ahí también cuando tú crees un usuario, le agregas directamente el grupo que vendría a ser el que va a pertenecer, y si no sabes, por ejemplo, cuál va a ser su nivel, le dejas como, por ejemplo, el nivel 1, que uno sabe que siempre va a ser el más básico, como integrante.
+- [36:23] Después podría editarlo acá, si es que es parte de la escala. Se puede agregar escala intermedia, entonces, por ejemplo, si llega una jefatura entre María y Jorge, se puede agregar ahí al medio una jefatura nueva, o se pueden desplazar, se pueden eliminar.
+- [36:35] La idea es que, por ejemplo, el visto bueno y la apertura y el organigrama de aprobación, que en la sección de usuarios lo manden. Y yo ahí puedo ver toda la información.
+- [36:49] Ahí, por ejemplo, podrías seleccionar el grupo y ya te debería desplegar a quién lo puede asignar, si es como integrante o como alguna de las jefaturas.
+- [37:09] Y lo otro es que, por ejemplo, acá yo intenté eliminar a alguien y me dice, uno o más cargos jerárquicos no existen en esta empresa.
+- [37:18] ¿En cuál empresa? Estoy en AlmaWeb. ¿Y a qué usuario? Bastián Bozo. A desactivar, ¿verdad? Y lo traí en AlmaWeb. ¿Lo intentaste desactivar? Sí.
+- [37:39] Y el está como en la lista de comercio exterior y uno más.
+- [37:43] Estoy como un solicitante.
+- [38:12] Usuario de comercio exterior, quizás se eliminó.
+- [38:21] Sí, ese usuario quedó en el aire, pero eso no debería ser un impedimento.
+- [38:26] Eso lo tengo que corregir.
+- [38:27] Debería, independiente de que tenga o no, dejarte de desactivarlo.
+- [38:31] De hecho ya no existe. No alcanzó a usar el programa.
+- [38:38] Ya, eso lo voy a corregir para que te permita eliminarlo.
+- [38:40] E igual lo voy a eliminar de la base.
+- [38:43] O sea, a nosotros ahora no nos sirve eliminarlo, pero, por ejemplo, si nosotros ya estuviéramos usando el programa, la idea es desactivarlo, porque si lo eliminamos, elimina todo lo que el usuario hizo, ¿cierto?
+- [38:53] Sí, sí, por eso te digo, lo voy a dejar habilidad para desactivar independiente no tenga rama, porque ese es el error que está dando, como que la rama que él tenía asignada no existe, que es la de comercio exterior.
+- [39:05] Entonces, eso lo voy a corregir para independiente tenga o no tenga asignada, te dejo eliminarlo, pero por debajo yo lo elimino del sistema para que no quede registro. Si no alcanzo a utilizar, no tiene historial, nada, entonces no subo.
+- [39:18] ¿Qué más? Vamos a revisar acá la lista. Ah, sí, este lo revisé. Y el error de la descarga de la planilla. Esta de unidad de medida. ¿Para qué sirve esta plantilla si la descarga...? Este comentario no lo entendí. Que eso es parametrización, unidades de medida.
+- [39:57] A ver, déjame irme ahí.
+- [40:01] ¿Parametrización de unidades de medida?
+- [40:02] Sí.
+- [40:04] Que si algo que iba a explotar y yo no dejé ninguna bomba.
+- [40:08] Ya, lo que pasa es que si bajo la plantilla...
+- [40:12] Ah, perfecto.
+- [40:14] Ya, me baja solamente...
+- [40:15] Espérame, me sale como un error en el Excel.
+- [40:20] Ya, me sale solamente el primero.
+- [40:23] Me sale kilo, kilogramos y nada más.
+- [40:26] Sí, se descargó solo uno.
+- [40:27] Sí, entonces, como que dije, ¿para qué sirve la planilla?
+- [40:34] Y si yo pongo exportar...
+- [40:36] Ah, no, lo que pasa es que la plantilla, perdón, es como para generar datos en el Excel y poder cargarla.
+- [40:44] Es como que el que viene por encima es un ejemplo.
+- [40:47] Y el exportar es el que te hace descargar.
+- [40:50] Sí, en exportar, exacto, se me descarga todo.
+- [40:53] Pero entonces sería importar Excel.
+- [40:55] O sea, la planilla es como para poder tenerla para descargar.
+- [40:58] Claro, la plantilla en caso de que no tengas ni un dato y la quieras generar, es como para eso. Y el exportarte a través de la data que ya está, y el importar, te deja traer esa información.
+- [41:11] Pero la plantilla es como la que viene como para rellenar.
+- [41:14] Y entonces ahí lo tendrías que probar con la unidad de medida que tenemos actualmente.
+- [41:19] Exacto.
+- [41:21] Ya, entonces eso sí, porque no entendía para qué... para qué servía.
+- [41:26] Y por ejemplo, que no deje eliminar unidades de medida, que eso lo vamos a implementar, que las deje como desactivarlas si es que no se están utilizando o que se permitan agregar y que queden ahí no más, que igual es peligroso eliminarlas.
+- [41:41] O sea, debería tener la opción de eliminar, pero como ante una revisión de que efectivamente no tiene historial.
+- [41:50] Ya, se puede hacer, es tardío, pero esa comprobación se puede dejar realizada.
+- [41:58] Que tendríamos que ver, por ejemplo, cuáles vendrían a ser los tipos de documentos que utilizan las unidades de medida, que si mal no me equivoco vendrían a ser las proformas solamente, que utilizan las unidades de medida, creo.
+- [42:17] Y lo otro es que el código no es automático, que ojalá sea automático.
+- [42:47] ¿Lo dejamos como letras o como números?
+- [43:32] Esa es la letra típica. Por ejemplo, si es gramo, GR, si es caja, CA, si es litra, LITE.
+- [43:49] Ahí, por ejemplo, podríamos hacerlo de que se va a hacer el nombre y si coincide con otro, que le agregue la letra que sigue, por así decirlo.
+- [43:58] O lo otro sería como una combinación de un código que sea así como sucesivo, por ejemplo el 001, 002, 003, 004, que se vaya agregando solo, y después del número podrían ser las primeras tres letras.
+- [44:21] No, yo creo que el número, el código y la descripción, el nombre del producto.
+- [44:26] Ya, con número entonces.
+- [44:31] Sí, sí, sí, total, igual, hay que leer.
+- [44:37] El tema de las temporadas acá, ¿dónde se utilizaban?
+- [44:58] Esta, si mal no me equivoco, es en el ingreso diario o proformas que pedía la temporada.
+- [45:06] Ya, lo que pasa es que te acordé que te había dicho que no aparecían las temporadas,
+- [45:09] tú me dijiste que se habían borrado.
+- [45:11] Ah, en la creación, ¿verdad?
+- [45:13] Sí, era eso.
+- [45:14] Yo me acordaba que lo habíamos creado, pero después no me aparecía.
+- [45:19] Y creo que era en una empresa no me aparecía y en la otra sí.
+- [45:23] Aparece, vamos a hacer el cambio, confirmar, ya y aquí no aparece porque hay que crearla, ya, ya, entiendo, que es porque no es transversar la info de las temporadas, ya, entiendo, entonces ahí solamente falta crearla, exacto, que sería directamente desde acá, temporadas, va a ser la prueba de inmediato,
+- [46:04] Último despacho, eliminamos esta temporada, la eliminamos de base de datos y la vamos a dejar anterior.
+- [46:25] Perfecto, entonces ahora, en los ingresos diarios, aparece, sí.
+- [46:31] Está funcionando, así que era solamente eso.
+- [46:38] Después tenemos, ya, el tema de la eliminación de la temporada, tendríamos que hacer también esa validación,
+- [46:44] de que no tenga nada creado, así como la información de esa temporada, para que se pueda eliminar,
+- [46:49] Más que nada en caso de que se genere con alguna data o algún rango de fecha erróneo, tipificación, etc. ¿Te parece?
+- [46:58] Ya.
+- [47:01] Entonces que solo si no tiene algo, ¿te permite deshabilitarla en este caso o también eliminar?
+- [47:09] ¿La temporada?
+- [47:16] O sea, igual si estamos usando el sistema, sí o sí se va a tener algo.
+- [47:22] Entonces en ese caso podríamos desactivarla.
+- [47:29] Sí, quizás podría ser editarla o desactivarla.
+- [47:31] Sí, eso mismo, yo creo que es lo mejor.
+- [47:34] Sí.
+- [47:37] Perfecto.
+- [47:37] Ya, perfecto, estas son restricciones que son como datos obligatorios que nos faltan,
+- [47:44] que es el detalle de la cuenta de contabilización al momento de crear los bancos, que eso se puede agregar.
+- [47:48] Sí, que quede fijo, que si yo soy la persona que crea el banco, tengo que tener la cuenta contable.
+- [47:53] Perfecto.
+- [47:53] Y siempre vamos contando la cuenta bancada.
+- [47:56] Perfecto.
+- [47:56] Sí, lo vamos a dejar entonces como restrictivo, que no te deje crearla si es que no ingresas esos datos.
+- [48:01] Y también lo que vendría esto es parametrización, entonces, claro, no se puede traspasar.
+- [48:07] Sí, las cuentas bancarias no son traspasables.
+- [48:11] Claro, y eso es un tema que se aplicó para toda la parametrización, pero tiene mucho sentido que no se haga.
+- [48:20] Perfecto.
+- [48:20] Miren, entonces, por lo que veo, lo que tenemos acá vendría a ser comentarios, vendrían a ser como las primeras páginas,
+- [48:25] así que, y también eso era como el acuerdo que quería que llegáramos,
+- [48:28] Bien.
+- [48:58] Las pruebas como más de lo que vendría a ser el sistema de generar proforma, órdenes de venta, órdenes de compra.
+- [49:08] No, mira, hagamos una cosa, Carlos, porque igual nosotros la semana pasada estuvimos súper al debio con el sistema por un tema del cierre de mes.
+- [49:16] No quise ni molestar, me lo imaginé.
+- [49:19] Lo agradezco, lo agradezco porque estuvo intenso y ahora diciembre está peor.
+- [49:23] Sí, yo igual más que nada dejaba todo ahí en el grupo porque igual me presionan por interno dejar registro en el grupo.
+- [49:30] Sí, pues lo tengo claro, pero fue intensa la semana, entonces, mira, mañana yo no trabajo, pero déjame cargar la información de los centros de costo, elementos de costo y plan de cuenta hoy día.
+- [49:45] Ya.
+- [49:46] Ya, entonces, mi duda es, ¿lo voy a tener que cargar en la LM y AlmaWeb?
+- [49:50] De momento sí.
+- [49:52] Ya, y lo otro, ¿después lo podemos eliminar?
+- [49:55] Sí, sí, sí, de hecho, no hay ningún problema.
+- [49:59] Todavía estamos al debe, nosotros internamente, de qué modificaciones van a quedar, sí, como qué vamos a eliminar y qué vamos a dejar.
+- [50:10] Sí, sí.
+- [50:11] Igual, ya no hay limpieza.
+- [50:12] De hecho, mira, yo creo que lo más probable es que todo lo que tengamos en base de datos, mientras no salga productivo GoSocket, es información de prueba.
+- [50:20] Ya, porque nosotros aún en la actualidad estamos haciendo, creando cuentas, creando centros de costo. De hecho, hoy día creamos como cinco elementos de costo y centros de costo para el tema de los congelados, que es una nueva rama que estamos haciendo.
+- [50:35] Ah, ok.
+- [50:36] Por eso te digo, porque al final yo voy a subir la información, pero no sé si a la fecha que salgamos como ya productivos sea la misma información.
+- [50:43] Entonces, mi idea es como subirla para poder ir trabajando en base a lo que realmente es una prueba y no tener que ver, por ejemplo, no sé, un área de negocio que sea venta cereza.
+- [50:54] Claro.
+- [50:58] En ese caso, claro, quédense con la tranquilidad.
+- [51:01] Mire, si hay algún dato de que hayan cargado en el sistema y que nos va a servir, me avisan y yo genero un respaldo y después vamos, se puede resetear la base de datos.
+- [51:09] Por ejemplo, los usuarios, yo creo que ya va a llegar un punto en que van a ser los mismos y eso ya los vamos dejando respaldados en caso de que quieran hacer como una limpieza general. Y si ya tienen como alguna parametrización lista, también aprovechamos y la respaldamos, pero no hay problema en escatimar, en usarlo como... De hecho, estamos todavía en el periodo de prueba, no sale lo que vendría a ser el productivo que se le llama cuando ya está como la marcha blanca.
+- [51:30] Claro, yo creo que la ventaja que tenemos es que como tenemos el acceso a la API de Agrosoft, después es como cargar la base de datos nomás, pues ahí sí o sí está el historial real.
+- [51:42] Ya, ya.
+- [51:43] Entonces, mientras hacemos las pruebas, claro, pues a poder cargar la información, pero con el tema de después poder borrar todo lo que ingresemos.
+- [51:50] Sí, por ejemplo, eso que decía que hay datos que no se pueden eliminar, que se tienen que desactivar, eso lo borramos nosotros por debajo nomás, toma Visay, queda habla y yo la borro.
+- [51:58] Ya, y entonces hoy día dejo cargado lo que es plan de cuentas, elementos de costo y centros de costo.
+- [52:06] Vale.
+- [52:07] En el EMI y el MAUE.
+- [52:09] Perfecto.
+- [52:10] Y igual he hecho varias pruebas entre el EMI y el MAUE con el tema de las órdenes de venta, los contratistas, como que en eso no he tenido ningún problema en realidad.
+- [52:17] Vale, por ejemplo ahí también la idea es que por ejemplo acá cambiarle el estado más que nada como para que nosotros tengamos en vista de que están realizando pruebas y por ejemplo de forma paralela igual, sobre todo cuando se pone buena onda GoSocket, eso de llamar la noche, ahí me meto también de repente a realizar pruebas con los temas que estaba hablando con el chico de GoSocket que habíamos tenido con la guía de despacho, ahí también me pongo a revisar.
+- [52:43] ¿Con Pablo?
+- [52:43] Sí, sí, con Pablo. Y ahí también cargo información y todo, entonces también está como por nuestra parte utilizarlo ya, ni siquiera en pruebas locales, sino que en el sistema como lo tenemos todavía en pruebas, valga la redundancia, también vamos realizando estas pruebas como ya con información un poco más formal, pero en caso de que, como le digo, necesiten alguna información, o vayan haciendo como pruebas en estos lados, bueno, de que por último le vayan cambiando aquí en prueba,
+- [53:12] Para que en caso de que yo ingrese a IFO, no vaya a borrar lo que ustedes hayan dejado también.
+- [53:19] Ya, sí, porque por ejemplo, en prueba hay mucho. Mucho.
+- [53:23] Pero como no quería ponerle un comentario al lado, se cambiará el estado.
+- [53:28] Por último, a uno de, por ejemplo, si estás viendo como órdenes de compra, con que dejes uno en prueba, yo voy a entender de qué están haciendo como modificación ahí.
+- [53:35] Prefiero preguntarte si es que puedo borrar o algo.
+- [53:39] De ahí lo voy a también modificar al tiro porque yo ya tengo en prueba lo que es todo el módulo de contratista, el módulo de las órdenes de venta, también ya está aprobado pero igual queremos seguir como en eso, la centralización de las compras que también está aprobado, y bueno, ahora que me metí un poco a tesorería, pero en realidad tesorería yo creo que lo vea la Lupe.
+- [54:02] Sí, sí.
+- [54:02] Sí, pero igual como que ahí metí un poquito de, para cachar como llegaba, llegaba el flujo allá.
+- [54:10] Ya, genial.
+- [54:11] Y lo que sí yo creo que va a tener que, va a tener un poquito más de tiempo en la reportabilidad.
+- [54:18] Sí, de hecho eso es como la idea, era como, bueno, según lo que me indica Sergio, nosotros en diciembre viajamos para allá.
+- [54:25] ¿Ahora?
+- [54:25] Sí, entonces yo me imagino que va a tener que ser como próximos días y ahí la idea era ver la reportabilidad en vivo para ver cuáles eran las prioridades, pero yo creo que vamos a tener que ver como posibilidad de reajentarlo, yo creo.
+- [54:42] Sí, está difícil este mes porque, mira, ya esta semana pasó, la otra semana, el viernes, lo tenemos a menos y después estamos en cierre.
+- [54:56] Sí, sí, entonces por eso. Igual ahora le voy a comentar, así como para que lo tenga en consideración, porque claro, la idea no es que vayamos y tengamos que perder el tiempo, es que no tengamos claridad, o a lo mejor por estar allá y meter presión, dejar algo que a lo mejor después igual tengamos que modificarlo.
+- [55:17] Mmm, sí.
+- [55:47] ¿Volver al sistema anterior de la aprobación? Lo voy a dejar listo y tendría que generar igual un par de pruebas para asegurar de que con los cambios que hemos tenido vaya a funcionar. Y mañana te confirmo bien si es que salió muy complicado o no.
+- [56:02] Ya, mira, ya, como el tema de la parametrización es algo que nos puede atrasar, deja ver si de aquí a las 6 se me ocurre alguna idea para hacerlo más fácil.
+- [56:12] Ya.
+- [56:13] Cosa de que el cambio que se haga sea definitivo.
+- [56:16] Ya, genial, genial.
+- [56:48] No importa si sea diferente o si se basa en eso, ahí lo vamos a implementar y como te digo, claro, la idea sobre todo de estos ajustes como que ya son un poquitito más grandes porque modificar lo que vendría a ser cualquier dato de usuario pasa a llevar todo para abajo, entonces igual estos ajustes son como por lo general ya los que se tendrían que haber dejado primero, así que ahí tenemos que dejar igual finiquitado lo antes posible.
+- [57:10] Y eso.
+- [57:43] Podemos ver la vista del organigrama, la plantilla de descarga sobre los títulos, ya, perfecto, eso se entendió.
+- [57:51] Descargar una de medidas, eso también lo vimos, parametrización, sí, creo que ya, al menos por mi parte no tengo dudas de lo que vendría a ser el feedback, así que nos queda netamente aplicarlo.
+- [57:59] Ya, buenísimo.
+- [58:01] Eso, chicas, quedamos libres entonces.
+- [58:03] Ya tenemos perfectos pasos, Carlos.
+- [58:04] Y ahí cualquier cosita está mal habla.
+- [58:06] Ya, bueno, igual mañana si tiene alguna duda no tengo problema en hablarlo, que si no voy a estar conectada al computador.
+
+La sala cierra ~58:06. De ahi al fin del archivo (01:13:22) el VAD no detecto habla. Se descarto una linea espuria de Whisper ("gracias por ver este video").

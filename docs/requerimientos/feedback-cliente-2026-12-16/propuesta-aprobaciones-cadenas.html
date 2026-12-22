@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SUPERSEDIDA - Propuesta: cadenas de aprobacion (grupos + reglas PDF)</title>
+  <style>
+    :root {
+      --bg: #f5f7f5;
+      --paper: #fff;
+      --ink: #1f2937;
+      --muted: #6b7280;
+      --line: #e3e7dd;
+      --accent: #1a5c2e;
+      --accent-2: #0f3d1e;
+      --accent-soft: #e6f3ea;
+      --brand: #b0192b;
+      --brand-soft: #fde8eb;
+      --sky: #e0f2fe;
+      --sky-ink: #075985;
+      --warn: #fffbeb;
+      --ok: #ecfdf5;
+      --violet: #f5f3ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    header.hero {
+      background: var(--accent);
+      color: #fff;
+      padding: 22px 28px 18px;
+    }
+    header.hero h1 { margin: 0 0 6px; font-size: 21px; font-weight: 650; }
+    header.hero p { margin: 0; opacity: .92; max-width: 78rem; }
+    .wrap { max-width: 78rem; margin: 0 auto; padding: 16px 18px 72px; }
+    nav.tabs {
+      display: flex; flex-wrap: wrap; gap: 6px;
+      background: var(--paper); border: 1px solid var(--line);
+      border-radius: 10px; padding: 8px; margin: 14px 0 16px;
+      position: sticky; top: 8px; z-index: 5;
+    }
+    nav.tabs button {
+      border: 0; background: transparent; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-weight: 600; color: var(--muted);
+    }
+    nav.tabs button.active { background: var(--accent); color: #fff; }
+    h2 { font-size: 16px; margin: 0 0 8px; color: var(--accent-2); }
+    h3 { font-size: 12px; margin: 0 0 8px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+    .card {
+      background: var(--paper); border: 1px solid var(--line);
+      border-radius: 10px; padding: 14px 16px; margin-bottom: 12px;
+    }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    @media (max-width: 900px) {
+      .grid2, .grid3 { grid-template-columns: 1fr; }
+    }
+    .aviso { background: var(--warn); border-radius: 8px; padding: 10px 12px; }
+    .aviso-ok { background: var(--ok); }
+    .aviso-brand { background: var(--brand-soft); }
+    .tag {
+      display: inline-block; font-size: 11px; font-weight: 700;
+      padding: 2px 8px; border-radius: 999px; background: #e7e5e4;
+    }
+    .tag-ok { background: var(--ok); color: #14532d; }
+    .tag-hoy { background: #e7e5e4; }
+    .tag-hueco { background: var(--brand-soft); color: #7a0e1e; }
+    .tag-d4 { background: #f3f4f6; color: #4b5563; }
+    .tag-cubre { background: var(--accent-soft); color: var(--accent-2); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); text-align: left; padding: 6px 8px; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-bottom: 12px; }
+    label.fld { display: flex; flex-direction: column; gap: 3px; font-size: 11px; color: var(--muted); }
+    input, select, textarea {
+      padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px;
+      font: inherit; color: var(--ink); background: #fff; min-width: 160px;
+    }
+    button.btn {
+      background: var(--accent); color: #fff; border: 0; border-radius: 999px;
+      padding: 7px 14px; font-weight: 650; cursor: pointer;
+    }
+    button.btn-ghost {
+      background: #fff; color: var(--ink); border: 1px solid var(--line);
+      border-radius: 999px; padding: 7px 12px; cursor: pointer; font-weight: 600;
+    }
+    button.btn-danger { background: var(--brand); color: #fff; }
+    .chain-row {
+      display: grid; grid-template-columns: 210px repeat(8, minmax(150px, 1fr));
+      gap: 8px; align-items: stretch; margin-bottom: 10px; overflow-x: auto;
+    }
+    .box {
+      border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px;
+      background: #fafaf9; min-height: 78px;
+    }
+    .box.int { background: var(--sky); border-color: #7dd3fc; }
+    .box.esl { background: var(--violet); border-color: #c4b5fd; }
+    .box.hit { outline: 2px solid #0284c7; background: #bae6fd; }
+    .box.dim { opacity: .38; }
+    .box.fire { outline: 2px solid var(--accent); background: var(--accent-soft); }
+    .box small { color: var(--muted); display: block; }
+    .box .who { font-weight: 700; }
+    .rama-wrap { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .rama-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .rama-box { min-width: 180px; }
+    code { font-size: 12px; background: #f5f5f4; padding: 1px 5px; border-radius: 4px; }
+    footer { color: var(--muted); font-size: 12px; margin-top: 20px; }
+    .hidden { display: none !important; }
+    .esl-row { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+    .perfil-chain { border-left: 4px solid var(--accent); padding-left: 12px; margin: 10px 0; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    @media (max-width: 800px) { .kpis { grid-template-columns: 1fr 1fr; } }
+    .kpi { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+    .kpi b { display: block; font-size: 20px; color: var(--accent-2); }
+    .muted { color: var(--muted); font-size: 13px; }
+    .legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin: 6px 0 10px; }
+    .sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; vertical-align: -2px; margin-right: 4px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>SUPERSEDIDA - Propuesta: cadenas actuales + reglas de tope (PDF)</h1>
+    <p>
+      <strong>No implementar esta maqueta.</strong> El briefing 18/12 (tarde) gana: cadena lineal por rol, anidacion N, topes por accesos del rol. El PDF 16/12 queda como semilla de montos, no como motor por area.
+      Esta pagina era el motor area + reglas (documento + rango). Conservar solo como historico.
+      Cadena de OV sigue fuera (D4).
+    </p>
+  </header>
+
+  <div class="wrap">
+    <div class="card aviso-brand" style="border:2px solid var(--brand);">
+      <strong>SUPERSEDIDA (18/12 tarde).</strong>
+      No implementar este HTML. Gana cadena lineal por rol, anidacion N y topes por accesos. El PDF 16/12 queda como semilla de montos, no como motor por area.
+    </div>
+    <div class="card aviso">
+      <strong>Las 3 quejas de la propuesta anterior y como se responden aqui</strong>
+      <ol>
+        <li><strong>No visualiza cadenas actuales.</strong> Pestana Cadenas: todas las cadenas de la empresa, lineal (como oct-2026) o en ramas (areas). Las cajas muestran persona y cargo, no el monto.</li>
+        <li><strong>No filtra usuarios.</strong> Pestana Filtro y el combo de Cadenas: elijo un usuario y veo a que cadena(s) pertenece, en que eslabon, y el detalle de montos desde las reglas.</li>
+        <li><strong>Solo 3 niveles.</strong> Los eslabones son N. Se insertan al medio o al final. La regla PDF elige un subconjunto de esa cadena (1, 2 o N firmas), no un tope fijo de 3 combos.</li>
+      </ol>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><span class="muted">Motor</span><b>1</b><span class="muted">Grupos + escalas. No hay tercer sistema.</span></div>
+      <div class="kpi"><span class="muted">Cadenas demo</span><b>5</b><span class="muted">OC Packing, OC Compras, OA Campo, Pago, Proforma</span></div>
+      <div class="kpi"><span class="muted">Eslabones</span><b>N</b><span class="muted">No 3. Se agregan y se desplazan.</span></div>
+      <div class="kpi"><span class="muted">Por usuario</span><b>1 o 2</b><span class="muted">Area principal + backup de otra cadena</span></div>
+    </div>
+
+    <nav class="tabs" id="tabs">
+      <button type="button" class="active" data-tab="cadenas">1. Cadenas actuales</button>
+      <button type="button" data-tab="filtro">2. Filtro de usuarios</button>
+      <button type="button" data-tab="reglas">3. Reglas de tope (PDF)</button>
+      <button type="button" data-tab="perfil">4. Perfil de usuario</button>
+      <button type="button" data-tab="runtime">5. Documento en curso</button>
+      <button type="button" data-tab="inventario">6. PDF vs codigo vs propuesta</button>
+    </nav>
+
+    <!-- 1 CADENAS -->
+    <section id="tab-cadenas">
+      <div class="card">
+        <h2>Administracion &gt; Aprobaciones &gt; Cadenas</h2>
+        <p class="muted">
+          Esta es la vista de oct-2026 (Integrantes | Nivel 1 | Nivel 2 | ... Nivel N),
+          remountada. Hoy el ERP la tiene en codigo (<code>LevelView</code>, <code>EscalasTopologyPanel</code>)
+          pero no esta montada: <code>/admin/aprobaciones</code> redirige al organigrama con tope en cada caja.
+        </p>
+        <div class="toolbar">
+          <label class="fld">Documento
+            <select id="docVista">
+              <option value="OC">Orden de compra</option>
+              <option value="OA">Orden de aplicacion</option>
+              <option value="PAGO">Pago a proveedor</option>
+              <option value="PROFORMA">Proforma contratista</option>
+              <option value="NC">Nota de credito</option>
+              <option value="AJUSTE">Ajuste inventario</option>
+            </select>
+          </label>
+          <label class="fld">Vista
+            <select id="vistaModo">
+              <option value="lineal">Lineal (grupos / niveles)</option>
+              <option value="ramas">Ramas (areas, sin montos)</option>
+            </select>
+          </label>
+          <label class="fld">Filtrar usuario
+            <select id="filtroCadena">
+              <option value="">Todos</option>
+            </select>
+          </label>
+        </div>
+        <div class="legend">
+          <span><i class="sw" style="background:#e0f2fe"></i> Integrantes (crean, no firman)</span>
+          <span><i class="sw" style="background:#f5f3ff"></i> Eslabon de firma (N)</span>
+          <span><i class="sw" style="background:#bae6fd"></i> El usuario filtrado esta aqui</span>
+          <span>Montos: no van en la caja. Viven en Reglas.</span>
+        </div>
+        <div id="cadenasMount"></div>
+      </div>
+    </section>
+
+    <!-- 2 FILTRO -->
+    <section id="tab-filtro" class="hidden">
+      <div class="card">
+        <h2>Buscar persona &gt; a que cadena(s) pertenece</h2>
+        <div class="toolbar">
+          <label class="fld">Usuario
+            <select id="filtroUser2"></select>
+          </label>
+        </div>
+        <div id="filtroResult"></div>
+      </div>
+    </section>
+
+    <!-- 3 REGLAS -->
+    <section id="tab-reglas" class="hidden">
+      <div class="grid2">
+        <div class="card">
+          <h2>Tabla de reglas (fuente de los montos)</h2>
+          <p class="muted">Documento + area + rango CLP neto. USD al observado del dia. Gerencia puede cambiar numeros, no el mecanismo.</p>
+          <div id="tablaReglas"></div>
+          <p class="muted" style="margin-top:8px">Al pulsar una fila se encienden los eslabones que dispara en la cadena.</p>
+        </div>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <h2 style="margin:0">Nueva / editar regla</h2>
+            <button class="btn" type="button" id="guardarRegla">Guardar</button>
+          </div>
+          <div class="toolbar" style="margin-top:10px">
+            <label class="fld">Documento
+              <select id="rDoc">
+                <option>OC</option><option>OA</option><option>PAGO</option>
+                <option>PROFORMA</option><option>NC</option><option>AJUSTE</option>
+              </select>
+            </label>
+            <label class="fld">Area
+              <select id="rArea">
+                <option>Todas</option>
+                <option>Packing</option>
+                <option>Compras</option>
+                <option>Campo</option>
+                <option>Tesoreria</option>
+                <option>Contratistas</option>
+              </select>
+            </label>
+            <label class="fld">Cadena
+              <select id="rCadena"></select>
+            </label>
+            <label class="fld">Monto desde (CLP neto)
+              <input id="rDesde" value="5000001" />
+            </label>
+            <label class="fld">Monto hasta (CLP neto)
+              <input id="rHasta" value="300000000" />
+            </label>
+          </div>
+          <h3>Eslabones que firman (N, no 3)</h3>
+          <p class="muted">Cada fila es un paso secuencial. El PDF de ejemplo usa 1, 2 o 3; el sistema deja agregar el 4, 5, ...</p>
+          <div id="rEslabones"></div>
+          <div class="toolbar" style="margin-top:8px">
+            <button class="btn-ghost" type="button" id="addEsl">+ Agregar eslabon</button>
+          </div>
+          <p class="muted">Validacion PDF regla 6: el sistema rechaza un tope de gerente igual o menor al del jefe de la misma area.</p>
+          <p id="rPreview" class="aviso" style="margin-top:10px"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 PERFIL -->
+    <section id="tab-perfil" class="hidden">
+      <div class="card">
+        <h2>Administracion &gt; Usuarios &gt; ficha (pestana Aprobaciones)</h2>
+        <p class="muted">
+          PDF: pestana calculada en solo lectura. Pedido de esta reanalisis: tambien <strong>asignar</strong>
+          a que eslabon de que cadena pertenece, y ver 1 o 2 cadenas con montos y detalle.
+          Roles siguen aparte (no se rediseña el catalogo).
+        </p>
+        <div class="toolbar">
+          <label class="fld">Ficha de
+            <select id="perfilUser"></select>
+          </label>
+        </div>
+        <div class="grid2">
+          <div>
+            <h3>Asignar (hasta 2 cadenas)</h3>
+            <div id="perfilAsignar"></div>
+            <p class="muted" style="margin-top:8px">
+              Area principal = cadena 1. Cadena 2 solo como backup de otra area (PDF: un area principal;
+              no dos jefaturas ambiguas). Si hace falta una tercera, se abre excepcion con gerencia; no es el default.
+            </p>
+          </div>
+          <div>
+            <h3>Lo que ve (calculado desde reglas)</h3>
+            <div id="perfilVista"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 RUNTIME -->
+    <section id="tab-runtime" class="hidden">
+      <div class="card">
+        <h2>Como arma la cadena un documento (el analista no elige jefe)</h2>
+        <ol>
+          <li>El analista crea la OC / OA / pago / NC / ajuste / proforma. Quien crea no firma. Admin del sistema no firma.</li>
+          <li>El motor busca la regla: documento + area del documento + monto neto (USD al observado).</li>
+          <li>La regla dice que eslabones de la cadena del area firman, en orden. Personas = titulares de esos eslabones.</li>
+          <li>Si hay subrogancia vigente (Mi perfil, fechas), todo el area va al subrogante.</li>
+          <li>Derivar a backup: solo lista autorizada del area cuyo tope cubre el monto. Nunca eleccion libre.</li>
+          <li>Secuencial. Rechazo con comentario vuelve al creador y parte de cero.</li>
+          <li>Si cambia monto, proveedor, cuenta o centro de costo, vuelve a Pendiente y se recalcula la regla.</li>
+        </ol>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <h3>Simular OC</h3>
+          <div class="toolbar">
+            <label class="fld">Area
+              <select id="simArea">
+                <option>Packing</option>
+                <option>Compras</option>
+                <option>Campo</option>
+              </select>
+            </label>
+            <label class="fld">Monto neto CLP
+              <input id="simMonto" value="7500000" />
+            </label>
+            <button class="btn" type="button" id="simGo">Calcular cadena</button>
+          </div>
+          <div id="simOut"></div>
+        </div>
+        <div class="card">
+          <h3>Backup / subrogancia / derivar (PDF pp. 7-8)</h3>
+          <ul>
+            <li><strong>Backup del area:</strong> orden Backup 1, Backup 2 en el maestro Area. No es un tope pegado a la persona.</li>
+            <li><strong>Subrogancia:</strong> Mi perfil, fechas. Ya existe <code>DelegacionAprobacion</code> / panel de suplencia. Hay que atarlo al area, no solo al titular suelto.</li>
+            <li><strong>Derivar a backup:</strong> no esta en codigo. Accion en el documento pendiente, lista filtrada, motivo obligatorio, marca Derivada, aviso al titular, reporte de derivaciones.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 INVENTARIO -->
+    <section id="tab-inventario" class="hidden">
+      <div class="card aviso-ok">
+        <strong>Como se reusan grupos / ramas (no se inventa un tercer motor)</strong>
+        <ul>
+          <li>Se quedan <code>GrupoAprobacion</code>, <code>UsuarioGrupoAprobacion</code>, <code>NodoEscalaAprobacion</code> y <code>escalaA</code> (N nodos, AND/OR se deja para excepcion; default SIMPLE secuencial como el PDF).</li>
+          <li>Se remonta <code>LevelView</code> + filtro de usuario que ya existen y hoy no se ven.</li>
+          <li>El organigrama de areas sigue para <em>quien es</em> (jefe, gerencia, backup). Se le quita <code>topeClp / topeUsd / topeCny</code> como fuente de verdad.</li>
+          <li>Nueva tabla <code>ReglaTopeAprobacion</code>: documento + area + desde/hasta + lista de eslabones (ids de nodo o cargo). Eso es el “hasta cuanto”.</li>
+          <li>El “Hasta $X” de la vista lineal, si se muestra, es <em>derivado</em> de las reglas (solo lectura), no editable en la caja.</li>
+          <li>No se mezcla <code>workflows-admin</code> legacy.</li>
+          <li>D4: no se reabre cadena de OV. Proforma / OA / pago / NC / ajuste entran porque el PDF + respuestas 17/12 lo piden; OV no.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Inventario: PDF vs codigo vs esta propuesta</h2>
+        <p class="muted">
+          Cubierto = la propuesta lo deja resuelto en pantalla. Hueco = el PDF lo pide y ni el codigo ni esta maqueta lo cierran del todo.
+          Fuera D4 = no se reabre OV.
+        </p>
+        <div id="tablaInv"></div>
+      </div>
+      <div class="card aviso-brand">
+        <strong>Inconsistencia interna del PDF (hay que cerrarla con gerencia, no en codigo)</strong>
+        <p>
+          Pag. 5 y ejemplo 2: el jefe firma <em>solo</em> OC hasta $1.000.000.
+          Pag. 6 matriz: OC $0 a $5.000.000 ya pide jefe + gerente.
+          Ejemplo 3 ($7.5M Congelados): A1 = Jefe de Operaciones y A2 = Gerente de Operaciones,
+          pero la matriz del mismo rango dice Gerente de area + Gerente de Adm. y Finanzas.
+        </p>
+        <p>
+          Esta propuesta usa el <em>mecanismo</em> (regla documento + area + rango elige N eslabones)
+          y siembra la lectura de pag. 5 + ejemplos (1M solo, 5M doble, 300M tercera firma).
+          Los numeros se cambian en la tabla de reglas, no en cada caja.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      Almahue ERP · propuesta local 18/12/2026 · no es codigo de producto · no reemplaza Nest/React hasta que se autorice.
+      Caracteres: sin raya larga ni flecha Unicode. Hermano: <code>propuesta-aprobaciones-cadenas.md</code>.
+    </footer>
+  </div>
+
+  <script>
+    const USERS = [
+      { id: 'ana', nombre: 'Ana Perez', cargo: 'Analista Compras', area: 'Packing' },
+      { id: 'luis', nombre: 'Luis Herrera', cargo: 'Analista Compras', area: 'Compras' },
+      { id: 'jp', nombre: 'Jefe Packing', cargo: 'Jefe de Packing', area: 'Packing' },
+      { id: 'jc', nombre: 'Jefe Congelados', cargo: 'Jefe de Congelados', area: 'Congelados' },
+      { id: 'jb', nombre: 'Jefe Bodega', cargo: 'Jefe de Bodega', area: 'Bodega' },
+      { id: 'jcom', nombre: 'Jefe Compras', cargo: 'Jefe de Compras', area: 'Compras' },
+      { id: 'jcam', nombre: 'Jefe de Campo', cargo: 'Jefe de Campo', area: 'Campo' },
+      { id: 'maria', nombre: 'Maria Rodriguez', cargo: 'Jefe de Contabilidad', area: 'Contabilidad' },
+      { id: 'gop', nombre: 'Gerente Operaciones', cargo: 'Gerente de Operaciones', area: 'Operaciones' },
+      { id: 'gagr', nombre: 'Agustin Vial', cargo: 'Gerente Agricola', area: 'Campo' },
+      { id: 'gaf', nombre: 'Maria Jesus Vial', cargo: 'Gerente de Adm. y Finanzas', area: 'Adm. y Finanzas' },
+      { id: 'gg', nombre: 'Gerente General', cargo: 'Gerente General', area: 'Direccion' },
+      { id: 'hern', nombre: 'Hernan Rivas', cargo: 'Gerente Contratistas', area: 'Contratistas' },
+      { id: 'tes', nombre: 'Jefe Tesoreria', cargo: 'Jefe de Tesoreria', area: 'Tesoreria' }
+    ];
+
+    const CADENAS = [
+      {
+        id: 'oc-packing', nombre: 'OC Packing', doc: 'OC', area: 'Packing',
+        integrantes: ['ana'],
+        eslabones: [
+          { cargo: 'Jefe de Packing', user: 'jp', backup: 'jc' },
+          { cargo: 'Gerente de Operaciones', user: 'gop' },
+          { cargo: 'Gerente de Adm. y Finanzas', user: 'gaf' },
+          { cargo: 'Gerente General', user: 'gg' }
+        ]
+      },
+      {
+        id: 'oc-compras', nombre: 'OC Compras', doc: 'OC', area: 'Compras',
+        integrantes: ['luis'],
+        eslabones: [
+          { cargo: 'Jefe de Compras', user: 'jcom' },
+          { cargo: 'Gerente de Adm. y Finanzas', user: 'gaf' },
+          { cargo: 'Gerente General', user: 'gg' }
+        ]
+      },
+      {
+        id: 'oa-campo', nombre: 'OA Campo', doc: 'OA', area: 'Campo',
+        integrantes: ['luis'],
+        eslabones: [
+          { cargo: 'Jefe de Campo', user: 'jcam' },
+          { cargo: 'Gerente Agricola', user: 'gagr' }
+        ]
+      },
+      {
+        id: 'pago', nombre: 'Pago a proveedor', doc: 'PAGO', area: 'Tesoreria',
+        integrantes: ['tes'],
+        eslabones: [
+          { cargo: 'Jefe de area', user: 'maria' },
+          { cargo: 'Gerente de Adm. y Finanzas', user: 'gaf' }
+        ]
+      },
+      {
+        id: 'proforma', nombre: 'Proforma contratista', doc: 'PROFORMA', area: 'Contratistas',
+        integrantes: ['ana'],
+        eslabones: [
+          { cargo: 'Gerente Contratistas', user: 'hern' },
+          { cargo: 'Gerente de Adm. y Finanzas', user: 'gaf' }
+        ]
+      }
+    ];
+
+    /* Semilla segun pag. 5 + ejemplos (no la fila colapsada 0-5M de pag. 6). */
+    const REGLAS = [
+      { id: 1, doc: 'OC', area: 'Packing', desde: 0, hasta: 1000000, cadena: 'oc-packing', esl: [0] },
+      { id: 2, doc: 'OC', area: 'Packing', desde: 1000001, hasta: 5000000, cadena: 'oc-packing', esl: [0, 1] },
+      { id: 3, doc: 'OC', area: 'Packing', desde: 5000001, hasta: 300000000, cadena: 'oc-packing', esl: [1, 2] },
+      { id: 4, doc: 'OC', area: 'Packing', desde: 300000001, hasta: null, cadena: 'oc-packing', esl: [1, 2, 3] },
+      { id: 5, doc: 'OA', area: 'Campo', desde: 0, hasta: 2000000, cadena: 'oa-campo', esl: [0] },
+      { id: 6, doc: 'OA', area: 'Campo', desde: 2000001, hasta: null, cadena: 'oa-campo', esl: [0, 1] },
+      { id: 7, doc: 'PAGO', area: 'Tesoreria', desde: 0, hasta: 3000000, cadena: 'pago', esl: [0] },
+      { id: 8, doc: 'PAGO', area: 'Tesoreria', desde: 3000001, hasta: null, cadena: 'pago', esl: [0, 1] },
+      { id: 9, doc: 'PROFORMA', area: 'Contratistas', desde: 0, hasta: null, cadena: 'proforma', esl: [0, 1] }
+    ];
+
+    const MEMBRESIA = {
+      ana: [{ cadena: 'oc-packing', rol: 'Integrante' }, { cadena: 'proforma', rol: 'Integrante' }],
+      luis: [{ cadena: 'oc-compras', rol: 'Integrante' }, { cadena: 'oa-campo', rol: 'Integrante' }],
+      jp: [{ cadena: 'oc-packing', rol: 'E1 Jefe' }],
+      jc: [{ cadena: 'oc-packing', rol: 'Backup E1' }],
+      jcom: [{ cadena: 'oc-compras', rol: 'E1 Jefe' }],
+      jcam: [{ cadena: 'oa-campo', rol: 'E1 Jefe' }],
+      maria: [{ cadena: 'pago', rol: 'E1 Jefe de area' }, { cadena: 'oc-compras', rol: 'Backup E1' }],
+      gop: [{ cadena: 'oc-packing', rol: 'E2 Gerente area' }],
+      gagr: [{ cadena: 'oa-campo', rol: 'E2 Gerente Agricola' }],
+      gaf: [{ cadena: 'oc-packing', rol: 'E3 GAF' }, { cadena: 'oc-compras', rol: 'E2 GAF' }],
+      gg: [{ cadena: 'oc-packing', rol: 'E4 Gerente General' }],
+      hern: [{ cadena: 'proforma', rol: 'E1 Gerente' }],
+      tes: [{ cadena: 'pago', rol: 'Integrante / Jefe Tesoreria' }],
+      jb: []
+    };
+
+    const INVENTARIO = [
+      ['Organigrama de areas (jefe, gerencia, backup). Analistas no son cajas', 'Organigrama de ramas con tope en cada cargo; analistas a veces aparecen', 'Cubierto', 'Areas sin monto en la caja. Integrantes en columna aparte.'],
+      ['Tope = regla documento + area + rango. No en ficha ni en cajita', 'topeClp/Usd/Cny en CargoJerarquico y montoMax en NodoEscala', 'Cubierto', 'Nueva ReglaTopeAprobacion. Cajas solo lectura derivada.'],
+      ['N firmas segun regla (matriz de ejemplo llega a 3)', 'N nodos por escalaA (sin tope de 3) pero UI organigrama confunde; propuesta anterior limite 3 combos', 'Cubierto', 'Eslabones N + regla elige subconjunto'],
+      ['Ver cadenas actuales (lineal / grupos)', 'LevelView existe y no esta montada. Hoy se ve el arbol de ramas', 'Cubierto', 'Remontar LevelView / filtro usuario'],
+      ['Filtrar usuario > a que cadena pertenece', 'highlightUsuarioId en LevelView, no expuesto en organigrama actual', 'Cubierto', 'Combo Filtrar usuario'],
+      ['Ficha usuario: area, cargo, jefe, RUT, telefono, 1+ roles', 'Parcial: ficha tiene cargo/organigrama y roles; RUT/telefono segun ola usuarios', 'Cubierto', 'Pestana Aprobaciones asigna 1 o 2 cadenas'],
+      ['Pestana Aprobaciones solo lectura calculada', 'Hoy muestra tope del eslabon (editable via organigrama)', 'Cubierto', 'Solo lectura de reglas + asignacion de eslabon'],
+      ['Una persona en 1 o 2 cadenas (area principal + backup)', 'Puede estar en varias ramas; sala 16/12 se quejo', 'Cubierto', 'Tope 2 cadenas de visacion'],
+      ['Quien crea no aprueba. A1 != A2. Secuencial. Rechazo con comentario', 'Cadena OC secuencial y rechazo existen; auto-aprobacion se omite en grupos', 'Cubierto', 'Se conserva'],
+      ['Admin del sistema no firma', 'Cuenta raiz fuera de escala; otros Admin pueden firmar', 'Cubierto', 'Alinear: ningun Administrador del sistema firma'],
+      ['Recalculo si cambia monto, proveedor, cuenta o CC', 'Recalculo por monto en OC; proveedor/cuenta/CC no auditado como gatillo PDF', 'Hueco', 'Hay que cablear los 4 campos'],
+      ['Subrogancia por fechas en Mi perfil; todo el area al subrogante', 'DelegacionAprobacion / SuplenciaUsuarioPanel (titular, no area completa)', 'Hueco', 'Extender a area + backups del maestro'],
+      ['Derivar a backup (lista autorizada, motivo, marca Derivada, aviso)', 'No hay accion Derivar en codigo', 'Hueco', 'Nueva accion runtime + reporte'],
+      ['Backup 1 y 2 en el maestro Area', 'Suplente por cargo; no Backup 1/2 de area', 'Hueco', 'Campos en Area / Grupo'],
+      ['Documentos: OC (solicitud=OC), OA, pago tesoreria, NC compras y ventas, ajuste, proforma', 'Motor vivo: solo Compras OC (D4). Proforma sin bandeja. OA tiene preview de cadena', 'Hueco', 'Mismo motor, tipos extra. OV fuera D4'],
+      ['Cadena de Orden de venta', 'Eliminada 21/08 (D4)', 'Fuera D4', 'No reabrir'],
+      ['PIN unico de Mi perfil', 'PIN 4821 demo ligado a designacion', 'Cubierto', 'Sin PIN aparte'],
+      ['Bajas: bloquear, no eliminar; pendientes al nuevo titular del cargo', 'Desactivar usuario; reasignacion de pendientes no es automatica por cargo', 'Hueco', 'Reasignar al nuevo titular'],
+      ['Log inmutable de altas, reglas, firmas, derivaciones', 'Historial de documento existe; log de reglas a medias', 'Hueco', 'Auditoria de reglas + derivaciones'],
+      ['Reportes: usuarios, derivaciones, cerca del tope, pendientes > 3 dias, cambios de reglas', 'Pantalla Control de aprobaciones existe; datos pueden ir vacios / sin escalamiento auto a 3 dias', 'Hueco', 'Llenar el API y escalar a los 3 dias'],
+      ['Area no se borra si tiene gente o documentos: se inactiva', 'AreaNegocio / ramas: borrar vs inactivar no auditado contra este PDF', 'Hueco', 'Inactivar, no delete'],
+      ['USD al observado del dia para comparar tope', 'Hay tipo de cambio tesoreria; no es el comparador unico del motor PDF', 'Hueco', 'Usar observado del dia en la regla'],
+      ['AND/OR multi-firma en el mismo eslabon', 'NodoEscala.logica SIMPLE|AND|OR existe', 'Cubierto', 'Default SIMPLE. AND/OR queda como excepcion, no como el PDF'],
+      ['Elegir cadena / jefe libre al emitir (sala 16/12 / Agrosoft)', 'Reu6 y PDF: no. Solo backup autorizado', 'Cubierto', 'No se restaura el combo libre de Agrosoft'],
+      ['Solicitud de compra como documento aparte', 'No existe. Carlos 17/12: con la OC basta', 'Fuera D4', 'No se crea el documento'],
+      ['workflows-admin legacy', 'Sigue en API; no mezclar', 'Cubierto', 'No se toca']
+    ];
+
+    function userById(id) { return USERS.find(u => u.id === id); }
+    function cadenaById(id) { return CADENAS.find(c => c.id === id); }
+    function fmt(n) {
+      if (n == null) return 'sin tope';
+      return '$' + Number(n).toLocaleString('es-CL');
+    }
+    function fillSelect(sel, items, withAll) {
+      sel.innerHTML = withAll ? '<option value="">Todos</option>' : '';
+      items.forEach(u => {
+        const o = document.createElement('option');
+        o.value = u.id; o.textContent = u.nombre + ' · ' + u.cargo;
+        sel.appendChild(o);
+      });
+    }
+
+    function cadenasDeUsuario(uid) {
+      const out = [];
+      CADENAS.forEach(c => {
+        if (c.integrantes.includes(uid)) out.push({ c, donde: 'Integrante (crea, no firma)' });
+        c.eslabones.forEach((e, i) => {
+          if (e.user === uid) out.push({ c, donde: 'E' + (i + 1) + ' ' + e.cargo });
+          if (e.backup === uid) out.push({ c, donde: 'Backup de E' + (i + 1) + ' ' + e.cargo });
+        });
+      });
+      return out;
+    }
+
+    function reglasDeCadena(cid) {
+      return REGLAS.filter(r => r.cadena === cid);
+    }
+
+    let reglaActiva = null;
+    let eslabonesForm = [0, 1];
+
+    function renderCadenas() {
+      const doc = document.getElementById('docVista').value;
+      const modo = document.getElementById('vistaModo').value;
+      const uid = document.getElementById('filtroCadena').value;
+      const list = CADENAS.filter(c => c.doc === doc);
+      const mount = document.getElementById('cadenasMount');
+      if (!list.length) {
+        mount.innerHTML = '<p class="muted">No hay cadena demo para este documento. Se crea con + Nueva cadena (N eslabones vacios).</p>';
+        return;
+      }
+      if (modo === 'ramas') {
+        mount.innerHTML = renderRamas(list, uid);
+        return;
+      }
+      mount.innerHTML = list.map(c => renderLineal(c, uid)).join('');
+    }
+
+    function hitBox(uid, ids) {
+      if (!uid) return '';
+      return ids.includes(uid) ? ' hit' : ' dim';
+    }
+
+    function renderLineal(c, uid) {
+      const hits = [];
+      if (c.integrantes.includes(uid)) hits.push('int');
+      const fire = reglaActiva && reglaActiva.cadena === c.id ? new Set(reglaActiva.esl) : null;
+      const cols = c.eslabones.map((_, i) => `<div class="muted" style="font-size:11px;font-weight:700">ESLABON ${i + 1}</div>`).join('');
+      const intCls = 'box int' + (uid ? (c.integrantes.includes(uid) ? ' hit' : ' dim') : '');
+      const intNames = c.integrantes.map(id => userById(id).nombre).join(', ');
+      const eslHtml = c.eslabones.map((e, i) => {
+        const ids = [e.user, e.backup].filter(Boolean);
+        let cls = 'box esl' + (uid ? (ids.includes(uid) ? ' hit' : ' dim') : '');
+        if (fire && fire.has(i)) cls += ' fire';
+        const who = userById(e.user);
+        const bk = e.backup ? userById(e.backup) : null;
+        return `<div class="${cls}">
+          <span class="tag">E${i + 1}</span>
+          <div class="who">${who.nombre}</div>
+          <small>${e.cargo}</small>
+          ${bk ? '<small>Backup: ' + bk.nombre + '</small>' : ''}
+        </div>`;
+      }).join('');
+      const detalle = uid && (c.integrantes.includes(uid) || c.eslabones.some(e => e.user === uid || e.backup === uid))
+        ? `<p class="muted">Este usuario esta en <strong>${c.nombre}</strong>.</p>` : '';
+      return `<div class="card" style="margin-bottom:10px">
+        <h3>${c.nombre} · area ${c.area}</h3>
+        <div class="chain-row" style="grid-template-columns: 200px repeat(${c.eslabones.length}, minmax(150px,1fr));">
+          <div class="muted" style="font-size:11px;font-weight:700">INTEGRANTES</div>
+          ${c.eslabones.map((_, i) => `<div class="muted" style="font-size:11px;font-weight:700">ESLABON ${i + 1}</div>`).join('')}
+          <div class="${intCls}"><div class="who">${intNames || '(nadie)'}</div><small>Crean. No firman.</small></div>
+          ${eslHtml}
+        </div>
+        ${detalle}
+        <p class="muted">Insertar eslabon al medio o al final: N niveles. Los montos de cada tramo estan en Reglas (${reglasDeCadena(c.id).length} reglas).</p>
+      </div>`;
+    }
+
+    function renderRamas(list, uid) {
+      const boxes = list.map(c => {
+        const ids = c.integrantes.concat(c.eslabones.flatMap(e => [e.user, e.backup].filter(Boolean)));
+        const cls = 'box rama-box' + (uid ? (ids.includes(uid) ? ' hit' : ' dim') : '');
+        const esl = c.eslabones.map((e, i) => `E${i + 1} ${userById(e.user).nombre}`).join(' · ');
+        return `<div class="${cls}"><strong>${c.area}</strong><small>${c.nombre}</small><small>${esl}</small></div>`;
+      }).join('');
+      return `<div class="rama-wrap">
+        <div class="box rama-box" style="background:var(--accent-soft)"><strong>Gerencia General</strong><small>Cierra cuando la regla lo pide. Sin monto en la caja.</small></div>
+        <div class="muted">|</div>
+        <div class="rama-row">${boxes}</div>
+        <p class="muted">Ramas = areas. Misma cadena que la vista lineal. Cero topes en las cajas.</p>
+      </div>`;
+    }
+
+    function renderFiltro() {
+      const uid = document.getElementById('filtroUser2').value;
+      const u = userById(uid);
+      const rows = cadenasDeUsuario(uid);
+      const mount = document.getElementById('filtroResult');
+      if (!rows.length) {
+        mount.innerHTML = `<div class="aviso">No pertenece a ninguna cadena de visacion. Puede crear documentos si su rol lo permite, pero no firma.</div>`;
+        return;
+      }
+      mount.innerHTML = `<p><strong>${u.nombre}</strong> pertenece a <strong>${rows.length}</strong> cadena(s).</p>` +
+        rows.map(({ c, donde }) => {
+          const regs = reglasDeCadena(c.id).map(r =>
+            `<tr><td>${r.doc}</td><td>${r.area}</td><td>${fmt(r.desde)} a ${fmt(r.hasta)}</td><td>${r.esl.map(i => 'E' + (i + 1)).join(' > ')}</td></tr>`
+          ).join('');
+          return `<div class="perfil-chain">
+            <strong>${c.nombre}</strong> · ${donde}
+            <table><thead><tr><th>Doc</th><th>Area</th><th>Rango</th><th>Eslabones que firman</th></tr></thead><tbody>${regs}</tbody></table>
+          </div>`;
+        }).join('');
+    }
+
+    function renderTablaReglas() {
+      const html = `<table><thead><tr><th></th><th>Documento</th><th>Area</th><th>Desde</th><th>Hasta</th><th>Cadena</th><th>Eslabones</th></tr></thead><tbody>` +
+        REGLAS.map(r => {
+          const c = cadenaById(r.cadena);
+          const es = r.esl.map(i => 'E' + (i + 1) + ' ' + (c.eslabones[i] ? c.eslabones[i].cargo : '')).join(' > ');
+          return `<tr data-rid="${r.id}" style="cursor:pointer">
+            <td><button type="button" class="btn-ghost" data-pick="${r.id}">Ver</button></td>
+            <td>${r.doc}</td><td>${r.area}</td><td>${fmt(r.desde)}</td><td>${fmt(r.hasta)}</td>
+            <td>${c.nombre}</td><td>${es}</td></tr>`;
+        }).join('') + '</tbody></table>';
+      document.getElementById('tablaReglas').innerHTML = html;
+      document.querySelectorAll('[data-pick]').forEach(b => {
+        b.onclick = () => {
+          reglaActiva = REGLAS.find(x => x.id === Number(b.dataset.pick));
+          document.getElementById('docVista').value = reglaActiva.doc;
+          document.querySelector('[data-tab="cadenas"]').click();
+          renderCadenas();
+        };
+      });
+    }
+
+    function cargosDeCadena(cid) {
+      const c = cadenaById(cid);
+      return c ? c.eslabones.map((e, i) => ({ i, label: 'E' + (i + 1) + ' ' + e.cargo })) : [];
+    }
+
+    function renderFormEsl() {
+      const cid = document.getElementById('rCadena').value;
+      const cargos = cargosDeCadena(cid);
+      const mount = document.getElementById('rEslabones');
+      mount.innerHTML = eslabonesForm.map((idx, n) => {
+        const opts = cargos.map(o => `<option value="${o.i}" ${o.i === idx ? 'selected' : ''}>${o.label}</option>`).join('');
+        return `<div class="esl-row">
+          <span class="tag">A${n + 1}</span>
+          <select data-esl="${n}">${opts}</select>
+          <button type="button" class="btn-ghost" data-del="${n}">Quitar</button>
+        </div>`;
+      }).join('');
+      mount.querySelectorAll('[data-esl]').forEach(s => {
+        s.onchange = () => { eslabonesForm[Number(s.dataset.esl)] = Number(s.value); previewRegla(); };
+      });
+      mount.querySelectorAll('[data-del]').forEach(b => {
+        b.onclick = () => {
+          if (eslabonesForm.length <= 1) return;
+          eslabonesForm.splice(Number(b.dataset.del), 1);
+          renderFormEsl(); previewRegla();
+        };
+      });
+      previewRegla();
+    }
+
+    function previewRegla() {
+      const cid = document.getElementById('rCadena').value;
+      const c = cadenaById(cid);
+      const desde = document.getElementById('rDesde').value;
+      const hasta = document.getElementById('rHasta').value;
+      const pasos = eslabonesForm.map((i, n) => 'A' + (n + 1) + ' ' + (c.eslabones[i] ? c.eslabones[i].cargo + ' (' + userById(c.eslabones[i].user).nombre + ')' : '?')).join(' > ');
+      document.getElementById('rPreview').innerHTML =
+        `Para ${document.getElementById('rDoc').value} / ${document.getElementById('rArea').value} entre ${fmt(Number(desde))} y ${fmt(hasta === '' ? null : Number(hasta))}: <strong>${pasos}</strong>. N = ${eslabonesForm.length}.`;
+    }
+
+    function renderPerfil() {
+      const uid = document.getElementById('perfilUser').value;
+      const u = userById(uid);
+      const rows = cadenasDeUsuario(uid);
+      const asignar = document.getElementById('perfilAsignar');
+      const vista = document.getElementById('perfilVista');
+      const optsCad = CADENAS.map(c => `<option value="${c.id}">${c.nombre}</option>`).join('');
+      asignar.innerHTML = [1, 2].map(n => {
+        const cur = rows[n - 1];
+        return `<div class="card" style="margin:0 0 8px">
+          <strong>Cadena ${n}</strong>
+          <div class="toolbar">
+            <label class="fld">Cadena<select>${optsCad}</select></label>
+            <label class="fld">Eslabon
+              <select>
+                <option>Integrante (crea)</option>
+                <option>E1</option><option>E2</option><option>E3</option><option>E4</option>
+                <option>Backup E1</option>
+              </select>
+            </label>
+          </div>
+          <p class="muted">${cur ? 'Hoy: ' + cur.c.nombre + ' · ' + cur.donde : 'Vacia (opcional)'}</p>
+        </div>`;
+      }).join('');
+      if (!rows.length) {
+        vista.innerHTML = '<div class="aviso">No aprueba documentos. Puede crear si el rol lo permite, y derivar a backups autorizados.</div>';
+        return;
+      }
+      vista.innerHTML = `<p><strong>${u.nombre}</strong> · ${u.cargo} · area ${u.area}</p>` +
+        rows.map(({ c, donde }) => {
+          const regs = reglasDeCadena(c.id);
+          const det = regs.map(r => `<li>${r.doc} ${fmt(r.desde)} a ${fmt(r.hasta)}: ${r.esl.map(i => 'E' + (i + 1)).join(' > ')}</li>`).join('');
+          const linea = c.eslabones.map((e, i) => 'E' + (i + 1) + ' ' + userById(e.user).nombre).join(' > ');
+          return `<div class="perfil-chain">
+            <strong>${c.nombre}</strong><br>
+            Su lugar: ${donde}<br>
+            Cadena completa: ${linea}<br>
+            <span class="muted">Montos (desde reglas, no desde la caja):</span>
+            <ul>${det}</ul>
+          </div>`;
+        }).join('');
+    }
+
+    function simular() {
+      const area = document.getElementById('simArea').value;
+      const monto = Number(document.getElementById('simMonto').value);
+      const doc = area === 'Campo' ? 'OA' : 'OC';
+      const regla = REGLAS.find(r => r.doc === doc && r.area === area && monto >= r.desde && (r.hasta == null || monto <= r.hasta))
+        || REGLAS.find(r => r.doc === doc && r.area === area && r.hasta == null);
+      const out = document.getElementById('simOut');
+      if (!regla) {
+        out.innerHTML = '<div class="aviso">Sin regla para ese cruce.</div>';
+        return;
+      }
+      const c = cadenaById(regla.cadena);
+      const pasos = regla.esl.map((i, n) => {
+        const e = c.eslabones[i];
+        const who = userById(e.user);
+        return `<li>Pendiente ${n + 1}/${regla.esl.length}: ${who.nombre} (${e.cargo})${e.backup ? ' · backup ' + userById(e.backup).nombre : ''}</li>`;
+      }).join('');
+      out.innerHTML = `<div class="aviso-ok">
+        Regla ${regla.doc} ${area} ${fmt(regla.desde)} a ${fmt(regla.hasta)}.<br>
+        Cadena: <strong>${c.nombre}</strong>
+        <ol>${pasos}</ol>
+        El analista no eligio a nadie. Derivar a backup solo si pulsa esa accion.
+      </div>`;
+    }
+
+    function renderInventario() {
+      const body = INVENTARIO.map(r => {
+        const tag = r[2] === 'Cubierto' ? 'tag-cubre' : r[2] === 'Hueco' ? 'tag-hueco' : 'tag-d4';
+        return `<tr><td>${r[0]}</td><td>${r[1]}</td><td><span class="tag ${tag}">${r[2]}</span></td><td>${r[3]}</td></tr>`;
+      }).join('');
+      document.getElementById('tablaInv').innerHTML =
+        `<table><thead><tr><th>PDF / pedido</th><th>Codigo hoy</th><th>Estado</th><th>Esta propuesta</th></tr></thead><tbody>${body}</tbody></table>`;
+    }
+
+    /* init */
+    fillSelect(document.getElementById('filtroCadena'), USERS, true);
+    fillSelect(document.getElementById('filtroUser2'), USERS, false);
+    fillSelect(document.getElementById('perfilUser'), USERS, false);
+    const rCad = document.getElementById('rCadena');
+    CADENAS.forEach(c => {
+      const o = document.createElement('option');
+      o.value = c.id; o.textContent = c.nombre;
+      rCad.appendChild(o);
+    });
+    document.getElementById('filtroUser2').value = 'maria';
+    document.getElementById('perfilUser').value = 'maria';
+
+    document.getElementById('docVista').onchange = renderCadenas;
+    document.getElementById('vistaModo').onchange = renderCadenas;
+    document.getElementById('filtroCadena').onchange = renderCadenas;
+    document.getElementById('filtroUser2').onchange = renderFiltro;
+    document.getElementById('perfilUser').onchange = renderPerfil;
+    document.getElementById('rCadena').onchange = () => { eslabonesForm = [0]; renderFormEsl(); };
+    document.getElementById('rDoc').onchange = previewRegla;
+    document.getElementById('rArea').onchange = previewRegla;
+    document.getElementById('rDesde').oninput = previewRegla;
+    document.getElementById('rHasta').oninput = previewRegla;
+    document.getElementById('addEsl').onclick = () => {
+      const c = cadenaById(document.getElementById('rCadena').value);
+      const next = Math.min(eslabonesForm.length, c.eslabones.length - 1);
+      eslabonesForm.push(next);
+      renderFormEsl();
+    };
+    document.getElementById('guardarRegla').onclick = () => {
+      alert('Maqueta: no persiste. En producto seria POST reglas-tope. N eslabones = ' + eslabonesForm.length);
+    };
+    document.getElementById('simGo').onclick = simular;
+
+    document.getElementById('tabs').onclick = (ev) => {
+      const b = ev.target.closest('button[data-tab]');
+      if (!b) return;
+      document.querySelectorAll('nav.tabs button').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      ['cadenas', 'filtro', 'reglas', 'perfil', 'runtime', 'inventario'].forEach(id => {
+        document.getElementById('tab-' + id).classList.toggle('hidden', id !== b.dataset.tab);
+      });
+      if (b.dataset.tab === 'filtro') renderFiltro();
+      if (b.dataset.tab === 'perfil') renderPerfil();
+      if (b.dataset.tab === 'reglas') { renderTablaReglas(); renderFormEsl(); }
+    };
+
+    renderCadenas();
+    renderTablaReglas();
+    renderFormEsl();
+    renderFiltro();
+    renderPerfil();
+    renderInventario();
+    simular();
+  </script>
+</body>
+</html>

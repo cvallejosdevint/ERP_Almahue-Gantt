@@ -61,12 +61,12 @@ Elementos tipicos de lista: C1 titulo/migas/acciones, C2 KPI, C3 buscador+filtro
 
 | Ruta | Archivo | Elementos | Desv |
 |---|---|---|---|
-| `/admin/empresas` | `EmpresasPage` | MockList | OK F8 2026-12-01: C1 C3 export viewFirst trio |
-| `/admin/usuarios` | `UsuariosPage` | MockList, `formExtra` below | OK F8 parcial: export viewFirst; sin hover red-50 |
-| `/admin/organigrama` | `OrganigramaPage` | custom red | OK F8: excepcion grafico; sin banner *-50 |
-| `/admin/aprobaciones` | `WorkflowAprobacionesPage` | EsquemaRamas | OK F8 parcial: backup C9 |
+| `/admin/empresas` | `EmpresasPage` | MockList | OK F8 + 2026-12-21: C1 C3 export viewFirst trio; consulta `wide` (MockList); hint plantilla docs (comuna/logo no duplicados en esta ficha). Alta/edicion sigue `formSize=lg`. |
+| `/admin/usuarios` | `UsuariosPage` | MockList, `formExtra` below | OK 2026-12-21: D-CLK y D-DET mutacion en consulta CERRADOS (click fila = ficha lectura, sin boton Agregar rol; Editar datos si aparece). Rol principal solo en Roles. Subtitle/bajada quitado. `formSize=wide`. |
+| `/admin/organigrama` | `OrganigramaPage` | custom red | OK F8 + 2026-12-21: excepcion grafico; sin banner *-50; atajo persistente de cargo CERRADO (diagrama sin `onNombrar`; cargo se nombra en Usuarios > Editar datos). |
+| `/admin/aprobaciones` | `CadenasAprobacionPage` | C1 C4 C5 PageTabs | OK P0 2026-12-21: C1 sin bajada; detalle cadena C4 (`FichaCampos`, solicitantes+lista, gerencia Si/No, topes por moneda); click eslabon = consulta nodo (no form); NodoModal consulta/editar; motivos click=detalle lg + Editar datos; D4 sin OV. Grafo lineal/ramas no tocado. |
 | `/admin/vb-reversa` | `VbReversaParamPage` | form param | C4/C5 |
-| `/admin/roles` | `RolesPage` | C1, DT, Modal, RA | OK F8: export C8 |
+| `/admin/roles` | `RolesPage` | C1, DT, Modal, RA | OK F8 + 2026-12-21: D-CLK celdas ya no abren edicion (`onRowClick` > ficha). D-DET nombre/matriz lectura (`FichaCampo` + checks bloqueados). Residual **D-FIL**: Input Buscar propio encima del DataTable (la grilla ya tiene busqueda). |
 | `/admin/configuracion-correos` | `ConfiguracionSmtpPage` | PageHeader tabs | OK F8 checklist: C1 C5; sin banner *-50; sin cambio de flujo |
 | `/admin/plantilla-documentos` | `PlantillaDocumentosPage` | tabs + preview | OK F8 checklist C1 C4 tabs; densidad custom justificada (preview print) |
 
@@ -79,15 +79,15 @@ Patron: `MockListPage` = C1+C3+C5. Ficha corta. Pedido: click=detalle, Acciones 
 | `/catalogos/monedas` | `pages/parametrizacion/MonedasPage` (custom, App ya no usa Mock de CatalogosPages para esta ruta) | OK F1 2026-12-01: click=detalle, trio, export, C2; custom justificado (BCCH) |
 | `/catalogos/unidades` | `CatalogosPages` MockList | trio AD/Ed/Del |
 | `/catalogos/familias` | `FamiliasCatalogoPage` MockList | trio familias+subfamilias (2026-12-01) |
-| `/catalogos/temporadas` | `TemporadasPage` MockList | OK F1 2026-12-01: MockList trio + export + click=detalle |
-| `/catalogos/bancos` | `BancosPage` custom | OK F1 2026-12-01: patrón Bancos (detalle, trio, export) |
-| `/catalogos/centros-costo` | `CatalogosPages` | trio |
+| `/catalogos/temporadas` | `TemporadasPage` MockList | OK F1 + 2026-12-21: MockList trio + export + click=detalle; subtitle/bajada quitado |
+| `/catalogos/bancos` | `BancosPage` custom | OK F1 + 2026-12-21: detalle `FichaCampo` `wide` + bloque cuentas para transferencias; trio; export |
+| `/catalogos/centros-costo` | `CatalogosPages` | trio + 2026-12-21: `vigenciaHasta` en ficha; `formExtra` cuentas asociadas (`FichaItemsTable`) |
 | `/catalogos/elementos-costo` | `ContabilidadPages` Honorarios/elementos | trio |
 | `/catalogos/areas-negocio` | `AreasNegocioPage` MockList | trio |
 | `/catalogos/conceptos-flujo` | `ConceptosFlujoPage` | trio |
 | `/catalogos/codigos-financieros` | `CodigosFinancierosPage` | trio |
 | `/catalogos/tipos-documento` | `CatalogosPages` | trio |
-| `/catalogos/plan-cuentas` | `PlanCuentasPage` | **ref C4 buena**; D-PH (shell propio); D-HTML arbol (excepción); D-CLK OK 2026-12-01 click nodo=detalle |
+| `/catalogos/plan-cuentas` | `PlanCuentasPage` | **ref C4 buena**; D-PH (shell propio); D-HTML arbol (excepcion); D-CLK OK 2026-12-01 click nodo=detalle; 2026-12-21: ficha `FichaCampo` + `PageTabs`; flags del arbol no mutan en consulta (`PlanFlagCheckbox` disabled) |
 | `/catalogos/factor-honorarios` | `HonorariosPage` | OK F1 2026-12-01: MockList export + click detalle (sin AD; solo histórico) |
 | `/catalogos/indicadores-bc` | `IndicadoresBCPage` | OK F1 2026-12-01: C1+C2+C3 filtros en barra; tokens (sin CRUD fila) |
 | `/catalogos/proveedores` | `CatalogosPages` + ficha | click detalle OK; C4 `FichaContraparteModal` |
@@ -125,7 +125,7 @@ Patron: `MockListPage` = C1+C3+C5. Ficha corta. Pedido: click=detalle, Acciones 
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| `/compras/ordenes` | `ComprasPages` | OK 2026-12-01 subagente Compras: ficha clic = cabecera alineada wizard (depto, moneda, afecto, pago, TC, totales IVA); items+adjuntos; modal full C4 |
+| `/compras/ordenes` | `ComprasPages` | OK 2026-12-01 + 2026-12-21: ficha clic = cabecera alineada wizard (depto, moneda, afecto, pago, TC, totales IVA); items+adjuntos; modal full C4; adjuntos no mutan en consulta (`canWrite=false`, sin Adjuntar); lineas con cuenta primero |
 | `/compras/aprobaciones` | `ComprasPages` | OK 2026-12-01: `OcAprobacionDetalleContent` cabecera OC alineada ficha ordenes; modal full |
 | `/compras/registro` | `ComprasPages` libro | OK 2026-12-01: contabilizar modal xl folio SII; col. contabilizacion; lineas OC DataTable en detalle |
 | `/compras/ordenes/nueva` `/:id/editar` | `OrdenCompraWizardPage` | OK 2026-12-01: `CollapsibleRightPanel` defaultWidth 248 (no 420); C4 densidad |
@@ -162,7 +162,7 @@ Patron: `MockListPage` = C1+C3+C5. Ficha corta. Pedido: click=detalle, Acciones 
 
 | Ruta | Archivo | Desv |
 |---|---|---|
-| periodos | `PeriodosContablesPage` | OK F7 2026-12-01: C3 export; acciones RowActions; link ciclo token warning; historial sin flecha unicode |
+| periodos | `PeriodosContablesPage` | OK F7 + 2026-12-21: C3 export; acciones RowActions; click fila abre ficha (`FichaCampos`); historial C10 modal propio (footer + acciones); link ciclo token warning |
 | asientos | `AsientosPage` | OK F7 2026-12-01: listado + modal comprobante lineas DataTable denso; C9 sin blue/amber-50; banda totales bajo grilla |
 | reversas | `SolicitudesReversaPage` | OK F8 2026-12-01: C1 C2 C3 C8 export; guion ASCII en modal |
 | traspaso contratistas | `CentralizacionMasivaPage` | OK F8 2026-12-01: C3 export preview; select moneda token warning (sin amber suelto) |
@@ -193,6 +193,7 @@ No es 100% C1-C10 en todo el ERP. Queda concentrado en:
 2. **COMEX / Emitir** residual de lineas o pasos no migrados (revisar antes de nueva tanda).
 3. **Export PDF** en reporteria y algunos modales (Excel C3 muchas veces ya OK).
 4. **Catalogos custom** sin trio AD/Ed/Del cableado (pantallas fuera MockList).
+4b. **Roles `/admin/roles` D-FIL residual:** Input Buscar propio encima del DataTable (la tabla ya tiene busqueda). No se unifico en esta tanda.
 5. **Plantilla documentos / SMTP**: shell OK; no se unifico FormGrid en toda la ficha (bajo impacto).
 6. **Dashboard**: tablas embebidas sin export (D-RA aceptado); KPI con componente `KPI` (no CollapsibleLibroSection).
 7. **Notificaciones / mis-solicitudes**: sin tanda UI.

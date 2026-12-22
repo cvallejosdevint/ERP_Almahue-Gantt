@@ -81,3 +81,6 @@ docs/historial-cursor/
 tools/untrunc/
 *.rar
 
+# Respaldo cortado desde Escritorio/Descargas (videos, cartolas, DTE; no versionar)
+docs/respaldo-escritorio-descargas-2026-12-10/
+

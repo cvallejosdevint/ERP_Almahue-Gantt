@@ -18,6 +18,16 @@ module.exports = async function runPOrgCadenaFlujo(page, opts = {}) {
   const BASE = opts.base || DEFAULT_BASE;
   const STAMP = opts.stamp || new Date().toISOString().slice(0, 10);
   const TAG = `QA-E2E-P-ORG-CAD-${STAMP}`;
+  // CORTE 2026-12: motor vivo = Admin > Cadenas por rol. Este harness asume usuarios en eslabon (organigrama/packing).
+  if (!opts.forceLegacyUsuarioEslabon) {
+    const skip = {
+      id: 'P-ORG-CAD-SKIP',
+      result: 'SKIP',
+      detalle: 'Cadena viva = rol (Admin > Cadenas). No usuarios en eslabon. Usar run-cadena-por-rol-e2e.mjs',
+    };
+    if (opts.log !== false) console.log(`[SKIP] ${skip.id}: ${skip.detalle}`);
+    return { results: [skip], tag: TAG, base: BASE };
+  }
 
   /** @type {{id:string,result:string,detalle:string,evidencia?:string}[]} */
   const results = [];

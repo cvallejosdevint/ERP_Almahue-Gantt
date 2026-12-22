@@ -28,6 +28,7 @@ No reabrir como gap: cadena OV (D4), Emitir solo FACTURA/NC/ND/GUIA, D16 bloqueo
 Sigue vigente:
 
 - DTE: HTTP ERP→`billing-gateway`→GoSocket sandbox existe. Sin CAF/cert MJ = rechazo fail-closed (no FAIL). SII live = SKIP (BIL-007). Stub inline solo si `BILLING_STUB_INLINE=true`.
+- **CAF agotado:** no SKIP en el primer RUT. Cambiar de empresa (EXPORT ↔ SERVICES) y **emitir el mismo tipo de DTE** allá (OV + origen + NC/ND/guía). SKIP-CAF solo si **ambos** RUT niegan rango. No alcanza con mirar Libro. Helper: `ERP/qa-e2e/e2e-multicuenta/dte-caf-failover.mjs`.
 - `workflows-admin` legacy aún en API/UI (no mezclar con grupos/escalas)
 - H14 prod: no asumir migrate stock/OV/`piloto_on`
 - H9 SMTP correo PIN

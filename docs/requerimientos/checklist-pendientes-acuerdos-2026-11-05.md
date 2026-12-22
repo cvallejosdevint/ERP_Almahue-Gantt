@@ -1,5 +1,7 @@
 # Checklist: lo que queda por ver
 
+**Supersedido como backlog vivo el 22/12/2026.** Usar [`pendientes-cliente-2026-12-22.md`](pendientes-cliente-2026-12-22.md). Este archivo queda como historial 05/11.
+
 Fecha: 2026-11-05  
 Alcance: acuerdos 26-28/10 + 03/11 (sin CAF / SII live).
 

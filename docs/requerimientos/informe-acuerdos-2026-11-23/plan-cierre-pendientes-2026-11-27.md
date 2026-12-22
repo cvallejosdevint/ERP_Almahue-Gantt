@@ -1,5 +1,7 @@
 # Plan cierre pendientes 18/11 + 23/11 (27/11/2026)
 
+**Supersedido como backlog vivo el 22/12/2026.** Usar [`../pendientes-cliente-2026-12-22.md`](../pendientes-cliente-2026-12-22.md). Este archivo queda como historial 27/11.
+
 Reanudacion tras corte por limite de modelo. Transcript subagente `2dd9f723` sin trabajo previo (solo error).
 
 ## Exclusiones (usuario)

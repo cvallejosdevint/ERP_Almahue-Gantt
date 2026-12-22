@@ -1,0 +1,77 @@
+# Reunion GoSocket 2026-12-15 12:18 (Whisper large-v3 + lexico)
+
+Idioma: es (p=1.00)
+Modelo: faster-whisper `large-v3` cuda float16 + VAD (chunks 30 min)
+Fuente: Screen Recording 2026-12-15 121840.mp4 (inicio 12:18 Chile / 15:18 UTC, 00:11:53)
+Normalizacion: tools/transcript-lexico (grafias chilenas y nombres del ERP).
+
+- [00:18] Vamos a ir a full buscándolo. Ya, vale, acá lo tengo, mira.
+- [00:37] Acá lo tengo.
+- [00:42] Y voy a ir a buscar también...
+- [00:45] Porque el 32, ¿qué código es el que tú tienes en la plantilla?
+- [01:57] ¿Qué onda? Pero se me borraron las colecciones de Postman. Oh, qué lata.
+- [02:40] A mí me ha pasado cuando se cierra sesión.
+- [02:46] Te voy a pasar este documento, voy a mandar un documento del consumo del método, no sé si te lo había compartido antes.
+- [03:27] Lo que pasa es que esto es como un flujo, no es como que tú vayas a colocar directamente el 30.
+- [03:33] Si antes no tienes el recibo del bien o prestación del servicio, no puedes hacer la aceptación de una.
+- [03:39] O sea, tiene que llevar el flujo.
+- [03:42] No estamos saltando un paso, entonces, al parecer.
+- [03:44] Exactamente, al intentar hacer el 30, de una te dice que no, que no puede, porque tú no tienes el paso anterior, que es el 32.
+- [03:54] Perfecto.
+- [03:57] Carlos Vallejo, aquí está. Mira, te lo voy a mandar por interno nomás, así como ultra...
+- [04:04] Sí, no hay problema. De hecho, mira, no sé qué está pasando con el postman, lo voy a regenerar por último.
+- [04:09] Hoy día en la tardecita te mando cómo lo estábamos generando y ahí ya con este documento le veo una revisa para ver si es que teníamos ahí el tema de que no estábamos realizando primero el otro antes del 30.
+- [04:24] Sí, mira, y te voy a enviar una imagen con los códigos para que los tengas, porque creo que faltaba uno, no estoy seguro, pero estos sí están bien, bien.
+- [04:39] Ahí te lo mandé. Igual te voy a compartir por acá primero, darle prioridad a esta imagen, mira. Acá te dice, consideraciones, es importante antes de cualquier cosa tributariamente saber la diferencia entre los tipos de acusas comerciales, ¿vale? Y acá te indica el orden.
+- [05:13] De hecho, hay algunas cosas que tú no puedes hacer después de haber realizado la aceptación o el rechazo del reclamo del contenido del documento.
+- [05:21] ¿A nivel de API quedan bloqueadas ciertas acciones?
+- [05:28] Es como que quedan bloqueados los siguientes códigos.
+- [05:32] Perfecto.
+- [05:33] Por ejemplo, si generaste un rechazo, después no puedes mandar un ERM, no puedes aceptar la mercadería porque claramente no... ya habías rechazado el documento.
+- [05:45] Ah, claro, y ahí teniendo el estado del documento también podemos controlar las acciones que tenga disponible la RP.
+- [05:50] Exacto.
+- [05:50] Perfecto.
+- [05:51] Claro, entonces, el 0.30, si no me equivoco, es este, la recepción de mercadería o recibimiento de bienes, ahí igual lo ideal es que valides.
+- [05:59] Tú estás dándolo directo, pero te faltaba primero el acuse, el acuse comercial que el 0.32.
+- [06:04] Después del 0.32 va el 0.30 y finalmente en este caso creo que el 0.34.
+- [06:12] Ese sería como el camino bueno.
+- [06:16] Es como el claro camino bueno. Por lo general hay dos caminos solamente, el rechazo y aceptar.
+- [06:20] Claro, claro.
+- [06:21] Entonces, tiene que ir el flujo, si no, no te va a dejar pasar los demás códigos. Yo creo que eso era lo que te estaba ocurriendo.
+- [06:27] Sí, me suena mucho cuando estábamos realizando la codificación que no pasamos por esa aceptación, sino que estábamos marcando algo directo el segundo.
+- [06:34] Exacto. Ahí, no sé si ustedes lo pueden controlar, pero mucho ojo con eso, porque los ACD tienen máximo ocho días para que puedan hacer el flujo. Después de ocho días, el documento se factura automáticamente.
+- [06:48] Exacto, exacto. Entonces ahí, si es que en el ERP tienen alguna manera como de informar de cuántos son los días que le falta la QC, eso le ayudaría bastante al usuario.
+- [07:00] Perfecto.
+- [07:00] Como para que pueda hacer algún tipo de supervisión de cuáles documentos faltan por aceptar o rechazar.
+- [07:06] Perfecto.
+- [07:07] Y en este documento te informa todo prácticamente, aquí está cómo consumir el chain document status. Esto estoy casi seguro que te lo había mandado, casi casi seguro.
+- [07:15] Ahora que vi la imagen de arriba donde estaban como los dos caminos, creo que lo habíamos visto.
+- [07:21] Sí, quizás faltó solamente darle énfasis, pero ahí ya con eso ya van a poder en este caso realizarlo.
+- [07:29] Perfecto, bueno, ahí voy a darle una revisada y ahí en caso de que tenga algún problemito te voy a describir.
+- [07:34] Sí, por supuesto.
+- [07:35] En general los postman ya te los mando por...
+- [07:37] Sí, por supuesto, dale no más. De hecho, en este proyecto es más complejo el tema del contrato que la integración como tal.
+- [07:45] Así que, tranqui nomás, dale nomás por el interno. Y la verdad, no te vi el mensaje anterior, la verdad estaba en otras cosas, y no lo vi realmente, así que ahí las disculpas.
+- [07:58] No, tranqui, si lo había dejado más que nada como para hacerte la encerrona para que volvieras de vacaciones. Así que no, no hay problema, no era algo urgente.
+- [08:10] Bueno, puntos pendientes, yo me llevo el tema de seguir molestando a Cristian María Jesús porque ese contrato ya lo debe tener el área de compliance, ya lo deben estar revisando, así que le voy a dar ahí un poquito de apuro al Cristian para que también mueva para arriba.
+- [08:32] Ya. Y eso, más que nada. Yo creo que con la última respuesta de ustedes ya estaríamos firmando el contrato si la mayoría de las dudas ya fueron resueltas. Quedan como dos o tres puntos y con eso ya estaríamos. Perfecto. Teniendo ya el contrato firmado ya tenemos luz verde para hacer cualquier cosa en propio manejo. Sí. Y por el otro lado estoy en contacto con Acepta porque me hicieron hacer otro ticket para la solicitud de los documentos y se supone que está en evaluación la petición.
+- [09:02] Bueno, como que tienen que decirme cuánto va a costar y si es viable o no es viable.
+- [09:07] Ya, ok.
+- [09:08] Así que estoy a la espera de verlo.
+- [09:10] Ok, perfecto. Ya, entonces, igual, yo me llevo eso, también les doy mucho énfasis en revisar las representaciones gráficas.
+- [09:21] Ya, es importante también, María Jesús, que tú con Carlos ahí intenten hacer más pruebas de documento y validen que estén acuerdos de lo que ustedes necesitan.
+- [09:31] ¿Ya? Porque saliendo a productivo yo esas representaciones no las puedo modificar. Entonces cualquier cosa, cualquier detallito, anótenlo y hacemos un pack de cambios para que podamos ahí generar una representación gráfica que les guste.
+- [09:46] Bien, así que, bueno, eso por el momento. No sé si hay algún otro tema pendiente que tengamos que revisar.
+- [09:56] Nada, por mi parte.
+- [09:57] Por mi lado, no.
+- [10:00] Ya. Perfecto, bien.
+- [10:02] Eso sería entonces por el momento.
+- [10:32] ¿Qué contacto lo están mandando y no está apareciendo? Este tipo de cosas. Por ejemplo, si el código tampoco nos aparece, entonces ahí lo ideal es que ya como tenemos harto de XML de prueba y varios validados, nos vayan ahí, me vayan comentando si es que hay algo que no les aparece y que tú como usuaria puedas, en este caso, ver ya más en duro.
+- [10:55] Por ejemplo, que no sé, pues falta algún dato, lo anotas y después lo hacemos un pack de prueba.
+- [11:02] Ya, así que eso, eso por el momento.
+- [11:07] Ya, muchas gracias.
+- [11:08] Bien, activados, que tengan muy buena tarde.
+- [11:11] Igual.
+- [11:12] Igual a ustedes, chao, chao.
+- [11:14] Chao.
+- [11:15] Chao, loco.

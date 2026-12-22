@@ -16,6 +16,8 @@ Los **informes de corrida** (`YYYY-MM-DD-*.md`, `*.json`) viven **solo en disco 
 ## Planes (sí en git)
 
 - [`../planes/PLAN-FLUJOS-BASE-TESTEADOS-2026-11.md`](../planes/PLAN-FLUJOS-BASE-TESTEADOS-2026-11.md)
+- [`../planes/PLAN-AUDITORIA-INTEGRAL-2026-12-10.md`](../planes/PLAN-AUDITORIA-INTEGRAL-2026-12-10.md)
+- [`../inventario/2026-12-10-front-back-interacciones.md`](../inventario/2026-12-10-front-back-interacciones.md)
 - [`../PLAN-PRUEBAS-INTEGRAL-ERP-v2-2026-08-15.md`](../planes/PLAN-PRUEBAS-INTEGRAL-ERP-v2-2026-08-15.md)
 - [`../PLAN-PRUEBAS-APROBACIONES.md`](../planes/PLAN-PRUEBAS-APROBACIONES.md)
 - [`../PLAN-PRUEBAS-E2E-MANUAL-SIN-SEED.md`](../planes/PLAN-PRUEBAS-E2E-MANUAL-SIN-SEED.md)
