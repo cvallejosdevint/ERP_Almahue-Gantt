@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Antes y después</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font: 16px/1.45 "Segoe UI", sans-serif; background: #f4f1ea; color: #1c1917; }
+    header, section { max-width: 1600px; margin: 0 auto; padding: 0 32px; }
+    header { padding-top: 28px; }
+    h1 { font-size: 1.6rem; margin: 0 0 8px; }
+    header p, .nota { margin: 0 0 8px; color: #57534e; }
+    section { margin: 28px auto; padding-bottom: 8px; }
+    h2 { font-size: 1.15rem; margin: 0 0 12px; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+    figure { margin: 0; background: #fff; border: 1px solid #e7e5e4; border-radius: 10px; overflow: hidden; }
+    figcaption { padding: 10px 14px; font-weight: 700; }
+    figure.antes figcaption { background: #e7e5e4; }
+    figure.despues figcaption { background: #dcfce7; color: #14532d; }
+    figure img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+    ul.nota { padding-left: 1.2rem; }
+    ul.nota li { margin: 4px 0; }
+    @media (max-width: 900px) { .pair { grid-template-columns: 1fr; } }
+    .visor { position: fixed; inset: 0; z-index: 20; display: none; background: rgba(12, 10, 9, 0.92); color: #fafaf9; }
+    .visor.abierto { display: block; }
+    .visor-bar { position: absolute; top: 0; left: 0; right: 0; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: linear-gradient(rgba(12, 10, 9, 0.85), transparent); }
+    .visor-bar strong { margin-right: auto; font-size: 0.95rem; }
+    .visor-bar span { color: #d6d3d1; font-size: 0.85rem; }
+    .visor button { border: 0; border-radius: 8px; background: #292524; color: #fafaf9; font: 600 14px/1 "Segoe UI", sans-serif; padding: 8px 12px; cursor: pointer; }
+    .lienzo { position: absolute; inset: 0; overflow: hidden; cursor: grab; touch-action: none; }
+    .lienzo.arrastrando { cursor: grabbing; }
+    .lienzo img { position: absolute; top: 50%; left: 50%; max-width: none; max-height: 88vh; transform-origin: center center; user-select: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Listas moneda / KPI - antes y después</h1>
+    <p>ALMAHUE EXPORT SPA, modo real, periodo 2026-08. Auditoria L-01 a L-18. El recuadro verde y la etiqueta NUEVO están solo en la captura, no en el sistema. Un clic abre la imagen. No se pulso Guardar, Pagar, Emitir ni Sincronizar. Local, sin deploy.</p>
+  </header>
+
+  <section>
+    <h2>L-01 · Compras · Ordenes de compra</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-oc-ordenes.png" alt="OC sin chips de moneda y KPI Total en un solo peso" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-oc-ordenes-marcado.png" alt="OC con chips Todas CLP EUR y KPI Total por ISO" />
+      </figure>
+    </div>
+    <p class="nota">Chips Todas / CLP / EUR (USD y Yuan no estan en el catalogo de compras_oc). El KPI Total usa totalesPorMoneda: en 2026-08 las 129 OC son CLP, por eso se ve $24.934.000 y no un mix. La columna Total neto sigue fmtMontoSegunDocumento. No se guardo.</p>
+  </section>
+
+  <section>
+    <h2>L-02 · Compras · Aprobaciones</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-aprobaciones.png" alt="Bandeja de aprobaciones con monto siempre en peso" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-aprobaciones-marcado.png" alt="Columna Monto con ISO de la OC" />
+      </figure>
+    </div>
+    <p class="nota">La columna Monto deja fmtCLP fijo y usa la moneda de la OC o nota. En 2026-08 la bandeja es CLP ($160.000). No se aprobo ni se rechazo.</p>
+  </section>
+
+  <section>
+    <h2>L-03 / L-13 · Compras · Libro de compras</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-libro-compras.png" alt="Libro de compras sin chips de moneda" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-libro-compras-marcado.png" alt="Libro de compras con chips Todas CLP EUR" />
+      </figure>
+    </div>
+    <p class="nota">Chips Todas / CLP / EUR y monedaCodigo al resumen. En ALMAHUE EXPORT SPA no hay facturas de compra en 2026-08 (el aviso pide ALM SERVICES SPA). No se pulso Sincronizar ni Registrar.</p>
+  </section>
+
+  <section>
+    <h2>L-14 · Compras · Notas de cobro · periodo del header</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-notas-cobro.png" alt="Notas de octubre mezcladas con el periodo agosto" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-notas-cobro-marcado.png" alt="Notas vacias en 2026-08 con chips y aviso de periodo" />
+      </figure>
+    </div>
+    <p class="nota">La lista respeta el periodo 2026-08 del header. Las notas de 2026-10 ya no aparecen. El check Todos de esta pantalla (no el del banner) muestra otros meses. No se creo ni se anulo una nota.</p>
+  </section>
+
+  <section>
+    <h2>L-04 · Compras · Notas de cobro · ISO y chips</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-notas-cobro.png" alt="Monto $125.000 CLP y KPI que sumaba sin chips" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-notas-cobro-todos-marcado.png" alt="Chips Todas CLP EUR y monto $125.000 sin sufijo mezclado" />
+      </figure>
+    </div>
+    <p class="nota">Con Todos en esta pantalla se ven las mismas 3 notas. El monto deja el sufijo CLP pegado a fmtCLP y usa fmtMontoSegunDocumento. KPI por ISO. No se guardo.</p>
+  </section>
+
+  <section>
+    <h2>L-05 / L-13 · Tesoreria · Nomina / aging</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-nomina.png" alt="Nomina semana 1 sin chips de moneda" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-nomina-marcado.png" alt="Nomina con chips Todas CLP EUR" />
+      </figure>
+    </div>
+    <p class="nota">Chips Todas / CLP / EUR en la nomina. KPI deja de sumar ISO distintas. En S1 agosto 2026-08 no hay documentos por pagar. No se pulso Sincronizar.</p>
+  </section>
+
+  <section>
+    <h2>L-06 · Tesoreria · Pagos</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-pagos.png" alt="Pagos sin filas en 2026-08" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-pagos.png" alt="Pagos sigue sin filas; el formatter usa monedaPago" />
+      </figure>
+    </div>
+    <p class="nota">Sin pagos en 2026-08 para foto de columna. El codigo usa fmtMontoSegunDocumento(monedaPago) y el banner desde factura / cartola deja fmtCLP. No se pulso Pagar ni Nuevo pago.</p>
+  </section>
+
+  <section>
+    <h2>L-09 · Tesoreria · Compromisos de anticipo</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-anticipos.png" alt="Filtro de anticipos solo CLP o USD" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-anticipos-marcado.png" alt="Chips Todas CLP EUR en compromisos de anticipo" />
+      </figure>
+    </div>
+    <p class="nota">El filtro deja CLP/USD hardcode y usa FiltroMonedaListado (catalogo tesoreria_anticipo_productor). EUR aparece. Yuan no esta en el catalogo de esta empresa. Sin compromisos en 2026-08. No se creo un compromiso.</p>
+  </section>
+
+  <section>
+    <h2>L-11 · Ventas · Libro de ventas · tabla resumen</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-libro-ventas.png" alt="Tabla resumen que mezclaba CLP y USD en el mismo bucket" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-libro-ventas-marcado.png" alt="Tabla resumen partida por tipo e ISO, Facturas afectas CLP vs exentas USD" />
+      </figure>
+    </div>
+    <p class="nota">La tabla por tipo se parte en tipo + ISO (Facturas afectas · CLP, Facturas exentas · USD) y cada celda usa fmtIso. Los chips de la grilla ya eran S-166. No se contabilizo.</p>
+  </section>
+
+  <section>
+    <h2>L-10 · Ventas · Borradores</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-borradores.png" alt="Modal borradores con neto siempre en peso" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-borradores-marcado.png" alt="Modal borradores con neto segun documento" />
+      </figure>
+    </div>
+    <p class="nota">El neto del borrador usa fmtMontoSegunDocumento. En 2026-08 los de la lista son CLP ($98.000 / $15.000). No se pulso Cargar ni Borrar.</p>
+  </section>
+
+  <section>
+    <h2>L-15 · Ventas · Emitir DTE · combo origen</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-emitir-origen.png" alt="Combo origen con saldo disponible en peso aunque el DTE sea USD" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-emitir-origen-marcado.png" alt="Combo origen abierto con saldo USD 740.00 y USD 1,850.00" />
+      </figure>
+    </div>
+    <p class="nota">Saldo disponible del combo deja fmtCLP y muestra ISO de la fila (NC 112 · USD 740.00). Combo abierto, sin Emitir ni Guardar como borrador.</p>
+  </section>
+
+  <section>
+    <h2>L-16 · Ventas · Guias recibidas</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-guias-recibidas.png" alt="Guias recibidas con neto siempre en peso" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-guias-recibidas-marcado.png" alt="Columna Neto de guias recibidas con formatter por documento" />
+      </figure>
+    </div>
+    <p class="nota">Neto de recibidas usa fmtMontoSegunDocumento (default CLP si la guia no trae moneda). En 2026-08 son nacionales en $. No se pulso Sincronizar.</p>
+  </section>
+
+  <section>
+    <h2>L-18 · Insumos · Ordenes de insumos</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-ordenes-insumos.png" alt="Ordenes de insumos sin chips y tooltip en peso" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-ordenes-insumos-marcado.png" alt="Ordenes de insumos con chips Todas CLP EUR" />
+      </figure>
+    </div>
+    <p class="nota">Chips Todas / CLP / EUR. Neto, pendiente y tooltip de cobertura usan fmtMontoSegunDocumento. Sin OI en 2026-08 (tampoco con Todos): no hay foto del tooltip sobre una barra. No se guardo.</p>
+  </section>
+
+  <section>
+    <h2>L-17 · Tesoreria · Cuentas corrientes</h2>
+    <div class="pair">
+      <figure class="antes">
+        <figcaption>Antes</figcaption>
+        <img src="antes-cuentas-corrientes.png" alt="Estado de cuenta con saldos en peso" />
+      </figure>
+      <figure class="despues">
+        <figcaption>Después</figcaption>
+        <img src="despues-cuentas-corrientes.png" alt="Estado de cuenta sin campo moneda en el saldo" />
+      </figure>
+    </div>
+    <p class="nota">N/A: el saldo de CC (SaldoCc) no trae moneda. Solo el movimiento (MovCc) tiene moneda opcional. No se invento un campo. El ciclo 21/08 contabiliza neto+IVA a libros en CLP. No se registro un ajuste.</p>
+  </section>
+
+  <div class="visor" id="visor" hidden>
+    <div class="visor-bar">
+      <strong id="visor-titulo"></strong>
+      <span>izquierda / derecha: antes y después. + y - : zoom. Esc cierra</span>
+      <button type="button" id="zoom-out" aria-label="Alejar">-</button>
+      <button type="button" id="zoom-reset">100%</button>
+      <button type="button" id="zoom-in" aria-label="Acercar">+</button>
+      <button type="button" id="visor-cerrar">Cerrar</button>
+    </div>
+    <div class="lienzo" id="lienzo"><img id="visor-img" alt="" /></div>
+  </div>
+  <script>
+    const pares = [...document.querySelectorAll(".pair")].map((pair) => {
+      const titulo = pair.closest("section").querySelector("h2").textContent.trim();
+      return [...pair.querySelectorAll("img")].map((img) => ({
+        src: img.getAttribute("src"),
+        alt: img.alt,
+        lado: img.closest("figure").classList.contains("despues") ? "Después" : "Antes",
+        titulo,
+      }));
+    });
+    const visor = document.getElementById("visor");
+    const visorImg = document.getElementById("visor-img");
+    const titulo = document.getElementById("visor-titulo");
+    const lienzo = document.getElementById("lienzo");
+    let par = 0, lado = 0, escala = 1, x = 0, y = 0, arrastrando = false, origenX = 0, origenY = 0, baseX = 0, baseY = 0;
+    function pintar() {
+      const item = pares[par][lado];
+      visorImg.src = item.src;
+      visorImg.alt = item.alt;
+      titulo.textContent = item.titulo + " - " + item.lado;
+      visorImg.style.transform = "translate(calc(-50% + " + x + "px), calc(-50% + " + y + "px)) scale(" + escala + ")";
+    }
+    function abrir(indicePar, indiceLado) {
+      par = indicePar; lado = indiceLado; escala = 1; x = 0; y = 0;
+      visor.hidden = false; visor.classList.add("abierto");
+      document.body.style.overflow = "hidden";
+      pintar();
+    }
+    function cerrar() { visor.classList.remove("abierto"); visor.hidden = true; document.body.style.overflow = ""; }
+    function zoom(delta) { escala = Math.min(6, Math.max(0.4, Math.round((escala + delta) * 10) / 10)); pintar(); }
+    document.querySelectorAll(".pair img").forEach((img) => {
+      img.addEventListener("click", () => {
+        const pair = img.closest(".pair");
+        abrir([...document.querySelectorAll(".pair")].indexOf(pair), [...pair.querySelectorAll("img")].indexOf(img));
+      });
+    });
+    document.getElementById("visor-cerrar").addEventListener("click", cerrar);
+    document.getElementById("zoom-in").addEventListener("click", () => zoom(0.25));
+    document.getElementById("zoom-out").addEventListener("click", () => zoom(-0.25));
+    document.getElementById("zoom-reset").addEventListener("click", () => { escala = 1; x = 0; y = 0; pintar(); });
+    lienzo.addEventListener("wheel", (event) => { event.preventDefault(); zoom(event.deltaY < 0 ? 0.15 : -0.15); }, { passive: false });
+    lienzo.addEventListener("pointerdown", (event) => {
+      arrastrando = true; lienzo.classList.add("arrastrando");
+      origenX = event.clientX; origenY = event.clientY; baseX = x; baseY = y;
+      lienzo.setPointerCapture(event.pointerId);
+    });
+    lienzo.addEventListener("pointermove", (event) => {
+      if (!arrastrando) return;
+      x = baseX + (event.clientX - origenX);
+      y = baseY + (event.clientY - origenY);
+      pintar();
+    });
+    lienzo.addEventListener("pointerup", () => { arrastrando = false; lienzo.classList.remove("arrastrando"); });
+    document.addEventListener("keydown", (event) => {
+      if (visor.hidden) return;
+      if (event.key === "Escape") cerrar();
+      if (event.key === "ArrowRight" || event.key === "ArrowLeft") { lado = lado === 0 ? 1 : 0; pintar(); }
+      if (event.key === "+" || event.key === "=") zoom(0.25);
+      if (event.key === "-" || event.key === "_") zoom(-0.25);
+    });
+  </script>
+</body>
+</html>

@@ -14,6 +14,8 @@
 
 **Sacados de pendientes abiertos:** 7 filas sheet (Bastian, correos, organigrama 22-26). En el unificado eran 3 huecos (A-14, C-7/S-18, S-22..26).
 
+**Video 23/12 (sin deploy):** [`2026-12-23-video-reunion-nc-nd.md`](../qa/resultados/2026-12-23-video-reunion-nc-nd.md). DTE nuevos FA **105** / NC **76** / ND **65**. Sello PDF sigue G-3. Visor ERP 112/111 bien. Carlos deja fila **175 Rechazado**. Huecos nuevos en §2.5. No se borro nada cerrado.
+
 ---
 
 ## Revision tecnica 173 / 174 / 175 (codigo; sin deploy)
@@ -74,7 +76,7 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 |---|---|---|---|
 | **S-173** | Sheet fila 173 Alta | Emitir factura: no permite observacion | **En revision.** Campo "Comentario" = observaciones, paso 3. Retest. |
 | **S-174 / M-01 / V-1** | Sheet fila 174 Alta; Fran 01/12 `[16:39]`; Mari PTT 12:21 | NC: al elegir la factura 110 no trae el articulo (ni texto de servicio editable) | **Local cerrado 22/12.** SERVICIO/FLETE heredan texto editable; PRODUCTO hereda catalogo. |
-| **S-175 / M-02** | Sheet fila 175 Alta; Mari PTT 12:21 | NC/ND "emite el contrario" (PDF) | **Local cerrado 22/12.** Visor ERP ya no dice Factura. Sello GoSocket sigue invertido (G-3). |
+| **S-175 / M-02** | Sheet fila 175 Alta; Mari PTT 12:21; video 23/12 `[16:04]` | NC/ND "emite el contrario" (PDF) | **Visor ERP cerrado.** Sello **G-3 confirmado** en NC 76 / ND 65 de hoy (post-deploy). Carlos deja Rechazado. |
 | **S-01** | Sheet fila 1 Alta | Alta empresa: solo rut, razon, giro, direccion; opcional afecta/exenta | **Abierto.** Pedido de alcance (simplificar ficha), no crash. |
 | **S-05** | Sheet fila 5 Alta | Plantilla documentos: todos los tipos; guias con mas datos | **Abierto.** Alcance / plantilla. |
 | **S-07** | Sheet fila 7 Alta | Cambiar informacion de la vista de usuarios. REVISAR EN REUNION | **Abierto.** Cruza ficha 16/12 (RUT, telefono, cargo, jefe). |
@@ -84,14 +86,14 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 | **S-39** | Sheet fila 39 Alta | Temporada: anular, no eliminar | **Abierto.** Misma familia que S-35 (hard delete vs inactivar). |
 | **S-43** | Sheet fila 43 Alta | No grabar banco sin cuenta y contabilizacion | **Abierto.** Validacion de ficha. |
 | **S-44** | Sheet fila 44 Alta | Cuentas bancarias no se traspasan entre empresas | **Abierto.** Alcance 16/12 (no es crash). Cruza C-1. |
-| **S-166** | Sheet fila 166 Alta | OV listado: monto solo CLP aunque la OV sea USD | **Local cerrado 22/12.** Total por fila con `fmtMontoSegunDocumento`. |
+| **S-166** | Sheet fila 166 Alta; video 23/12 `[10:28]` | OV listado: monto solo CLP aunque la OV sea USD | **Retest UX.** Wizard muestra Total USD. Mari sigue leyendo la grilla como peso (falta "USD"). |
 
 ### 2.2 PTT Mari 22/12 (no estan en la sheet)
 
 | Id | Origen | Pedido | Estado actual |
 |---|---|---|---|
-| **M-03** | PTT 12:21 | Ingresa USD y aparece en pesos | **Local cerrado 22/12.** Ficha/libro en USD nativo. Otra moneda = CLP. |
-| **M-04** | PTT 12:21 | NC 68.000 USD trae 34.000 | **Local cerrado 22/12.** CodRef 3 ya no parte a 0.5; bloquea 100%. |
+| **M-03** | PTT 12:21; video 23/12 `[10:28]` | Ingresa USD y aparece en pesos | **Parcial.** FA 105 wizard Total USD + CLP. Grilla sin etiqueta USD (cruza S-166). |
+| **M-04** | PTT 12:21; video 23/12 `[14:51]` | NC 68.000 USD trae 34.000 | **No se reprodujo hoy.** NC 76 = 61.200 entero. ND 65 = 17.000 porque Mari puso P.UNIT 5. |
 | **M-06** | PTT 12:35 | Duda codigo familia 1-2-3 vs correlativo articulo | **Responder.** Carga uso codigo Agrosoft 8 d. Sin 4xx. |
 | **M-07** | PTT 12:58 | Cuenta Existencia insumo del alta vs consumo de bodega | **Local cerrado 22/12 (UI).** Alta = Cuenta de existencia. Consumo = mapa cierre bodega. Sin segundo campo ni ventaBajoCosto. |
 | **M-05** | PTT 12:33/12:58 | Cargar maestro ALM en ALM y AlmaWeb | **Cerrado** (179). No es hueco. |
@@ -108,7 +110,7 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 | **A-13** | PDF 16/12; Carlos 17/12 | OA / proforma / pago / NC / ajuste en el motor | **Diferido.** D4: OV no se reabre. |
 | **G-1** | 15/12 + mail Pablo | Acuse 32 ERM > 30 ARR > 33 ACD | **Abierto.** Prioridad 17/12. Sin `ChangeDocumentStatus` en ERP. |
 | **G-2** | 16/12 F-02 | Aviso 8 dias en listado de recepciones | **Abierto.** |
-| **G-3** | Mari 18/12 `[50:28]` | Todos los DTE + PDF antes de productivo | **Abierto.** Cruza S-175. |
+| **G-3** | Mari 18/12 `[50:28]`; video 23/12 `[16:04]` | Todos los DTE + PDF antes de productivo | **Abierto.** Confirmado en NC 76 / ND 65 de hoy: espanol cruzado, ingles alineado. Cruza S-175. |
 | **C-1** | 16/12 | Traspasar maestro: check, correlativo, Multiempresa | **Abierto.** |
 | **C-2** | Fran 18/12 `[55:57]` | Articulo ligado a cuenta | **Local cerrado 22/12 (UI).** Alta exige cuenta de existencia; el articulo la lleva. Consumo sigue el mapa. |
 | **C-3** | Mari 18/12 `[03:14]` | Plantilla Excel cuentas desplazada (5 como 4) | **Abierto.** |
@@ -121,7 +123,7 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 | **V-2** | MJ 01/12 `[23:30]` | Libro compras: asociacion vs contabilizacion | **Abierto.** |
 | **V-3** | Mari 18/12 `[53:17]` | Excel Comex > OV de verdad | **Abierto.** |
 | **V-4** | Mario 18/12 `[54:16]` | Carga masiva OC DA1 | **Abierto.** |
-| **V-5** | 16/12 H-01 | Orden de menu | **Abierto.** Esperar documento del cliente. |
+| **V-5** | 16/12 H-01; video 23/12 `[22:10]` | Orden de menu | **Abierto.** Mari: agrupacion Agrosoft + parametrizacion espejo. Carlos: buscador ya; orden el 30/12. |
 | **X-1** | 16/12 H-02 | Reportes / viaje diciembre | **No es codigo.** |
 | **X-3** | 15/12 | Contrato GoSocket / Cristian | **No es codigo.** |
 
@@ -133,14 +135,27 @@ Solo pedidos con origen. Estado: **abierto** / **en revision** / **no es bug** /
 | C-7 / S-18 | 18 | Config correos reunion: `corregido` |
 | S-22..26 | 22-26 | Organigrama desde usuario: `corregido` (cadena por rol en prod) |
 
+### 2.5 Reunion 23/12 (video; no borrar cerrados)
+
+Fuente: [`transcripcion-2026-12-23-reunion.md`](../reuniones/transcripciones/transcripcion-2026-12-23-reunion.md) + logs FA 105 / NC 76 / ND 65.
+
+| Id | Origen | Pedido | Estado actual |
+|---|---|---|---|
+| **R-23-1** | Mari `[05:15]` | Glosa aerea/maritima editable en OV/DTE (texto tipo; embarque se edita) | **Abierto.** Live FA 2274 la tiene. FA 105 sandbox no. |
+| **R-23-2** | Mari `[06:55]` | Condicion de venta FOB/maritima no sale en el DTE | **Abierto.** Carlos: Pablo / representacion GoSocket. Cruza G-3. |
+| **R-23-3** | Mario `[15:05]` | ND: no agregar lineas; solo precio (cantidad a veces) | **Abierto.** El wizard muestra Agregar linea. |
+| **R-23-4** | Mari `[15:51]` + BD | Bultos de la ND no copian la venta | **Abierto / bug nuestro.** FA/NC 105/76 = 3400; ND 65 = **1**. Igual que ND 64. |
+| **R-23-5** | Mari `[13:22]` | Tras NC CodRef 1, la FA no deberia seguir eligibles | **En revision.** 105 desaparecio despues; un rato si listo. |
+| **R-23-6** | Mari `[17:16]` `[24:07]` | Wipe packing, labores, usuarios demo; dejar Mari+Fran+Agustin | **Abierto.** Operativo. No es DTE. Carlos acepto el recorte de usuarios. |
+
 ---
 
 ## 3. Cinco huecos criticos (orden)
 
-1. **S-174 / M-01** - **Local cerrado 22/12.** Hereda texto/catalogo del origen.
-2. **M-04** - **Local cerrado 22/12.** CodRef 3 no parte el monto.
-3. **S-175 / M-02** - **Local cerrado 22/12.** Visor ERP titula 112/111. Sello PDF GoSocket sigue G-3.
-4. **M-03** - **Local cerrado 22/12.** USD nativo en UI; CLP en `montoOtraMoneda`.
-5. **M-07** o **C-2** - **Local cerrado 22/12 (UI).** Existencia en alta; consumo en mapa; articulo ligado a esa cuenta.
+1. **S-175 / G-3** - Visor ERP 112/111 bien. Sello PDF **sigue cruzado** en NC 76 / ND 65 de hoy. Carlos deja 175 Rechazado.
+2. **R-23-4** - ND 65 `bultoCantidad=1` vs 3400 de la FA. Bug nuestro (tambien 21/12).
+3. **S-166 / M-03** - Wizard USD ok; grilla sin etiqueta USD (Mari 23/12).
+4. **R-23-1 / R-23-3** - Glosa texto tipo; ND sin agregar lineas.
+5. **S-174** - 1 linea FLETE ok hoy. Falta retest con 2 articulos (Mari `[08:49]`).
 
 No recargar el maestro 179. No reabrir D4/D11. No borrar EMP-3.
