@@ -1,0 +1,51 @@
+SIN VALIDEZ FISCAL
+SIN VALIDEZ
+FISCAL
+SIN VALIDEZ
+FISCAL
+ Parcela 6 Rosario, Rengo - VI Region - Chile
+contabilidad@almahuexport.cl
+www.almahuexport.com
+R.U.T.: 77.032.638-9
+Nº 147
+S.I.I. - RANCAGUA
+Cliente
+R.U.T.
+Giro
+Dirección
+Comuna
+Ciudad
+Contacto
+:  ALM SERVICES SPA
+:  77.032.639-7
+:  Servicios logisticos
+:  Av. Logistica 845, Modulo B
+:  Renca
+:  Santiago
+:
+Emitido
+Vence
+Pago
+:  30-12-2026
+:
+:  Contado
+ALMAHUE EXPORT SPA
+Exportacion agricola FACTURA ELECTRÓNICA
+Código Detalle Cantidad Unid. P. Unitario Total
+QA-OBS Item QA observaciones PDF 1 UN 1.000 1.000
+Documento Ref. Folio Fecha Razón Ref. Monto Neto
+Monto Exento
+Monto I.V.A. (19%)
+Monto Total
+$
+$
+$
+$
+1.000
+0
+190
+1.190
+Observación
+Timbre Electrónico SII
+Res. 0  del 11/10/2024 - Verifique documento: www.sii.cl
+ 

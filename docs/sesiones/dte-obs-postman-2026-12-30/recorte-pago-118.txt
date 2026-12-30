@@ -1,0 +1,21 @@
+ALM SERVICES folio 118. Campo 1 cumplido (Pago/Vence). Campo 2 no.
+
+PDF:
+Emitido : 01-08-2026
+Vence   : 31-08-2026
+Pago    : Credito
+Observación
+<linea vacia>
+Timbre Electrónico SII
+
+XML EnvioDTE:
+<FmaPago>2</FmaPago>
+<FchVenc>2026-08-31</FchVenc>
+<campoString name="Observacion">QA-obs-2026-12-30</campoString>
+<campoString name="Observaciones">QA-obs-2026-12-30</campoString>
+
+GUF (ademas, mapper):
+<FormaPago>2</FormaPago>
+<FechaVenc>2026-08-31</FechaVenc>
+<TermPagoGlosa>QA-obs-2026-12-30</TermPagoGlosa>
+<campoString name='Observaciones'>QA-obs-2026-12-30</campoString>

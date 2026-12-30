@@ -1,0 +1,50 @@
+[
+  {
+    "variante": "A",
+    "folio": "119",
+    "gid": "bf2f6413-ef77-8698-b2cb-cdcd013bc0bf",
+    "pdf": "si",
+    "textoEnPdf": "no",
+    "nota": "PDF listo, string ausente"
+  },
+  {
+    "variante": "B",
+    "folio": "120",
+    "gid": "b79963f8-cbdb-7b5b-ccff-4fe7cb220bb1",
+    "pdf": "si",
+    "textoEnPdf": "no",
+    "nota": "PDF listo, string ausente"
+  },
+  {
+    "variante": "C",
+    "folio": "121",
+    "gid": "bc10b6e9-2528-b6cb-36a6-c18810417a01",
+    "pdf": "si",
+    "textoEnPdf": "no",
+    "nota": "PDF listo, string ausente"
+  },
+  {
+    "variante": "D",
+    "folio": "122",
+    "gid": "bb6c9ee9-ac0c-a213-7627-97d190d5e05c",
+    "pdf": "si",
+    "textoEnPdf": "no",
+    "nota": "PDF listo, string ausente"
+  },
+  {
+    "variante": "E",
+    "folio": "123",
+    "gid": "cfe181c5-7261-9ca2-99fc-9e5339f52f69",
+    "pdf": "si",
+    "textoEnPdf": "no",
+    "nota": "PDF listo, string ausente"
+  },
+  {
+    "variante": "F",
+    "folio": "124",
+    "gid": "e0f4ba15-2156-a0a3-9f10-48318c298a1b",
+    "pdf": "si",
+    "textoEnPdf": "no",
+    "nota": "PDF listo, string ausente"
+  }
+]

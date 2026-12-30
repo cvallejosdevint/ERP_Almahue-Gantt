@@ -1,0 +1,15 @@
+Hola Pablo,
+
+Sobre lo que vimos el 17/11 y el 01/12 (caja Observacion / OBSERVACIONES y forma de pago):
+
+1) Campo Pago / Vence: ya lo cumplimos. En factura ALM 33 folio 118 el PDF pinta Pago = Credito y Vence = 31-08-2026 (FmaPago=2 y FchVenc en el XML).
+
+2) Campo Observacion/Observaciones: seguimos con la caja vacia. Enviamos el personalizado como en el chat: campoString name='Observaciones' (O mayuscula, plural) en DocPersonalizado. El XML tributario conserva el campoString. El jrxml nacional 33 no tiene field/expression en esa caja (static Observacion). ExtraInfoTransporte no aplica (Patente/Chofer); no lo mezclamos con esta glosa.
+
+Ejemplos sandbox (sin reemitir):
+- ALM SERVICES: folio 118 (Pago/Vence OK, Observacion vacia) y 119 (solo personalizado Observaciones, caja vacia).
+- ALMAHUE EXPORT: folio 147 (campoString Observacion con tilde) y 149 (ExtraInfo name Observaciones). Misma caja vacia.
+
+Pedido: mapear el text field del jrxml 33 al personalizado Observaciones. Con eso el PDF deberia pintar lo que ya mandamos.
+
+Gracias.

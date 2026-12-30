@@ -1,0 +1,61 @@
+SIN VALIDEZ FISCAL
+SIN VALIDEZ
+FISCAL
+SIN VALIDEZ
+FISCAL
+ Parcela 6 Rosario, Rengo - VI Region - Chile
+contabilidad@almahuexport.cl
+www.almahuexport.com
+R.U.T.: 77.032.639-7
+FACTURA ELECTRÓNICA
+Nº 120
+S.I.I. - Rancagua
+Cliente
+R.U.T.
+Giro
+Dirección
+Comuna
+Ciudad
+Contacto
+:  ALMAHUE EXPORT SPA
+:  77.032.638-9
+:  Exportacion agricola
+:  Camino Fundo El Maiten 1200
+:  San Fernando
+:  San Fernando
+:
+Emitido
+Vence
+Pago
+:  30-12-2026
+:
+:  Contado
+ALM SERVICES SPA
+Servicios logisticos
+Nombre
+RUT Chofer:
+RUT
+Dirección
+Patente:
+Patente Carro:
+Fecha/Hora Salida:
+Fecha Llegada:
+Código Detalle Cantidad Unid. P. Unitario Total
+QA-OBS Item QA observaciones PDF 1 UN 1.000 1.000
+Documento Ref. Folio Fecha Razón Ref. Monto Neto
+Monto Exento
+Monto I.V.A. (19%)
+Monto Total
+$
+$
+$
+$
+1.000
+0
+190
+1.190
+Observación
+ 
+Timbre Electrónico SII
+Res. 0 del 2020
+Verifique documento: www.sii.cl

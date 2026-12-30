@@ -1,0 +1,8 @@
+Fragmento GUF folio 119 (variante A). FileContent SendDocument. Sin ExtraInfoTransporte. Sin TermPagoGlosa.
+
+<FormaPago>1</FormaPago>
+<Personalizados>
+  <DocPersonalizado dteID='DTE-QA-OBS-A-1798651991767'>
+    <campoString name='Observaciones'>VARA-campoString-Observaciones-20261230</campoString>
+  </DocPersonalizado>
+</Personalizados>
