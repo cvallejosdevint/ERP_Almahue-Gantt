@@ -1,16 +1,19 @@
 ---
 name: almahue-deploy
-description: Deploy, seed y SSH del ERP Almahue a producción (45.7.229.46). Use when deploying, rebuilding Docker, prisma migrate, seeding prod/local, or using remote.ps1 / connect-ssh.
+description: Deploy, seed y SSH del ERP Almahue al servidor nuevo (205.234.243.145). Use when deploying, rebuilding Docker, prisma migrate, seeding prod/local, or using remote.ps1 / connect-ssh.
 ---
 
 # Deploy ERP Almahue
 
 ## Host
 
+Destino por defecto: **servidor nuevo** `205.234.243.145` (srv.devint.cl). **No** deployar a vnd `45.7.229.46` salvo pedido explicito (vnd = origen historico / dump).
+
 - Dir: `/opt/almahue_erp`
 - Compose: `docker-compose.prod.yml` + `.env` (**nunca sobrescribir `.env`**)
-- URL: `http://45.7.229.46/almahue-erp/`
-- SSH: `ERP/.deploy/ssh_config` alias `erp-deploy` · `ERP/scripts/remote.ps1`
+- URL: `http://205.234.243.145/almahue-erp/`
+- SSH: alias `erp-deploy` en `ERP/.deploy/ssh_config` (HostName `205.234.243.145`, Port `4577`, User `deploy`, IdentityFile `almahue_deploy_cvallejos`) · `ERP/scripts/remote.ps1`
+- Informe: `docs/qa/resultados/2026-12-29-deploy-devint.md`
 
 ```powershell
 cd ERP

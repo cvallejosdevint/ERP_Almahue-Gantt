@@ -10,6 +10,12 @@
 # Dumps locales de PostgreSQL (pueden contener datos sensibles)
 backups/*.dump
 backups/*.sql
+backups/*.tgz
+backups/*.backup
+backups/*.sqlite
+backups/*.sqlite-wal
+backups/*.sqlite-shm
+backups/_vnd_backup.sh
 !backups/README.md
 !backups/restore-almahue-erp.ps1
 

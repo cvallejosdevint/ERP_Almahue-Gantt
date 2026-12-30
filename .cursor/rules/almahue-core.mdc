@@ -7,6 +7,7 @@ alwaysApply: true
 
 - Responder en **español**.
 - No commitear `.env`, JWT, dumps ni `ERP/.deploy/`.
+- Deploy ERP al **servidor nuevo** `205.234.243.145` (srv.devint.cl, SSH `almahue_deploy_cvallejos` puerto 4577). Publico: `http://205.234.243.145/almahue-erp/`. **No** deployar a vnd `45.7.229.46` salvo pedido explicito.
 - Filtrar siempre por **tenant** (`empresaId`).
 - Arranque: `AGENTS.md`. Skills de dominio para el **cómo**; transcripciones para el **qué pidió el cliente**.
 - `docs/reuniones/transcripciones/transcripcion*.md` = **fuente primaria**. Las minutas `docs/reuniones/minutas/reunionN-minuta-*.md` las generó una IA: son índice, no evidencia. Ante duda, gana la transcripción. Mapa: `docs/indice.md`.

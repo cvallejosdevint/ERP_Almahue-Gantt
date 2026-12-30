@@ -31,7 +31,8 @@ Si chocan, gana la más reciente: **Reu6** → Reu4. **Reu5 no cuenta: no hubo n
 |---|---|
 | Local front | `http://localhost:5174` |
 | Local API | `http://localhost:3001/api/v1` |
-| Prod | `http://45.7.229.46/almahue-erp/` |
+| Deploy (servidor nuevo) | `http://205.234.243.145/almahue-erp/` (srv.devint.cl) |
+| Historico vnd | `http://45.7.229.46/almahue-erp/` - **no** deployar salvo pedido explicito |
 
 Demo: `admin@almahue.local` / `Admin123!` · PIN `4821`. AdminConcepto debe **re-login** tras cambios de JWT.
 
@@ -62,7 +63,7 @@ Fuente QA: panorama operadores **19/08** (`docs/qa/resultados/2026-08-19-ciclo-p
 
 ### Siguen vigentes
 
-- **H14:** no asumir migrate stock/OV/`piloto_on` en `45.7.229.46` hasta deploy explícito.
+- **H14:** no asumir migrate stock/OV/`piloto_on` en el servidor de deploy (`205.234.243.145`) hasta verificar post-deploy. vnd `45.7.229.46` es origen historico / dump, no destino.
 - **Prisma QA local:** `erp._prisma_migrations` está **vacía** (Prisma ve 50 pendientes) aunque el schema `erp` ya existe. **No** `migrate deploy` a ciegas (rompe en `init`). **No** `resolve --applied` sin BD desechable de comparación. El rol `almahue` no tiene `CREATEDB` (bloqueó la reconstrucción). Dump: `ERP/erp_back/qa-results/` (gitignored). Informe: `docs/qa/resultados/2026-08-19-prisma-drift-local.md` (gitignored). No mezclar `public._prisma_migrations` (otro producto).
 - **DTE / H11:** tres modos. `BILLING_GATEWAY_ENABLED=false` → contabiliza sin partner. `true` + `BILLING_STUB_INLINE=true` → stub local demo. `true` + `STUB_INLINE=false` → HTTP `billing-gateway` (GoSocket sandbox `developers-sbx`). **Corregido 03/09:** el sandbox **ya no responde REJECTED** — el 02/09 encoló con folio oficial 58 y asiento (`ACCEPTED`/`PENDING` persisten). La rama fail-closed hay que forzarla con un `BillerId` inválido. No SII live. No reabrir como «falta GoSocket»: GoSocket **no cubre** la contabilización interna ni el mapeo de cuentas.
 - **H9:** SMTP correo PIN (externo).
